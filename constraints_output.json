@@ -1,0 +1,2697 @@
+[
+  {
+    "keywords": [
+      "NF profile",
+      "supported services"
+    ],
+    "sentence": "-\tMaintains the NF profile of available NF instances and their supported services;"
+  },
+  {
+    "keywords": [
+      "SCP profile",
+      "SCP instances"
+    ],
+    "sentence": "-\tMaintains the SCP profile of available SCP instances;"
+  },
+  {
+    "keywords": [
+      "SEPP profile",
+      "SEPP instances"
+    ],
+    "sentence": "-\tMaintains the SEPP profile of available SEPP instances;"
+  },
+  {
+    "keywords": [
+      "subscribe",
+      "NF type",
+      "registration"
+    ],
+    "sentence": "-\tAllows other NF or SCP instances to subscribe to, and get notified about, the registration in NRF of new NF instances of a given type or of SEPP instances."
+  },
+  {
+    "keywords": [
+      "SCP",
+      "subscribe",
+      "registration"
+    ],
+    "sentence": "It also allows SCP instances to subscribe to, and get notified about, the registration in NRF of new SCP instances;"
+  },
+  {
+    "keywords": [
+      "NF Discovery Requests",
+      "service"
+    ],
+    "sentence": "It receives NF Discovery Requests from NF or SCP instances, and provides the information of the available NF instances fulfilling certain criteria (e.g., supporting a given service);"
+  },
+  {
+    "keywords": [
+      "SCP Discovery",
+      "serving NF set"
+    ],
+    "sentence": "It receives NF Discovery Requests for SCP profiles from other SCP instances, and provides the information of the available SCP instances fulfilling certain criteria (e.g., serving a given NF set);"
+  },
+  {
+    "keywords": [
+      "SEPP Discovery",
+      "remote PLMN"
+    ],
+    "sentence": "It receives NF Discovery Requests for SEPP profiles from other NF or SCP instances, and provides the information of the available SEPP instances fulfilling certain criteria (e.g. supporting connectivity with a remote PLMN)."
+  },
+  {
+    "keywords": [
+      "reference point",
+      "N27"
+    ],
+    "sentence": "As an exception, in the roaming case and Indirect Network Sharing deployment, the reference point between the vNRF and the hNRF is named as N27."
+  },
+  {
+    "keywords": [
+      "Indirect Network Sharing",
+      "HPLMN",
+      "VPLMN"
+    ],
+    "sentence": "In the case of Indirect Network Sharing deployments, the participating operator's network shall be handled as the HPLMN and the hosting operator's network shall be handled as the VPLMN."
+  },
+  {
+    "keywords": [
+      "NRF",
+      "services"
+    ],
+    "sentence": "The NRF offers to other NFs the following services:"
+  },
+  {
+    "keywords": [
+      "Nnrf_NFManagement",
+      "nfServices"
+    ],
+    "sentence": "-\tNnrf_NFManagement"
+  },
+  {
+    "keywords": [
+      "Nnrf_NFDiscovery",
+      "nfServices"
+    ],
+    "sentence": "-\tNnrf_NFDiscovery"
+  },
+  {
+    "keywords": [
+      "Nnrf_AccessToken",
+      "OAuth2"
+    ],
+    "sentence": "-\tNnrf_AccessToken (OAuth2 Authorization)"
+  },
+  {
+    "keywords": [
+      "Nnrf_Bootstrapping",
+      "nfServices"
+    ],
+    "sentence": "-\tNnrf_Bootstrapping"
+  },
+  {
+    "keywords": [
+      "NF",
+      "SCP",
+      "SEPP"
+    ],
+    "sentence": "The Nnrf_NFManagement service allows an NF, SCP or SEPP Instance in the serving PLMN to register, update or deregister its profile in the NRF."
+  },
+  {
+    "keywords": [
+      "Shared-Data-Registration",
+      "shared data IDs"
+    ],
+    "sentence": "If the \"Shared-Data-Registration\" feature is supported, the registered, updated or deregistered profile may contain shared data IDs."
+  },
+  {
+    "keywords": [
+      "shared data",
+      "OAM",
+      "Nnrf_NFManagement"
+    ],
+    "sentence": "In deployments where shared data are locally configured at the NRF by means of OAM support of shared data registration, update and deletion by means of the Nnrf_NFManagement service is not a required part of the \"Shared-Data-Registration\" feature."
+  },
+  {
+    "keywords": [
+      "Shared-Data-Retrieval",
+      "retrieve",
+      "subscribe"
+    ],
+    "sentence": "If the \"Shared-Data-Retrieval\" feature is supported, it allows consumers to retrieve shared data, subscribe and un-subscribe to shared data modification notifications and get notified when shared data are modified."
+  },
+  {
+    "keywords": [
+      "NF profile",
+      "general parameters",
+      "NF Service Instances"
+    ],
+    "sentence": "The NF profile consists of general parameters of the NF Instance, and also the parameters of the different NF Service Instances exposed by the NF Instance, if applicable."
+  },
+  {
+    "keywords": [
+      "PLMN",
+      "PLMN IDs"
+    ],
+    "sentence": "The PLMN of the NRF may comprise one or multiple PLMN IDs (i.e. MCC and MNC)."
+  },
+  {
+    "keywords": [
+      "NRF",
+      "PLMN IDs",
+      "registering"
+    ],
+    "sentence": "An NRF configured with multiple PLMN IDs shall support registering, updating and deregistering the profile of Network Function Instances from any of these PLMN IDs."
+  },
+  {
+    "keywords": [
+      "NRF Instance",
+      "register in another NRF",
+      "same PLMN"
+    ],
+    "sentence": "The Nnrf_NFManagement service also allows an NRF Instance to register, update or deregister its profile in another NRF in the same PLMN."
+  },
+  {
+    "keywords": [
+      "NF",
+      "SCP",
+      "subscribe"
+    ],
+    "sentence": "It also allows an NF or an SCP to subscribe to be notified of registration, deregistration and profile changes of NF Instances, along with their potential NF services, or of SEPP instances."
+  },
+  {
+    "keywords": [
+      "retrieve list",
+      "NF",
+      "SCP"
+    ],
+    "sentence": "The Nnrf_NFManagement service also allows retrieving a list of NF, SCP or SEPP Instances currently registered in the NRF or the NF Profile of a given NF, SCP or SEPP Instance."
+  },
+  {
+    "keywords": [
+      "check operative",
+      "NFs",
+      "SCPs"
+    ],
+    "sentence": "The Nnrf_NFManagement service also allows checking whether the registered NFs, SCPs and SEPPs are operative."
+  },
+  {
+    "keywords": [
+      "SCP",
+      "SEPP",
+      "services"
+    ],
+    "sentence": "However, the SCP and SEPP do not support services."
+  },
+  {
+    "keywords": [
+      "SCP",
+      "SEPP",
+      "NF Instance ID"
+    ],
+    "sentence": "Specifically, the SCP and SEPP are designated with a specific NF type and NF Instance ID."
+  },
+  {
+    "keywords": [
+      "NRF",
+      "different PLMN"
+    ],
+    "sentence": "This service operation is not allowed to be invoked from an NRF in a different PLMN."
+  },
+  {
+    "keywords": [
+      "NF Instance",
+      "different PLMN"
+    ],
+    "sentence": "This service operation can be invoked by an NF Instance in a different PLMN (via the local NRF in that PLMN) for changes on the status of NF Instances."
+  },
+  {
+    "keywords": [
+      "SCP",
+      "different PLMN"
+    ],
+    "sentence": "It cannot be invoked by an SCP instance in a different PLMN."
+  },
+  {
+    "keywords": [
+      "SEPP",
+      "same PLMN"
+    ],
+    "sentence": "For changes on the status of SEPP Instance, this operation can only be invoked between the NRF and an NF Instance or SCP in the same PLMN."
+  },
+  {
+    "keywords": [
+      "NRF",
+      "different PLMN"
+    ],
+    "sentence": "This service operation can be invoked directly between the NRF and an NF Instance in a different PLMN (without involvement of the local NRF in that PLMN) for changes on the status of NF Instances."
+  },
+  {
+    "keywords": [
+      "NFStatusSubscribe",
+      "different PLMN"
+    ],
+    "sentence": "The NFStatusSubscribe / NFstatusNotify / NFStatusUnsubscribe operations can be invoked by an NF Service Consumer (i.e., \"source NF\" or \"SCP\") requesting to be notified about events (registration, deregistration, profile change) related to an NF instance (i.e., \"target NF\") located in the same PLMN, or in a different PLMN, or related to a SEPP instance located in the same PLMN."
+  },
+  {
+    "keywords": [
+      "SCP",
+      "SEPP",
+      "same PLMN"
+    ],
+    "sentence": "An SCP can also invoke these operations to be notified about events (registration, deregistration, profile change) related to an SCP instance or SEPP instance located in the same PLMN."
+  },
+  {
+    "keywords": [
+      "NRF",
+      "same PLMN",
+      "NFRegister"
+    ],
+    "sentence": "An NRF instance can also use the NFRegister, NFUpdate or NFDeregister service operations or OA&M system to register, update or deregister its profile in another NRF in the same PLMN."
+  },
+  {
+    "keywords": [
+      "NRF Set ID",
+      "Bootstrapping"
+    ],
+    "sentence": "The NF Service Consumer may be configured with the NRF Set ID or it may discover the same in the NRF Bootstrapping response."
+  },
+  {
+    "keywords": [
+      "NF Service Consumer",
+      "NRF Set"
+    ],
+    "sentence": "The NF Service Consumer may register with any of the NRF Instance of the NRF Set."
+  },
+  {
+    "keywords": [
+      "re-register",
+      "NRF Set"
+    ],
+    "sentence": "If the NRF instance where an NF Service Consumer registered is down, the NF Service Consumer needs not re-register to any new NRF instance within the NRF Set."
+  },
+  {
+    "keywords": [
+      "heartbeat requests",
+      "binding"
+    ],
+    "sentence": "The NRF may provide a binding indication to the NF service consumer, e.g. when the NF Service Consumer registers or updates its NF profile in the NRF or when it issues heartbeat requests, to indicate a preferred binding of the NF Service Consumer to one NRF instance within the NRF set, e.g. based on the location or data center of the registering/registered NF Service Consumer."
+  },
+  {
+    "keywords": [
+      "HTTP GET",
+      "resource URI",
+      "Shared Data"
+    ],
+    "sentence": "This service operation retrieves Shared Data, by sending a HTTP GET request to the resource URI representing the \"Shared Data\" resource."
+  },
+  {
+    "keywords": [
+      "lower level NRFs",
+      "higher level NRF",
+      "unknown shared data"
+    ],
+    "sentence": "In deployments where shared data are locally configured at a higher level NRF by means of OAM this service operation shall be used by lower level NRFs to retrieve unknown shared data from the higher level NRF."
+  },
+  {
+    "keywords": [
+      "Service Consumers",
+      "service profiles",
+      "shared data ID"
+    ],
+    "sentence": "This service operation shall be used by Service Consumers having discovered/retrieved service profiles containing a single unknown shared data ID."
+  },
+  {
+    "keywords": [
+      "shared-data/{sharedDataId}",
+      "sharedDataId",
+      "HTTP GET"
+    ],
+    "sentence": "The Service Consumer shall send an HTTP GET request to the resource URI \"shared-data/{sharedDataId}\" document resource, where the URI parameter sharedDataId identifies the requested Shared Data."
+  },
+  {
+    "keywords": [
+      "200 OK",
+      "requested Shared Data",
+      "response body"
+    ],
+    "sentence": "On success, \"200 OK\" shall be returned with the requested Shared Data in response body."
+  },
+  {
+    "keywords": [
+      "4xx/5xx",
+      "ProblemDetails",
+      "response body"
+    ],
+    "sentence": "On failure, the NRF shall return \"4xx/5xx\" response and the response body may contain a ProblemDetails object describing the detailed information of the failure."
+  },
+  {
+    "keywords": [
+      "3xx",
+      "Location header",
+      "URI"
+    ],
+    "sentence": "In the case of redirection, the NRF shall return 3xx status code, which shall contain a Location header with an URI pointing to the endpoint of another NRF service instance."
+  },
+  {
+    "keywords": [
+      "HTTP GET",
+      "Shared Data Store"
+    ],
+    "sentence": "This service operation retrieves a list of Shared Data, by sending a HTTP GET request to the resource URI representing the \"Shared Data Store\" resource."
+  },
+  {
+    "keywords": [
+      "sharedDataIdList",
+      "query parameter"
+    ],
+    "sentence": "The Service Consumer shall send an HTTP GET request to the resource URI \"shared-data\" store resource, where the query parameter sharedDataIdList identifies the requested Shared Data."
+  },
+  {
+    "keywords": [
+      "200 OK",
+      "response body"
+    ],
+    "sentence": "On success, \"200 OK\" shall be returned with the requested Shared Data in response body."
+  },
+  {
+    "keywords": [
+      "subset",
+      "200 OK"
+    ],
+    "sentence": "If only a subset of the requested Shared Data is available (locally stored or could be retrieved from a higher level NRF), the NRF shall still return \"200 OK\" with the available and retrieved subset of the requested Shared Data in the response body."
+  },
+  {
+    "keywords": [
+      "4xx/5xx",
+      "ProblemDetails"
+    ],
+    "sentence": "On failure, the NRF shall return \"4xx/5xx\" response and the response body may contain a ProblemDetails object describing the detailed information of the failure."
+  },
+  {
+    "keywords": [
+      "3xx",
+      "Location header",
+      "URI"
+    ],
+    "sentence": "In the case of redirection, the NRF shall return 3xx status code, which shall contain a Location header with an URI pointing to the endpoint of another NRF service instance."
+  },
+  {
+    "keywords": [
+      "nfInstanceID",
+      "globally unique",
+      "PLMN"
+    ],
+    "sentence": "The variable {nfInstanceID} represents an identifier, provided by the NF Service Consumer that shall be globally unique inside the PLMN of the NRF where the NF is being registered."
+  },
+  {
+    "keywords": [
+      "NF Instance ID",
+      "UUID v4"
+    ],
+    "sentence": "The format of the NF Instance ID shall be a Universally Unique Identifier (UUID) version 4, as described in IETF RFC 9562 [18]."
+  },
+  {
+    "keywords": [
+      "UUIDs",
+      "lower-case"
+    ],
+    "sentence": "The UUIDs in URIs, HTTP request content and HTTP response content should be formatted using lower-case hexadecimal digits; if the NF Service Consumer sends a request where the UUIDs are formatted with upper-case hexadecimal letters, the NRF shall handle it as if the request had been formatted with lower-case characters."
+  },
+  {
+    "keywords": [
+      "PUT request",
+      "NF Instance representation"
+    ],
+    "sentence": "The content of the PUT request shall contain a representation of the NF Instance to be created."
+  },
+  {
+    "keywords": [
+      "heart-beat timer",
+      "seconds"
+    ],
+    "sentence": "Additionally, the NRF returns a \"heart-beat timer\" containing the number of seconds expected between two consecutive heart-beat messages from an NF Instance to the NRF (see clause 5.2.2.3.2)."
+  },
+  {
+    "keywords": [
+      "NFProfile JSON",
+      "400 Bad Request"
+    ],
+    "sentence": "If the registration of the NF instance fails at the NRF due to errors in the encoding of the NFProfile JSON object, the NRF shall return \"400 Bad Request\" status code with the ProblemDetails IE providing details of the error."
+  },
+  {
+    "keywords": [
+      "unknown Shared Data IDs",
+      "400 Bad Request"
+    ],
+    "sentence": "If the registration of the NF instance fails at the NRF due to unknown Shared Data IDs received in the NFProfile, the NRF shall return \"400 Bad Request\" status code with the ProblemDetails IE providing details of the error."
+  },
+  {
+    "keywords": [
+      "SHARED_DATA_ID_UNKNOWN",
+      "Application Error"
+    ],
+    "sentence": "The Application Error SHARED_DATA_ID_UNKNOWN shall be used by NRFs that are deployed without shared data being locally configured by means of OAM."
+  },
+  {
+    "keywords": [
+      "SHARED_DATA_NOT_CONFIGURED",
+      "Application Error"
+    ],
+    "sentence": "The Application Error SHARED_DATA_NOT_CONFIGURED shall be used by NRFs that are deployed with local configuration of shared data by means of OAM."
+  },
+  {
+    "keywords": [
+      "500 Internal Server Error"
+    ],
+    "sentence": "If the registration of the NF instance fails at the NRF due to NRF internal errors, the NRF shall return \"500 Internal Server Error\" status code with the ProblemDetails IE providing details of the error."
+  },
+  {
+    "keywords": [
+      "redirection",
+      "Location header"
+    ],
+    "sentence": "In the case of redirection, the NRF shall return 3xx status code, which shall contain a Location header with an URI pointing to the endpoint of another NRF service instance."
+  },
+  {
+    "keywords": [
+      "nfType",
+      "custom NF types"
+    ],
+    "sentence": "The NRF shall allow the registration of a Network Function instance with any of the NF types described in clause 6.1.6.3.3, and it shall also allow registration of Network Function instances with custom NF types (e.g., NF type values not defined by 3GPP, or NF type values not defined by this API version)."
+  },
+  {
+    "keywords": [
+      "customInfo",
+      "NF-specific data"
+    ],
+    "sentence": "During the registration of a Network Function instance with a custom NF type, the NF instance may provide NF-specific data (in the \"customInfo\" attribute), that shall be stored by the NRF as part of the NF profile of the NF instance."
+  },
+  {
+    "keywords": [
+      "Vendor-Specific attributes",
+      "NF Profiles"
+    ],
+    "sentence": "The NRF shall accept the registration of NF Instances containing Vendor-Specific attributes (see 3GPP TS 29.500 [4], clause 6.6.3), and therefore, it shall accept NF Profiles containing attributes whose type may be unknown to the NRF, and those attributes shall be stored as part of the NF's profile data in NRF."
+  },
+  {
+    "keywords": [
+      "OPTIONS request",
+      "nrfFeatures"
+    ],
+    "sentence": "Before an NF Instance registers its NF Profile in NRF, the NF Instance should check the capabilities of the NRF by issuing an OPTIONS request to the \"nf-instances\" resource (see clause 6.1.3.2.3.2), unless the NF Instance already sent a Bootstrapping Request to the NRF and received the nrfFeatures attribute in the response."
+  },
+  {
+    "keywords": [
+      "Rel-16",
+      "nfServices"
+    ],
+    "sentence": "A Rel-16 NF needs to register the list of NF Service Instances in the \"nfServices\" array attribute towards an NRF not supporting the Service-Map feature (i.e. a Rel-15 NRF)."
+  },
+  {
+    "keywords": [
+      "nfType",
+      "NRF"
+    ],
+    "sentence": "a)\tthe registering NRF shall set the nfType to \"NRF\" in the nfProfile;"
+  },
+  {
+    "keywords": [
+      "nfService",
+      "nnrf-disc",
+      "nnrf-nfm"
+    ],
+    "sentence": "b)\tthe registering NRF shall set the nfService to contain \"nnrf-disc\", \"nnrf-nfm\" and optionally \"nnrf-oauth2\" in the nfProfile;"
+  },
+  {
+    "keywords": [
+      "nrfInfo",
+      "include"
+    ],
+    "sentence": "c)\tthe registering NRF may include nrfInfo which contains the information of e.g. udrInfo, udmInfo, ausfInfo, amfInfo, smfInfo, upfInfo, pcfInfo, bsfInfo, nefInfo, chfInfo, pcscfInfo, lmfInfo, gmlcInfo, aanfInfo, nfInfo and nsacfInfo in the nfProfile locally configured in the NRF or the NRF received during registration of other NFs, this means the registering NRF is able to provide service for discovery of NFs subject to that information;"
+  },
+  {
+    "keywords": [
+      "nfType",
+      "forwarding"
+    ],
+    "sentence": "d) if the NRF receives an NF registration with the nfType set to \"NRF\", the NRF shall use the information contained in the nfProfile to target the registering NRF when forwarding or redirecting NF service discovery request."
+  },
+  {
+    "keywords": [
+      "sharedDataId",
+      "globally unique"
+    ],
+    "sentence": "The variable {sharedDataId} represents an identifier, provided by the NF Service Consumer that shall be globally unique inside the PLMN of the NRF where the NF is being registered."
+  },
+  {
+    "keywords": [
+      "sharedDataId",
+      "UUID v4"
+    ],
+    "sentence": "The format of the sharedDataId shall be a Universally Unique Identifier (UUID) version 4, as described in IETF RFC 9562 [18]."
+  },
+  {
+    "keywords": [
+      "PUT request",
+      "SharedData"
+    ],
+    "sentence": "The content of the PUT request shall contain a representation of the SharedData to be created."
+  },
+  {
+    "keywords": [
+      "SharedData JSON",
+      "400 Bad Request"
+    ],
+    "sentence": "If the registration of the Shared Data fails at the NRF due to errors in the encoding of the SharedData JSON object, the NRF shall return \"400 Bad Request\" status code with the ProblemDetails IE providing details of the error."
+  },
+  {
+    "keywords": [
+      "Shared Data",
+      "403 Forbidden"
+    ],
+    "sentence": "If the Shared Data is not authorized with write access to the requesting NF (e.g. the Shared Data is shared to one specific NF Set while the requesting NF is not in that NF Set), the NRF shall return \"403 Forbidden\" status code with the ProblemDetails IE providing details of the error."
+  },
+  {
+    "keywords": [
+      "500 Internal Server Error"
+    ],
+    "sentence": "If the registration of the Shared Data fails at the NRF due to NRF internal errors, the NRF shall return \"500 Internal Server Error\" status code with the ProblemDetails IE providing details of the error."
+  },
+  {
+    "keywords": [
+      "PUT",
+      "resource URI",
+      "NF Instance"
+    ],
+    "sentence": "The NF Service Consumer shall send a PUT request to the resource URI representing the NF Instance."
+  },
+  {
+    "keywords": [
+      "representation",
+      "NF Instance",
+      "PUT request"
+    ],
+    "sentence": "The content of the PUT request shall contain a representation of the NF Instance to be completely replaced in the NRF."
+  },
+  {
+    "keywords": [
+      "NFProfile JSON",
+      "encoding",
+      "400 Bad Request"
+    ],
+    "sentence": "If the update of the NF instance fails at the NRF due to errors in the encoding of the NFProfile JSON object, the NRF shall return \"400 Bad Request\" status code with the ProblemDetails IE providing details of the error."
+  },
+  {
+    "keywords": [
+      "PATCH",
+      "resource URI",
+      "NF Instance"
+    ],
+    "sentence": "The NF Service Consumer shall send a PATCH request to the resource URI representing the NF Instance."
+  },
+  {
+    "keywords": [
+      "add/delete/replace",
+      "NF Profile",
+      "operations"
+    ],
+    "sentence": "The content of the PATCH request shall contain the list of operations (add/delete/replace) to be applied to the NF Profile of the NF Instance; these operations may be directed to individual parameters of the NF Profile or to the list of services (and their parameters) offered by the NF Instances."
+  },
+  {
+    "keywords": [
+      "atomic",
+      "operations"
+    ],
+    "sentence": "In order to leave the NF Profile in a consistent state, all the operations specified by the PATCH request body shall be executed atomically."
+  },
+  {
+    "keywords": [
+      "If-Match",
+      "entity-tag"
+    ],
+    "sentence": "The NF Service Consumer should include a \"If-Match\" HTTP header carrying the latest entity-tag received from NRF for the NF profile to which the PATCH document shall be applied."
+  },
+  {
+    "keywords": [
+      "nfInstanceID",
+      "404 Not Found"
+    ],
+    "sentence": "If the NF Instance, identified by the \"nfInstanceID\", is not found in the list of registered NF Instances in the NRF's database, the NRF shall return \"404 Not Found\" status code with the ProblemDetails IE providing details of the error."
+  },
+  {
+    "keywords": [
+      "If-Match",
+      "entity-tag",
+      "412 Precondition Failed"
+    ],
+    "sentence": "If \"If-Match\" header is received with an entity tag different from the entity-tag in NRF for NF profile of the target NF instance, the NRF shall return \"412 Precondition Failed\" status code with the ProblemDetails IE providing details of the error."
+  },
+  {
+    "keywords": [
+      "non-existing IE",
+      "409 Conflicting"
+    ],
+    "sentence": "If no precondition was defined in the request and another confliction has been detected (e.g. to change value of a non-existing IE), the NRF shall return \"409 Conflicting\" status code with the ProblemDetails IE providing details of the error."
+  },
+  {
+    "keywords": [
+      "Vendor-Specific attributes",
+      "allow updating"
+    ],
+    "sentence": "The NRF shall allow updating Vendor-Specific attributes (see 3GPP TS 29.500 [4], clause 6.6.3) that may exist in the NF Profile of a registered NF Instance."
+  },
+  {
+    "keywords": [
+      "heart-beat",
+      "periodically"
+    ],
+    "sentence": "Each NF that has previously registered in NRF shall contact the NRF periodically (heart-beat), by invoking the NFUpdate service operation, in order to show that the NF is still operative."
+  },
+  {
+    "keywords": [
+      "time interval",
+      "registration"
+    ],
+    "sentence": "The time interval at which the NRF shall be contacted is deployment-specific, and it is returned by the NRF to the NF Service Consumer as a result of a successful registration."
+  },
+  {
+    "keywords": [
+      "SUSPENDED",
+      "heart-beat interval"
+    ],
+    "sentence": "When the NRF detects that a given NF has not updated its profile for a configurable amount of time (longer than the heart-beat interval), the NRF changes the status of the NF to SUSPENDED and considers that the NF and its services can no longer be discovered by other NFs via the NFDiscovery service."
+  },
+  {
+    "keywords": [
+      "heart-beat interval",
+      "return new value"
+    ],
+    "sentence": "If the NRF modifies the heart-beat interval value of a given NF instance currently registered (e.g. as a result of an OA&M operation), it shall return the new value to the registered NF in the response of the next periodic heart-beat interaction received from that NF and, until then, the NRF shall apply the heart-beat check procedure according to the original interval value."
+  },
+  {
+    "keywords": [
+      "nfStatus",
+      "REGISTERED",
+      "UNDISCOVERABLE"
+    ],
+    "sentence": "The content of the PATCH request shall contain a \"replace\" operation on the \"nfStatus\" attribute of the NF Profile of the NF Instance, and set it to the value \"REGISTERED\" or \"UNDISCOVERABLE\"."
+  },
+  {
+    "keywords": [
+      "If-Match",
+      "Heart-Beat",
+      "must not include"
+    ],
+    "sentence": "The NF Service Consumer shall not include \"If-Match\" HTTP header in the Heart-Beat request if the request is not modifying any attribute in the NF profile."
+  },
+  {
+    "keywords": [
+      "entity tag",
+      "not generate"
+    ],
+    "sentence": "The NRF shall not generate a new entity tag for the NF profile in Heart-Beat operation if no attribute is modified."
+  },
+  {
+    "keywords": [
+      "NF Instance ID",
+      "resource",
+      "delete"
+    ],
+    "sentence": "It is executed by deleting a given resource identified by a \"NF Instance ID\"."
+  },
+  {
+    "keywords": [
+      "DELETE",
+      "resource URI",
+      "NF Instance"
+    ],
+    "sentence": "1.\tThe NF Service Consumer shall send a DELETE request to the resource URI representing the NF Instance."
+  },
+  {
+    "keywords": [
+      "request body",
+      "empty"
+    ],
+    "sentence": "The request body shall be empty."
+  },
+  {
+    "keywords": [
+      "204 No Content",
+      "success"
+    ],
+    "sentence": "2a.\tOn success, \"204 No Content\" shall be returned."
+  },
+  {
+    "keywords": [
+      "response body",
+      "empty"
+    ],
+    "sentence": "The response body shall be empty."
+  },
+  {
+    "keywords": [
+      "nfInstanceID",
+      "404 Not Found"
+    ],
+    "sentence": "-\tIf the NF Instance, identified by the \"nfInstanceID\", is not found in the list of registered NF Instances in the NRF's database, the NRF shall return \"404 Not Found\" status code with the ProblemDetails IE providing details of the error."
+  },
+  {
+    "keywords": [
+      "3xx",
+      "Location header"
+    ],
+    "sentence": "-\tIn the case of redirection, the NRF shall return 3xx status code, which shall contain a Location header with an URI pointing to the endpoint of another NRF service instance."
+  },
+  {
+    "keywords": [
+      "Shared Data",
+      "403 Forbidden",
+      "write access"
+    ],
+    "sentence": "-\tIf the Shared Data is not authorized with write access to the requesting NF (e.g. the Shared Data is shared to one specific NF Set while the requesting NF is not in that NF Set), the NRF shall return \"403 Forbidden\" status code with the ProblemDetails IE providing details of the error."
+  },
+  {
+    "keywords": [
+      "nfInstanceURI",
+      "registration",
+      "new profile data"
+    ],
+    "sentence": "These data shall contain the nfInstanceURI of the NF Instance, an indication of the event being notified (\"registration\"), and the new profile data (including, among others, the services offered by the NF Instance)."
+  },
+  {
+    "keywords": [
+      "NFInstanceID",
+      "profile change",
+      "new profile data"
+    ],
+    "sentence": "For notifications of changes of the profile of a NF Instance, the request body shall include the NFInstanceID of the NF Instance whose profile was changed, an indication of the event being notified (\"profile change\"), and the new profile data."
+  },
+  {
+    "keywords": [
+      "NFInstanceID",
+      "deregistration"
+    ],
+    "sentence": "For notifications of deregistration of the NF Instance from NRF, the request body shall include the NFInstanceID of the deregistered NF Instance, and an indication of the event being notified (\"deregistration\")."
+  },
+  {
+    "keywords": [
+      "NFStatus",
+      "CANARY_RELEASE",
+      "NF_PROFILE_CHANGED"
+    ],
+    "sentence": "When the NF Instance changes its NFStatus, the NRF notifies subscribing entities with an \"NF_PROFILE_CHANGED\" event, except if the new NFStatus changes to \"CANARY_RELEASE\" and the subscribing entity does not support the \"Canary-Release\" feature (see clause 6.1.9); in such case, the NRF notifies the subscribing entities with an \"NF_DEREGISTERED\" event (see clause 6.1.6.3.6)."
+  },
+  {
+    "keywords": [
+      "NF_REGISTERED",
+      "CANARY_RELEASE"
+    ],
+    "sentence": "When an NF Instance is newly registered in NRF, the NRF notifies subscribing entities with an \"NF_REGISTERED\" event, except if such NF instance newly registers with status \"CANARY_RELEASE\" and the subscribing entity does not support the \"Canary-Release\" feature; in such case, the NRF does not send an \"NF_REGISTERED\" event to the subscribing entity."
+  },
+  {
+    "keywords": [
+      "NFServiceStatus",
+      "CANARY_RELEASE",
+      "NF_PROFILE_CHANGED"
+    ],
+    "sentence": "When an NF Service Instance changes its NFServiceStatus to \"CANARY_RELEASE\", and the subscribing entity does not support the \"Canary-Release\" feature, the NRF sends a notification with an \"NF_PROFILE_CHANGED\" event that removes such NF Service Instance from the NF profile, so the subscribing entity can remove such instance from the list of available service instances of the corresponding NF producer."
+  },
+  {
+    "keywords": [
+      "UNDISCOVERABLE",
+      "shutdownTime"
+    ],
+    "sentence": "When a subscribing entity receives a notification indicating the NF Instance (or the NF Service Instance) changes its NFStatus (or NFServiceStatus) to \"UNDISCOVERABLE\" together with a \"shutdownTime\" attribute, the subscribing entity may take this \"shutdownTime\" into account for corresponding actions, e.g. smoothly move the resources (e.g. PDU sessions) currently served by the to-be-shutdown NF Instance (or NF Service Instance) to any other candidate NF Instance (or NF Service Instance) within the indicated shutdown time period."
+  },
+  {
+    "keywords": [
+      "conditionEvent",
+      "NotificationData"
+    ],
+    "sentence": "In that case, the NRF indicates in the notification data whether the notification is due to the NF Instance to newly start or stop matching the subscription condition (i.e. based on the presence of the \"conditionEvent\" attribute of the NotificationData)."
+  },
+  {
+    "keywords": [
+      "entire new NF Profile",
+      "delta changes"
+    ],
+    "sentence": "The notification of changes of the profile may be done by the NRF either by sending the entire new NF Profile, or by indicating a number of \"delta\" changes (see clause 6.1.6.2.17) from an existing NF Profile that might have been previously received by the NF Service Consumer during an NFDiscovery search operation (see clause 5.3.2.2)."
+  },
+  {
+    "keywords": [
+      "delta changes",
+      "ignored",
+      "NF Service Instance"
+    ],
+    "sentence": "If the NF Service Consumer receives \"delta\" changes related to an NF Service Instance (other than adding a new NF Service Instance) that had not been previously discovered, those changes shall be ignored by the NF Service Consumer, but any other \"delta\" changes related to NF Service Instances previously discovered or adding a new NF Service Instance shall be applied."
+  },
+  {
+    "keywords": [
+      "allowedNfTypes",
+      "allowedPlmns",
+      "NF_PROFILE_CHANGED"
+    ],
+    "sentence": "Change of authorization attributes (allowedNfTypes, allowedNfDomains, allowedNssais, allowedPlmns etc) shall trigger a \"NF_PROFILE_CHANGED\" notification from NRF, if the change of the NF Profile results in that the NF Instance starts or stops being authorized to be accessed by an NF having subscribed to be notified about NF profile changes."
+  },
+  {
+    "keywords": [
+      "authorization attributes",
+      "no notification"
+    ],
+    "sentence": "Otherwise change of authorization attributes shall not trigger notification."
+  },
+  {
+    "keywords": [
+      "allowedXXX",
+      "completeProfileSubscription",
+      "authorization"
+    ],
+    "sentence": "The notifications of new registrations, or updates of existing registrations, shall not include the content (or the changes) of the authorization attributes (\"allowedXXX\" atributes) of the target NF profile being monitored, unless the subscribing entity explicitly requested so, in the \"completeProfileSubscription\" attribute in the subscription request message, and the NRF authorized such a request."
+  },
+  {
+    "keywords": [
+      "204 No content",
+      "NF Service Consumer"
+    ],
+    "sentence": "On success, \"204 No content\" shall be returned by the NF Service Consumer."
+  },
+  {
+    "keywords": [
+      "nfStatusNotificationUri",
+      "404 Not Found"
+    ],
+    "sentence": "If the NF Service Consumer does not consider the \"nfStatusNotificationUri\" as a valid notification URI (e.g., because the URI does not belong to any of the existing subscriptions created by the NF Service Consumer in the NRF), the NF Service Consumer shall return \"404 Not Found\" status code with the ProblemDetails IE providing details of the error."
+  },
+  {
+    "keywords": [
+      "3xx",
+      "Location header",
+      "URI"
+    ],
+    "sentence": "In the case of redirection, the NF service consumer shall return 3xx status code, which shall contain a Location header with an URI pointing to the endpoint of another NF service consumer endpoint."
+  },
+  {
+    "keywords": [
+      "subscriptionID",
+      "resource"
+    ],
+    "sentence": "It is executed by deleting a given resource identified by a \"subscriptionID\"."
+  },
+  {
+    "keywords": [
+      "DELETE",
+      "URI",
+      "Location header"
+    ],
+    "sentence": "The operation is invoked by issuing a DELETE request on the URI representing the specific subscription received in the Location header field of the \"201 Created\" response received during a successful subscription (see clause 5.2.2.5)."
+  },
+  {
+    "keywords": [
+      "NF Service Consumer",
+      "DELETE request"
+    ],
+    "sentence": "The NF Service Consumer shall send a DELETE request to the resource URI representing the individual subscription."
+  },
+  {
+    "keywords": [
+      "request body",
+      "empty"
+    ],
+    "sentence": "The request body shall be empty."
+  },
+  {
+    "keywords": [
+      "204 No Content",
+      "success"
+    ],
+    "sentence": "On success, \"204 No Content\" shall be returned."
+  },
+  {
+    "keywords": [
+      "response body",
+      "empty"
+    ],
+    "sentence": "The response body shall be empty."
+  },
+  {
+    "keywords": [
+      "subscriptionID",
+      "404 Not Found",
+      "ProblemDetails"
+    ],
+    "sentence": "-\tIf the subscription, identified by the \"subscriptionID\", is not found in the list of active subscriptions in the NRF's database, the NRF shall return \"404 Not Found\" status code with the ProblemDetails IE providing details of the error."
+  },
+  {
+    "keywords": [
+      "redirection",
+      "3xx",
+      "Location header"
+    ],
+    "sentence": "-\tIn the case of redirection, the NRF shall return 3xx status code, which shall contain a Location header with an URI pointing to the endpoint of another NRF service instance."
+  },
+  {
+    "keywords": [
+      "different PLMN",
+      "subscriptionID"
+    ],
+    "sentence": "The subscription removal in a different PLMN is done by deleting a resource identified by a \"subscriptionID\", in the NRF of the Home PLMN."
+  },
+  {
+    "keywords": [
+      "PLMN",
+      "SNPN",
+      "MCC/MNC/NID"
+    ],
+    "sentence": "For that, step 1 in clause 5.2.2.7.2 is executed (send a DELETE request to the NRF in the Serving PLMN); this request shall include the identity of the PLMN or SNPN of the home NRF (MCC/MNC/NID values) as component values of the subscriptionID (see clause 5.2.2.5.3)."
+  },
+  {
+    "keywords": [
+      "subscriptionID",
+      "PLMN identity",
+      "Home PLMN"
+    ],
+    "sentence": "In this step, the subscriptionID sent to the NRF in the Home PLMN shall not contain the identity of the PLMN (i.e., it shall be the same subscriptionID value as originally generated by the NRF in the Home PLMN)."
+  },
+  {
+    "keywords": [
+      "forward",
+      "subscriptionID"
+    ],
+    "sentence": "If the subscription was created in a different NRF in the HPLMN than the NRF in the HPLMN that receives the subscription delete request, the latter shall forward the request received from the NRF in the serving PLMN towards the NRF in the HPLMN holding the subscription, using the information included in the subscriptionID (see clause 5.2.2.5.3)."
+  },
+  {
+    "keywords": [
+      "subscriptionID",
+      "same value"
+    ],
+    "sentence": "The subscriptionID value in the request forwarded to the NRF in the HPLMN holding the subscription shall contain the same value as originally generated by the latter."
+  },
+  {
+    "keywords": [
+      "HTTP GET",
+      "resource URI",
+      "nf-instances"
+    ],
+    "sentence": "The NF Service Consumer shall send an HTTP GET request to the resource URI \"nf-instances\" collection resource."
+  },
+  {
+    "keywords": [
+      "nf-type",
+      "pagination",
+      "query parameters"
+    ],
+    "sentence": "The optional input filter criteria (e.g. \"nf-type\") and pagination parameters for the retrieval request may be included in query parameters."
+  },
+  {
+    "keywords": [
+      "NF type",
+      "maximum number",
+      "subset"
+    ],
+    "sentence": "The operation may apply to the whole set of registered NF instances or only to a subset of the NF instances, based on a given NF type and/or maximum number of NF instances to be returned."
+  },
+  {
+    "keywords": [
+      "200 OK",
+      "success"
+    ],
+    "sentence": "On success, \"200 OK\" shall be returned."
+  },
+  {
+    "keywords": [
+      "response body",
+      "URI",
+      "nf-type"
+    ],
+    "sentence": "The response body shall contain the URI (conforming to the resource URI structure as described in clause 5.2.2.9.1) of each registered NF in the NRF that satisfy the retrieval filter criteria (e.g., all NF instances of the same NF type), or an empty list if there are no NFs to return in the query result (e.g., because there are no registered NFs in the NRF, or because there are no matching NFs of the type specified in the \"nf-type\" query parameter, currently registered in the NRF)."
+  },
+  {
+    "keywords": [
+      "total count",
+      "filter criteria"
+    ],
+    "sentence": "The total count of items satisfying the filter criteria (e.g. \"nf-type\") should be returned in the response."
+  },
+  {
+    "keywords": [
+      "403 Forbidden",
+      "authorization"
+    ],
+    "sentence": "If the NF Service Consumer is not allowed to retrieve the registered NF instances, the NRF shall return \"403 Forbidden\" status code."
+  },
+  {
+    "keywords": [
+      "400 Bad Request",
+      "query parameters",
+      "ProblemDetails"
+    ],
+    "sentence": "If the NF Instance list retrieval fails at the NRF due to errors in the input data in the URI query parameters, the NRF shall return \"400 Bad Request\" status code with the ProblemDetails IE providing details of the error."
+  },
+  {
+    "keywords": [
+      "500 Internal Server Error",
+      "internal errors",
+      "ProblemDetails"
+    ],
+    "sentence": "If the discovery request fails at the NRF due to NRF internal errors, the NRF shall return \"500 Internal Server Error\" status code with the ProblemDetails IE providing details of the error."
+  },
+  {
+    "keywords": [
+      "3xx",
+      "Location header",
+      "redirection"
+    ],
+    "sentence": "In the case of redirection, the NRF shall return 3xx status code, which shall contain a Location header with an URI pointing to the endpoint of another NRF service instance."
+  },
+  {
+    "keywords": [
+      "NF profile",
+      "registered NF instance"
+    ],
+    "sentence": "This service operation allows the retrieval of the NF profile of a given NF instance currently registered in NRF."
+  },
+  {
+    "keywords": [
+      "nfInstanceId",
+      "HTTP GET",
+      "resource URI"
+    ],
+    "sentence": "1.\tThe NF Service Consumer shall send an HTTP GET request to the resource URI \"nf-instances/{nfInstanceId}\"."
+  },
+  {
+    "keywords": [
+      "200 OK",
+      "status code"
+    ],
+    "sentence": "2a.    On success, \"200 OK\" shall be returned."
+  },
+  {
+    "keywords": [
+      "response body",
+      "NF profile",
+      "nfInstanceId"
+    ],
+    "sentence": "The response body shall contain the NF profile of the NF instance identified in the request."
+  },
+  {
+    "keywords": [
+      "403 Forbidden",
+      "authorization"
+    ],
+    "sentence": "If the NF Service Consumer is not allowed to retrieve the NF profile of this specific registered NF instance, the NRF shall return \"403 Forbidden\" status code."
+  },
+  {
+    "keywords": [
+      "500 Internal Server Error",
+      "ProblemDetails",
+      "internal errors"
+    ],
+    "sentence": "If the NF Profile retrieval fails at the NRF due to NRF internal errors, the NRF shall return \"500 Internal Server Error\" status code with the ProblemDetails IE providing details of the error."
+  },
+  {
+    "keywords": [
+      "3xx status code",
+      "Location header",
+      "URI"
+    ],
+    "sentence": "In the case of redirection, the NRF shall return 3xx status code, which shall contain a Location header with an URI pointing to the endpoint of another NRF service instance."
+  },
+  {
+    "keywords": [
+      "nf-instances",
+      "query parameters"
+    ],
+    "sentence": "The NF Service Consumer shall send an HTTP GET request to the resource URI \"nf-instances\" collection resource."
+  },
+  {
+    "keywords": [
+      "input filter criteria",
+      "query parameters"
+    ],
+    "sentence": "The input filter criteria for the discovery request shall be included in query parameters."
+  },
+  {
+    "keywords": [
+      "query parameters",
+      "ignore unsupported"
+    ],
+    "sentence": "When certain query parameters in the discovery request are not supported by the NRF, the NRF shall ignore the unsupported query parameters and continue processing the request with the rest of the query parameters."
+  },
+  {
+    "keywords": [
+      "200 OK",
+      "response body",
+      "validity period"
+    ],
+    "sentence": "The response body shall contain a validity period, during which the search result can be cached by the NF Service Consumer, and an array of NF Profile objects, and/or a map of NFInstanceInfo objects of NF instances (if the NF service consumer indicated support of the Enh-NF-Discovery feature in the request) that satisfy the search filter criteria (e.g., all NF Instances offering a certain NF Service name in REGISTERED status, or empty array in case search filter criteria do not match a NF Instance in REGISTERED status)."
+  },
+  {
+    "keywords": [
+      "ignored query parameters",
+      "indication"
+    ],
+    "sentence": "If the NRF has ignored certain unsupported query parameter(s) when processing the discovery request, the NRF may additionally include the indication of ignored unsupported query parameters in the search result."
+  },
+  {
+    "keywords": [
+      "NF type",
+      "403 Forbidden"
+    ],
+    "sentence": "- If the NF Service Consumer is not allowed to discover the NF services for the requested NF type provided in the query parameters, the NRF shall return \"403 Forbidden\" response."
+  },
+  {
+    "keywords": [
+      "input data",
+      "URI query parameters",
+      "400 Bad Request"
+    ],
+    "sentence": "- If the discovery request fails at the NRF due to errors in the input data in the URI query parameters, the NRF shall return \"400 Bad Request\" status code with the ProblemDetails IE providing details of the error."
+  },
+  {
+    "keywords": [
+      "verification",
+      "INVALID_CLIENT",
+      "400 Bad Request"
+    ],
+    "sentence": "If the verification is unsuccessful, the request shall be rejected with \"400 Bad Request\" status code and the \"cause\" attribute set to \"INVALID_CLIENT\"."
+  },
+  {
+    "keywords": [
+      "NF Profile",
+      "udrInfo",
+      "NF type"
+    ],
+    "sentence": "The NF Profile objects returned in a successful result shall contain generic data of each NF Instance, applicable to any NF type, and it may also contain NF-specific data, for those NF Instances belonging to a specific type (e.g., the attribute \"udrInfo\" is typically present in the NF Profile when the type of the NF Instance takes the value \"UDR\")."
+  },
+  {
+    "keywords": [
+      "customInfo",
+      "NF Profiles"
+    ],
+    "sentence": "For those NF Instances, the \"customInfo\" attribute shall be returned by NRF, if available, as part of the NF Profiles returned in the discovery response."
+  },
+  {
+    "keywords": [
+      "Vendor-Specific",
+      "NF Profile"
+    ],
+    "sentence": "The NRF shall also include, in the returned NF Profile objects, the Vendor-Specific attributes (see 3GPP TS 29.500 [4], clause 6.6.3) that may have been provided by the registered NF Instances."
+  },
+  {
+    "keywords": [
+      "target-nf-instance-id",
+      "nrf-disc-uri"
+    ],
+    "sentence": "If the response includes a map of NFInstanceInfo objects of NF instances, the NF Service Consumer may retrieve the NF profiles by issuing service discovery requests with the target-nf-instance-id parameter identifying the target NF Instance ID, or with the target-nf-instance-id-list parameter identifying a list of target NF Instance IDs held by the same NRF; the service discovery request shall also include the nrf-disc-uri parameter set to the API URI of the Nnrf_NFDiscovery service of the NRF holding the NF profile(s), if the nrfDiscApiUri attribute was received in the NFInstanceInfo object and if the service discovery request is addressed to a different NRF than the NRF holding the NF profile(s)."
+  },
+  {
+    "keywords": [
+      "IP addresses",
+      "other PLMNs",
+      "shall not include"
+    ],
+    "sentence": "The NRF in the home PLMN (or more generally in the target PLMN) shall not include IP addresses of NF (service) instances in NF profiles it includes in NF Discovery Response towards other PLMNs."
+  },
+  {
+    "keywords": [
+      "BsfInfo",
+      "serviceScenarioInd"
+    ],
+    "sentence": "If a BSF instance with a map of BsfInfo objects is discovered and the BsfInfo object matching the query parameters contains the \"serviceScenarioInd\" attribute, the NRF shall only include in the returned NF profile the BsfInfo objects with the same \"serviceScenarioInd\" values as the matched BsfInfo object."
+  },
+  {
+    "keywords": [
+      "target-plmn-list",
+      "PLMN identity"
+    ],
+    "sentence": "This request shall include the identity of the PLMN of the home NRF in the query parameter \"target-plmn-list\" of the URI."
+  },
+  {
+    "keywords": [
+      "access token",
+      "401 Unauthorized"
+    ],
+    "sentence": "If the NRF in Serving PLMN knows that Oauth2-based authorization is required for accessing the NF Discovery service of the NRF in Home PLMN, e.g. by learning this during an earlier Bootstrapping procedure or local configuration, and if the request received at the NRF in Serving PLMN does not include an access token, the NRF in Serving PLMN may reject the request with a 401 Unauthorized as specified in clause 6.7.3 of 3GPP TS 29.500 [4]."
+  },
+  {
+    "keywords": [
+      "DNN",
+      "Operator Identifier",
+      "PLMN Id"
+    ],
+    "sentence": "When the NRF receives a service discovery request for an SMF where the query parameter DNN contains an Operator Identifier set to a PLMN Id other than its PLMN Id, the NRF may further query another NRF in a target PLMN (e.g. identified by the OI), to discover the SMF(s) in that target PLMN."
+  },
+  {
+    "keywords": [
+      "indComWithDelDiscReq",
+      "indComWoDelDiscReq"
+    ],
+    "sentence": "If either the indComWithDelDiscReq or the indComWoDelDiscReq IE is included in the search result, the search result may also include:"
+  },
+  {
+    "keywords": [
+      "limit",
+      "max-payload-size",
+      "max-payload-size-ext"
+    ],
+    "sentence": "- lower the value of query parameters impacting the max number of candidates/max size of discovery result, e.g. the limit, max-payload-size and max-payload-size-ext query parameters, according to its own capability; and"
+  },
+  {
+    "keywords": [
+      "Service-Map",
+      "Enh-NF-Discovery",
+      "Allowed-ruleset"
+    ],
+    "sentence": "- clear the feature bit impacting the format of the discovery result, e.g. \"Service-Map\", \"Enh-NF-Discovery\", \"Allowed-ruleset\", \"DNN-List-Optimization\" or \"Shared-Data\", if not supported."
+  },
+  {
+    "keywords": [
+      "307 Temporary Redirect",
+      "Location header"
+    ],
+    "sentence": "The 307 Temporary Redirect response shall contain a Location header field, the host part of the URI in the Location header field represents NRF-3."
+  },
+  {
+    "keywords": [
+      "scp-domain-routing-info",
+      "GET request"
+    ],
+    "sentence": "The Service Consumer (i.e. SCP) shall send an HTTP GET request to the resource URI \"scp-domain-routing-info\" document resource."
+  },
+  {
+    "keywords": [
+      "scp-domain-routing-info",
+      "local=true"
+    ],
+    "sentence": "The Service Consumer (i.e. SCP) shall send an HTTP GET request to the resource URI \"scp-domain-routing-info\" document resource with \"local\" query parameter set to value \"true\"."
+  },
+  {
+    "keywords": [
+      "SCP Domain Routing Info Subscriptions",
+      "POST request"
+    ],
+    "sentence": "The Service Consumer (i.e. SCP) shall send a POST request to the URI representing the \"SCP Domain Routing Info Subscriptions\" collection resource."
+  },
+  {
+    "keywords": [
+      "callback URI",
+      "request body"
+    ],
+    "sentence": "The request body shall contain the callback URI on the Service Consumer to receive the notifications."
+  },
+  {
+    "keywords": [
+      "localInd",
+      "true"
+    ],
+    "sentence": "To create a subscription for changes of local SCP Domain Routing Information, the request body shall contain the \"localInd\" with value \"true\"."
+  },
+  {
+    "keywords": [
+      "notification",
+      "localInd:true"
+    ],
+    "sentence": "The request body shall contain the updated SCP Domain Routing Information."
+  },
+  {
+    "keywords": [
+      "localInd",
+      "notification"
+    ],
+    "sentence": "The request body shall contain the \"localInd\" IE with value \"true\" if the notification is for a change of local SCP Domain Routing Information."
+  },
+  {
+    "keywords": [
+      "DELETE",
+      "request body empty"
+    ],
+    "sentence": "The Service Consumer (e.g. SCP or NRF) shall send a DELETE request to the resource URI representing the individual subscription. The request body shall be empty."
+  },
+  {
+    "keywords": [
+      "reuse previous result",
+      "SHOULD"
+    ],
+    "sentence": "The service consumer should reuse the previous result if input query parameters in the new service discovery request are the same as used for the previous search and the validity period of the result is not expired."
+  },
+  {
+    "keywords": [
+      "avoid multiple requests",
+      "same query parameters",
+      "SHOULD"
+    ],
+    "sentence": "The NF Service Consumer should avoid to send multiple NF discovery requests with the same query parameters to NRF simultaneously."
+  },
+  {
+    "keywords": [
+      "cached profiles",
+      "authorization parameters",
+      "shall check"
+    ],
+    "sentence": "If an SCP receives complete NF profiles (including, e.g. the authorization attributes) from the NRF (see clauses 5.3.2.2.2 and 5.2.2.5.2), the SCP may use these cached profiles to serve new service requests received from NFs with different requester's information (e.g. different NF type, domain, S-NSSAI), but if it does so, the SCP shall check the authorization parameters of the complete profiles to ascertain that the requesting NFs are authorized to access the related NF services."
+  },
+  {
+    "keywords": [
+      "POST",
+      "Token Endpoint"
+    ],
+    "sentence": "The NF Service Consumer shall send a POST request to the \"Token Endpoint\", as described in IETF RFC 6749 [16], clause 3.2."
+  },
+  {
+    "keywords": [
+      "Token Endpoint",
+      "{nrfApiRoot}/oauth2/token"
+    ],
+    "sentence": "The \"Token Endpoint\" URI shall be:\n\n{nrfApiRoot}/oauth2/token\n\nwhere {nrfApiRoot} represents the concatenation of the \"scheme\" and \"authority\" components of the NRF, as defined in IETF RFC 3986 [17]."
+  },
+  {
+    "keywords": [
+      "parameters",
+      "Table 6.3.5.2.2-1"
+    ],
+    "sentence": "The parameters included in the Access Token Request shall comply with the requirements specified in Table 6.3.5.2.2-1."
+  },
+  {
+    "keywords": [
+      "TLS",
+      "mutual authentication"
+    ],
+    "sentence": "The NF Service Consumer shall use TLS for mutual authentication with the NRF in order to access this endpoint, if the PLMN uses protection at the transport layer."
+  },
+  {
+    "keywords": [
+      "NDS",
+      "physical security"
+    ],
+    "sentence": "Otherwise, the NF Service Consumer shall use NDS or physical security to mutually authenticate with the NRF as specified in clause 13.3.1 of 3GPP TS 33.501 [15]."
+  },
+  {
+    "keywords": [
+      "unsupported parameters",
+      "ignore"
+    ],
+    "sentence": "When certain parameters in the Access Token Request are not supported by the NRF, the NRF shall ignore the unsupported parameters and continue processing the request with the rest of the parameters."
+  },
+  {
+    "keywords": [
+      "NF type",
+      "public key certificate"
+    ],
+    "sentence": "The NRF may verify that the input attributes (e.g. NF type) in the access token request match with the corresponding ones in the public key certificate of the NF service consumer."
+  },
+  {
+    "keywords": [
+      "verification",
+      "400 Bad Request",
+      "invalid_client"
+    ],
+    "sentence": "If the verification is successful, other authorization check shall be performed, otherwise, the request shall be rejected immediately with \"400 Bad Request\" status code, and \"error\" attribute set to \"invalid_client\"."
+  },
+  {
+    "keywords": [
+      "200 OK",
+      "access token",
+      "Bearer"
+    ],
+    "sentence": "On success, \"200 OK\" shall be returned, the content of the POST response shall contain the requested access token and the token type set to value \"Bearer\"."
+  },
+  {
+    "keywords": [
+      "expiration time",
+      "SHOULD"
+    ],
+    "sentence": "-\tshould contain the expiration time for the token as indicated in IETF RFC 6749 [16] unless the expiration time of the token is made available by other means (e.g. deployment-specific documentation); and"
+  },
+  {
+    "keywords": [
+      "NF service name(s)",
+      "scope"
+    ],
+    "sentence": "-\tshall contain the NF service name(s) of the requested NF service producer(s), if it is different from the scope included in the access token request (see IETF RFC 6749 [16])."
+  },
+  {
+    "keywords": [
+      "access token",
+      "JWT"
+    ],
+    "sentence": "The access token shall be a JSON Web Token (JWT) as specified in IETF RFC 7519 [25]."
+  },
+  {
+    "keywords": [
+      "claims",
+      "JWS"
+    ],
+    "sentence": "The access token returned by the NRF shall include the claims encoded as a JSON object as specified in clause 6.3.5.2.4 and then shall be secured with a digital signature or a Message Authentication Code using JWS as specified in IETF RFC 7515 [24] and in clause 13.4.1 of 3GPP TS 33.501 [15]."
+  },
+  {
+    "keywords": [
+      "JWS Compact Serialization"
+    ],
+    "sentence": "The access token secured with a digital signature or a Message Authentication Code shall be converted to the JWS Compact Serialization encoding as a string as specified in clause 7.1 of IETF RFC 7515 [24]."
+  },
+  {
+    "keywords": [
+      "400 Bad Request",
+      "401 Unauthorized",
+      "JSON object"
+    ],
+    "sentence": "-\tIf the access token request fails at the NRF, the NRF shall return \"400 Bad Request\" or \"401 Unauthorized\" status code, including in the response content a JSON object that provides details about the specific error that occurred."
+  },
+  {
+    "keywords": [
+      "3xx",
+      "Location header",
+      "URI"
+    ],
+    "sentence": "-\tIn the case of redirection, the NRF shall return 3xx status code, which shall contain a Location header with an URI pointing to the endpoint of another NRF service instance."
+  },
+  {
+    "keywords": [
+      "403 Forbidden",
+      "ProblemDetails",
+      "requesterSnssaiList"
+    ],
+    "sentence": "-\tIf based on operator policy the required information used to authorize the access token request, e.g. requesterSnssaiList, is not included, the NRF may return \"403 Forbidden\" status code with the ProblemDetails IE indicating that the missing information shall be provided."
+  },
+  {
+    "keywords": [
+      "Access Token Request",
+      "request body"
+    ],
+    "sentence": "For this, step 1 in clause 5.4.2.2.1 is executed (send a POST request to NRF-1 in the Serving PLMN); this request shall include the OAuth 2.0 Access Token Request in the request body."
+  },
+  {
+    "keywords": [
+      "forward",
+      "replace originator",
+      "recipient"
+    ],
+    "sentence": "NRF-2 shall identify the next hop NRF (see clause 5.2.2.2.3), and forward the Access token request to that NRF (i.e. NRF-3 in this example) by replacing the originator of the service invocation with NRF-2, and the recipient of the service invocation with NRF-3."
+  },
+  {
+    "keywords": [
+      "404 Not Found"
+    ],
+    "sentence": "if NRF-2 does not have enough information to forward the Access token request, then it responds with 404 Not Found, and the rest of the steps are omitted."
+  },
+  {
+    "keywords": [
+      "NRF-3",
+      "200 OK",
+      "access token response"
+    ],
+    "sentence": "Upon success, NRF-3 shall return a \"200 OK\" status code, including in the response content the Access token response containing the requested access token, the token type and additional attributes."
+  },
+  {
+    "keywords": [
+      "NRF-3",
+      "400 Bad Request",
+      "JSON object"
+    ],
+    "sentence": "Upon failure, NRF-3 shall return \"400 Bad Request\" status code, including in the response content a JSON object that provides details about the specific error(s) that occurred."
+  },
+  {
+    "keywords": [
+      "307 Temporary Redirect"
+    ],
+    "sentence": "Upon reception of the Access token request and based on the information contained in the Access token request and locally stored information, NRF-2 shall identify the next hop NRF (see clause 5.2.2.2.3), and redirect the Access token request by returning HTTP \"307 Temporary Redirect\" response."
+  },
+  {
+    "keywords": [
+      "Location header",
+      "host part",
+      "URI"
+    ],
+    "sentence": "The \"307 Temporary Redirect\" response shall contain a Location header field, the host part of the URI in the Location header field represents NRF-3."
+  },
+  {
+    "keywords": [
+      "POST",
+      "/oauth2/retrieve-key"
+    ],
+    "sentence": "The NF Service Consumer shall send a POST request to resource URI of the \"Retrieve Key Request\" custom operation, i.e.\t\"{nrfApiRoot}/oauth2/retrieve-key\"."
+  },
+  {
+    "keywords": [
+      "POST request",
+      "content"
+    ],
+    "sentence": "The content of the POST request shall include the following:"
+  },
+  {
+    "keywords": [
+      "NF Instance Id",
+      "token issuer"
+    ],
+    "sentence": "-\tthe NF Instance Id of the token issuer;"
+  },
+  {
+    "keywords": [
+      "header parameter(s)",
+      "key"
+    ],
+    "sentence": "-\tthe header parameter(s) identifying the key used to validate the signature of the access token."
+  },
+  {
+    "keywords": [
+      "200 OK",
+      "raw public key",
+      "X.509 certificate"
+    ],
+    "sentence": "On success, \"200 OK\" shall be returned, the content of the POST response shall contain the raw public key, the X.509 certificate or a certificate chain required to validate the signature of the access token."
+  },
+  {
+    "keywords": [
+      "3xx/4xx/5xx",
+      "ProblemDetails object"
+    ],
+    "sentence": "On failure or redirection, 3xx/4xx/5xx response code shall be returned. The content of the POST response may contain a ProblemDetails object with the cause IE set to the value listed table 6.3.4.3.2-2."
+  },
+  {
+    "keywords": [
+      "NRF Instance ID",
+      "NRF Set ID",
+      "version-independent URI"
+    ],
+    "sentence": "The NRF offers a Nnrf_Bootstrapping service to let NF Service Consumers of the NRF know about the services endpoints it supports, the NRF Instance ID and NRF Set ID if the NRF is part of an NRF set, by using a version-independent URI endpoint that does not need to be discovered by using a Discovery service."
+  },
+  {
+    "keywords": [
+      "GET",
+      "Bootstrapping Endpoint"
+    ],
+    "sentence": "The NF Service Consumer shall send a GET request to the \"Bootstrapping Endpoint\"."
+  },
+  {
+    "keywords": [
+      "{nrfApiRoot}",
+      "/bootstrapping"
+    ],
+    "sentence": "The \"Bootstrapping Endpoint\" URI shall be constructed as:"
+  },
+  {
+    "keywords": [
+      "{nrfApiRoot}",
+      "scheme",
+      "authority"
+    ],
+    "sentence": "{nrfApiRoot}/bootstrapping\n\nwhere {nrfApiRoot} represents the concatenation of the \"scheme\" and \"authority\" components of the NRF, as defined in IETF RFC 3986 [17]; see also the definition of NRF FQDN and NRF URI in 3GPP TS 23.003 [12], clause 28.3.2.3."
+  },
+  {
+    "keywords": [
+      "200 OK",
+      "bootstrapping information",
+      "GET response"
+    ],
+    "sentence": "On success, \"200 OK\" shall be returned, the content of the GET response shall contain the requested bootstrapping information."
+  },
+  {
+    "keywords": [
+      "400 Bad Request",
+      "JSON object",
+      "error details"
+    ],
+    "sentence": "- Upon failure, the NRF shall return \"400 Bad Request\" status code, including in the response content a JSON object that provides details about the specific error(s) that occurred."
+  },
+  {
+    "keywords": [
+      "3xx",
+      "Location",
+      "URI"
+    ],
+    "sentence": "- In the case of redirection, the NRF shall return 3xx status code, which shall contain a Location header with an URI pointing to the endpoint of another NRF service instance."
+  },
+  {
+    "keywords": [
+      "URIs",
+      "root"
+    ],
+    "sentence": "URIs of this API shall have the following root:"
+  },
+  {
+    "keywords": [
+      "apiRoot",
+      "apiName",
+      "apiVersion"
+    ],
+    "sentence": "where \"apiRoot\" is defined in clause 4.4.1 of 3GPP TS 29.501 [5], the \"apiName\" shall be set to \"nnrf-nfm\" and the \"apiVersion\" shall be set to \"v1\" for the current version of this specification."
+  },
+  {
+    "keywords": [
+      "OpenAPI",
+      "HTTP bodies"
+    ],
+    "sentence": "HTTP messages and bodies for the Nnrf_NFManagement service shall comply with the OpenAPI [10] specification contained in Annex A."
+  },
+  {
+    "keywords": [
+      "JSON",
+      "content type"
+    ],
+    "sentence": "JSON, as defined in IETF RFC 8259 [22], shall be used as content type of the HTTP bodies specified in the present specification as indicated in clause 5.4 of 3GPP TS 29.500 [4]."
+  },
+  {
+    "keywords": [
+      "Etag",
+      "resource creation"
+    ],
+    "sentence": "An \"ETag\" (entity-tag) header should be included in HTTP responses for resource creation and resource update, as described in IETF RFC 9110 [40], clause 8.8.3."
+  },
+  {
+    "keywords": [
+      "Etag",
+      "validator"
+    ],
+    "sentence": "It shall contain a server-generated strong validator, that allows further matching of this value (included in subsequent client requests) with a given resource representation stored in the server or in a cache."
+  },
+  {
+    "keywords": [
+      "Etag",
+      "Heart-Beat"
+    ],
+    "sentence": "An \"Etag\" (entity-tag) header shall not be included in HTTP responses for Heart-Beat operation."
+  },
+  {
+    "keywords": [
+      "If-Match",
+      "PATCH"
+    ],
+    "sentence": "An NF Service Consumer should issue conditional PATCH request towards NRF, by including an If-Match header in HTTP requests, as described in IETF RFC 9110 [40], clause 13.1.1, containing an entity tags received in latest response for the same resource."
+  },
+  {
+    "keywords": [
+      "If-Match",
+      "Heart-Beat"
+    ],
+    "sentence": "An NF Service Consumer shall not include If-Match header in HTTP requests for Heart-Beat operation."
+  },
+  {
+    "keywords": [
+      "resource URI",
+      "nf-instances"
+    ],
+    "sentence": "Resource URI: {apiRoot}/nnrf-nfm/v1/nf-instances"
+  },
+  {
+    "keywords": [
+      "resource URI",
+      "nfInstanceID"
+    ],
+    "sentence": "Resource URI: {apiRoot}/nnrf-nfm/v1/nf-instances/{nfInstanceID}"
+  },
+  {
+    "keywords": [
+      "PUT",
+      "register"
+    ],
+    "sentence": "This method registers a new NF instance in the NRF, or replaces completely an existing NF instance."
+  },
+  {
+    "keywords": [
+      "PATCH",
+      "update"
+    ],
+    "sentence": "This method updates partially the profile of a given NF instance."
+  },
+  {
+    "keywords": [
+      "ipEndPoints",
+      "fqdn",
+      "port"
+    ],
+    "sentence": "Note that the IP address contained in ipEndPoints override the FQDN and IP address in NFProfile-level, so the value contained in \"port\" cannot be used, in this configuration."
+  },
+  {
+    "keywords": [
+      "POST",
+      "callback URI"
+    ],
+    "sentence": "The POST method shall be used for NF Instance Status notification and the URI shall be the callback reference provided by the NF Service Consumer during the subscription to this notification."
+  },
+  {
+    "keywords": [
+      "callback URI",
+      "subscription"
+    ],
+    "sentence": "The NF Service Consumer provides a callback URI for getting notified about NF Instances status events, the NRF shall notify the NF Service Consumer, when the conditions specified in the subscription are met."
+  },
+  {
+    "keywords": [
+      "unmonitoredAttributes",
+      "load"
+    ],
+    "sentence": "The following JSON object would represent a monitoring condition where the client requests to be notified of all changes on the NF Profile, except \"load\" attribute."
+  },
+  {
+    "keywords": [
+      "monitoredAttributes",
+      "nfStatus"
+    ],
+    "sentence": "The following JSON object would represent a monitoring condition where the client requests to be notified only of changes on attribute \"nfStatus\":"
+  },
+  {
+    "keywords": [
+      "monitoredAttributes",
+      "nfServices"
+    ],
+    "sentence": "The following JSON object would represent a monitoring condition where the client requests to be notified only of changes on the first item of \"nfServices\":"
+  },
+  {
+    "keywords": [
+      "apiRoot",
+      "apiName",
+      "apiVersion"
+    ],
+    "sentence": "The API URI of the Nnrf_NFDiscovery API shall be:"
+  },
+  {
+    "keywords": [
+      "apiRoot",
+      "apiName",
+      "apiVersion"
+    ],
+    "sentence": "{apiRoot}/<apiName>/<apiVersion>"
+  },
+  {
+    "keywords": [
+      "request URIs",
+      "Resource URI structure"
+    ],
+    "sentence": "The request URIs used in HTTP requests from the NF service consumer towards the NF service producer shall have the Resource URI structure defined in clause 4.4.1 of 3GPP TS 29.501 [5], i.e.:"
+  },
+  {
+    "keywords": [
+      "apiRoot",
+      "apiName",
+      "apiSpecificResourceUriPart"
+    ],
+    "sentence": "{apiRoot}/<apiName>/<apiVersion>/<apiSpecificResourceUriPart>"
+  },
+  {
+    "keywords": [
+      "apiRoot",
+      "clause 4.4.1"
+    ],
+    "sentence": "-\tthe {apiRoot} shall be set as defined in clause 4.4.1 of 3GPP TS 29.501 [5];"
+  },
+  {
+    "keywords": [
+      "apiName",
+      "nnrf-disc"
+    ],
+    "sentence": "-\tthe <apiName> shall be set to \"nnrf-disc\";"
+  },
+  {
+    "keywords": [
+      "apiVersion",
+      "v1"
+    ],
+    "sentence": "-\tthe <apiVersion> shall be set to \"v1\" for the current version of this specification;"
+  },
+  {
+    "keywords": [
+      "nf-instances",
+      "Resource URI"
+    ],
+    "sentence": "Resource URI: {apiRoot}/nnrf-disc/v1/nf-instances"
+  },
+  {
+    "keywords": [
+      "query parameters",
+      "ignore unsupported"
+    ],
+    "sentence": "When certain query parameters in the discovery request are not supported by the NRF, the NRF shall ignore the unsupported query parameters and continue processing the request with the supported query parameters."
+  },
+  {
+    "keywords": [
+      "logical AND",
+      "query parameters",
+      "exceptions"
+    ],
+    "sentence": "The default logical relationship among the supported query parameters is logical \"AND\", i.e. all the provided query parameters shall be matched, with the exception of the \"preferred-locality\", \"ext-preferred-locality\", \"preferred-nf-instances\", \"preferred-tai\", \"preferred-api-versions\", \"preferred-full-plmn\", \"preferred-collocated-nf-types\", \"preferred-pgw-ind\", \"preferred-analytics-delays\", \"preferred-features\", \"mbs-session-id\", \"ind-com-with-del-disc\", \"ind-com-wo-del-disc\", \"preferred-upf-packet-inspection-func\" and \"preferred-operator-config-capabilities\" query parameters (see Table 6.2.3.2.3.1-1)."
+  },
+  {
+    "keywords": [
+      "Complex query expression",
+      "may support"
+    ],
+    "sentence": "The NRF may support the Complex query expression as defined in 3GPP TS 29.501 [5] for the NF Discovery service."
+  },
+  {
+    "keywords": [
+      "complexQuery",
+      "logical relationship"
+    ],
+    "sentence": "If the \"complexQuery\" query parameter is included, then the logical relationship among the query parameters contained in \"complexQuery\" query parameter is as defined in 3GPP TS 29.571 [7]."
+  },
+  {
+    "keywords": [
+      "complexQuery",
+      "INVALID_QUERY_PARAM"
+    ],
+    "sentence": "A NRF not supporting Complex query expression shall reject a NF service discovery request including a complexQuery parameter, with a ProblemDetails IE including the cause attribute set to INVALID_QUERY_PARAM and the invalidParams attribute indicating the complexQuery parameter."
+  },
+  {
+    "keywords": [
+      "HTTP/2",
+      "shall be used"
+    ],
+    "sentence": "HTTP/2, as defined in IETF RFC 9113 [9], shall be used as specified in clause 5 of 3GPP TS 29.500 [4]."
+  },
+  {
+    "keywords": [
+      "mandatory HTTP headers",
+      "shall be supported"
+    ],
+    "sentence": "The mandatory standard HTTP headers as specified in clause 5.2.2.2 of 3GPP TS 29.500 [4] shall be supported."
+  },
+  {
+    "keywords": [
+      "content types",
+      "shall be supported"
+    ],
+    "sentence": "The following content types shall be supported:"
+  },
+  {
+    "keywords": [
+      "application/json",
+      "JSON"
+    ],
+    "sentence": "The use of the JSON format shall be signalled by the content type \"application/json\"."
+  },
+  {
+    "keywords": [
+      "application/problem+json",
+      "Problem Details JSON object"
+    ],
+    "sentence": "The use of the Problem Details JSON object in a HTTP response body shall be signalled by the content type \"application/problem+json\"."
+  },
+  {
+    "keywords": [
+      "Cache-Control",
+      "should be included"
+    ],
+    "sentence": "A \"Cache-Control\" header should be included in HTTP responses, as described in IETF RFC 9111 [20], clause 5.2."
+  },
+  {
+    "keywords": [
+      "max-age",
+      "validityPeriod"
+    ],
+    "sentence": "It shall contain a \"max-age\" value, indicating the amount of time in seconds after which the received response is considered stale; this value shall be the same as the content of the \"validityPeriod\" element described in clause 6.2.6.2.2."
+  },
+  {
+    "keywords": [
+      "ETag",
+      "should be included"
+    ],
+    "sentence": "An \"ETag\" (entity-tag) header should be included in HTTP responses, as described in IETF RFC 9110 [40], clause 8.8.3."
+  },
+  {
+    "keywords": [
+      "ETag",
+      "strong validator"
+    ],
+    "sentence": "It shall contain a server-generated strong validator, that allows further matching of this value (included in subsequent client requests) with a given resource representation stored in the server or in a cache."
+  },
+  {
+    "keywords": [
+      "If-None-Match",
+      "conditional GET"
+    ],
+    "sentence": "An NF Service Consumer should issue conditional GET request towards NRF, by including an If-None-Match header in HTTP requests, as described in IETF RFC 9110 [40], clause 13.1.2, containing one or several entity tags received in previous responses for the same resource."
+  },
+  {
+    "keywords": [
+      "callbackUri",
+      "POST"
+    ],
+    "sentence": "The POST method shall be used for SCP Domain Routing Information Change Notification and the URI shall be the callback reference provided by the NF Service Consumer during the subscription to this notification."
+  },
+  {
+    "keywords": [
+      "token",
+      "OAuth2"
+    ],
+    "sentence": "an NF Service Consumer, prior to consuming services offered by the Nnrf_NFDiscovery API, shall obtain a \"token\" from the authorization server, by invoking the Access Token Request service, as described in clause 5.4.2.2."
+  },
+  {
+    "keywords": [
+      "nrfApiRoot",
+      "oauth2"
+    ],
+    "sentence": "URIs of this API shall have the following root:"
+  },
+  {
+    "keywords": [
+      "nrfApiRoot",
+      "scheme",
+      "authority"
+    ],
+    "sentence": "{nrfApiRoot} represents the concatenation of the \"scheme\" and \"authority\" components of the NRF, as defined in IETF RFC 3986 [17]."
+  },
+  {
+    "keywords": [
+      "HTTP/2"
+    ],
+    "sentence": "HTTP/2, as defined in IETF RFC 9113 [9], shall be used as specified in clause 5 of 3GPP TS 29.500 [4]."
+  },
+  {
+    "keywords": [
+      "HTTP headers",
+      "Authorization header",
+      "access token request"
+    ],
+    "sentence": "The HTTP headers as specified in clause 4.4 of IETF RFC 6749 [16] shall be supported, with the exception that there shall not be \"Authorization\" HTTP request header in the access token request."
+  },
+  {
+    "keywords": [
+      "x-www-form-urlencoded",
+      "Content-Type"
+    ],
+    "sentence": "The use of the x-www-form-urlencoded format shall be signalled by the content type \"application/x-www-form-urlencoded\"."
+  },
+  {
+    "keywords": [
+      "JSON",
+      "Content-Type"
+    ],
+    "sentence": "The use of the JSON format shall be signalled by the content type \"application/json\"."
+  },
+  {
+    "keywords": [
+      "multipart/related",
+      "multipart messages"
+    ],
+    "sentence": "Multipart messages shall also be supported (see clause 6.3.3.4) using the content type \"multipart/related\", comprising:"
+  },
+  {
+    "keywords": [
+      "POST",
+      "token"
+    ],
+    "sentence": "This custom operation shall use the HTTP POST method."
+  },
+  {
+    "keywords": [
+      "POST",
+      "Retrieve Key Request"
+    ],
+    "sentence": "This custom operation shall use the HTTP POST method."
+  },
+  {
+    "keywords": [
+      "POST request body",
+      "x-www-form-urlencoded"
+    ],
+    "sentence": "The data structure used for the POST request body shall be using x-www-form-urlencoded format as specified in clause 17.13.4 of W3C HTML 4.01 Specification [26]."
+  },
+  {
+    "keywords": [
+      "JSON root",
+      "multipart"
+    ],
+    "sentence": "The JSON body part shall be the \"root\" body part of the multipart message."
+  },
+  {
+    "keywords": [
+      "order",
+      "multipart"
+    ],
+    "sentence": "It shall be encoded as the first body part of the multipart message."
+  },
+  {
+    "keywords": [
+      "type parameter",
+      "application/json"
+    ],
+    "sentence": "The multipart message shall include a \"type\" parameter (see IETF RFC 2387 [60]) specifying the media type of the root body part, i.e. \"application/json\"."
+  },
+  {
+    "keywords": [
+      "Content-ID",
+      "RefToBinaryData"
+    ],
+    "sentence": "For each binary body part in a HTTP multipart message, the binary body part shall include a Content-ID header (see IETF RFC 2045 [61]), and the JSON body part shall include an attribute, defined with the RefToBinaryData type, that contains the value of the Content-ID header field of the referenced binary body part."
+  },
+  {
+    "keywords": [
+      "X.509 Certificate",
+      "ASN.1 DER",
+      "pkix-cert"
+    ],
+    "sentence": "X.509 Certificate binary data shall encode an X.509 certificate in ASN.1 DER encoding as specified in section 4 of IETF_RFC 5280 [62], using the pkix-cert content-type."
+  },
+  {
+    "keywords": [
+      "X.509 Certificate Chain",
+      "CMS",
+      "pkcs7-mime"
+    ],
+    "sentence": "X.509 Certificate Chain binary data shall encode X.509 certificate chain in Cryptographic Message Syntax (CMS) format, as specified in IETF RFC 5652 [63] and IETF RFC 8933 [64], with ASN.1 DER encoding, using the pkcs7-mime content-type."
+  },
+  {
+    "keywords": [
+      "URL-encoding",
+      "percent-encode"
+    ],
+    "sentence": "Note that the URL-encoding of the request body requires to percent-encode the reserved characters ([ ] { } \" : ,) that appear in JSON-encoded structured input parameters (such as \"requesterPlmn\"), and in string input parameters (such as \"scope\", or \"targetNsiList\" array elements)."
+  },
+  {
+    "keywords": [
+      "Spaces",
+      "percent-encoded"
+    ],
+    "sentence": "Spaces are percent-encoded as '+'."
+  },
+  {
+    "keywords": [
+      "token endpoint"
+    ],
+    "sentence": "The /token endpoint as specified in IETF RFC 6749 [16] shall be supported."
+  },
+  {
+    "keywords": [
+      "URIs",
+      "nrfApiRoot"
+    ],
+    "sentence": "URIs of this API shall have the following root:"
+  },
+  {
+    "keywords": [
+      "nrfApiRoot",
+      "scheme",
+      "authority"
+    ],
+    "sentence": "where {nrfApiRoot} represents the concatenation of the \"scheme\" and \"authority\" components of the NRF, as defined in IETF RFC 3986 [17]."
+  },
+  {
+    "keywords": [
+      "HTTP/2"
+    ],
+    "sentence": "HTTP/2, as defined in IETF RFC 9113 [9], shall be used as specified in clause 5 of 3GPP TS 29.500 [4]."
+  },
+  {
+    "keywords": [
+      "HTTP/2",
+      "transport"
+    ],
+    "sentence": "HTTP/2 shall be transported as specified in clause 5.3 of 3GPP TS 29.500 [4]."
+  },
+  {
+    "keywords": [
+      "OpenAPI",
+      "HTTP messages"
+    ],
+    "sentence": "HTTP messages and bodies this API shall comply with the OpenAPI [10] specification contained in Annex A."
+  },
+  {
+    "keywords": [
+      "mandatory standard HTTP headers"
+    ],
+    "sentence": "The mandatory standard HTTP headers as specified in clause 5.2.2.2 of 3GPP TS 29.500 [4] shall be supported."
+  },
+  {
+    "keywords": [
+      "content types"
+    ],
+    "sentence": "The following content types shall be supported:"
+  },
+  {
+    "keywords": [
+      "content type",
+      "application/json"
+    ],
+    "sentence": "The use of the JSON format shall be signalled by the content type \"application/json\"."
+  },
+  {
+    "keywords": [
+      "content type",
+      "application/problem+json"
+    ],
+    "sentence": "The use of the Problem Details JSON object in a HTTP response body shall be signalled by the content type \"application/problem+json\"."
+  },
+  {
+    "keywords": [
+      "content type",
+      "application/3gppHal+json"
+    ],
+    "sentence": "The use of the 3GPP hypermedia format in a HTTP response body shall be signalled by the content type \"application/3gppHal+json\"."
+  },
+  {
+    "keywords": [
+      "Cache-Control"
+    ],
+    "sentence": "A \"Cache-Control\" header should be included in HTTP responses, as described in IETF RFC 9111 [20], clause 5.2."
+  },
+  {
+    "keywords": [
+      "Cache-Control",
+      "max-age"
+    ],
+    "sentence": "It shall contain a \"max-age\" value, indicating the amount of time in seconds after which the received response is considered stale."
+  },
+  {
+    "keywords": [
+      "ETag"
+    ],
+    "sentence": "An \"ETag\" (entity-tag) header should be included in HTTP responses, as described in IETF RFC 9110 [40], clause 8.8.3."
+  },
+  {
+    "keywords": [
+      "ETag",
+      "strong validator"
+    ],
+    "sentence": "It shall contain a server-generated strong validator, that allows further matching of this value (included in subsequent client requests) with a given resource representation stored in the server or in a cache."
+  },
+  {
+    "keywords": [
+      "If-None-Match",
+      "entity tags"
+    ],
+    "sentence": "An NF Service Consumer should issue conditional GET requests towards the Nnrf_Bootstrapping service, by including an If-None-Match header in HTTP requests, as described in IETF RFC 9110 [40], clause 13.1.2, containing one or several entity tags received in previous responses for the same resource."
+  },
+  {
+    "keywords": [
+      "custom headers",
+      "Nnrf_Bootstrapping"
+    ],
+    "sentence": "In this release of this specification, no custom headers specific to the Nnrf_Bootstrapping Service API are defined."
+  },
+  {
+    "keywords": [
+      "resourceURI",
+      "nrfApiRoot",
+      "bootstrapping"
+    ],
+    "sentence": "Resource URI: {nrfApiRoot}/bootstrapping"
+  },
+  {
+    "keywords": [
+      "resource URI variables",
+      "support"
+    ],
+    "sentence": "This resource shall support the resource URI variables defined in table 6.4.3.2.2-1."
+  },
+  {
+    "keywords": [
+      "URI query parameters",
+      "support"
+    ],
+    "sentence": "This method shall support the URI query parameters specified in table 6.4.3.2.3.1-1."
+  },
+  {
+    "keywords": [
+      "request data structures",
+      "response data structures",
+      "response codes"
+    ],
+    "sentence": "This method shall support the request data structures specified in table 6.4.3.2.3.1-2 and the response data structures and response codes specified in table 6.4.3.2.3.1-3."
+  },
+  {
+    "keywords": [
+      "collection of links",
+      "services"
+    ],
+    "sentence": "This resource represents a collection of links pointing to other services exposed by NRF."
+  },
+  {
+    "keywords": [
+      "Document resource archetype",
+      "modelled"
+    ],
+    "sentence": "This resource is modelled as the Document resource archetype (see clause C.3 of 3GPP TS 29.501 [5])."
+  },
+  {
+    "keywords": [
+      "custom operations",
+      "Nnrf_Bootstrapping",
+      "associated resources"
+    ],
+    "sentence": "There are no custom operations defined without any associated resources for the Nnrf_Bootstrapping service in this release of the specification."
+  },
+  {
+    "keywords": [
+      "Nnrf_Bootstrapping",
+      "notifications"
+    ],
+    "sentence": "There are no notifications defined for the Nnrf_Bootstrapping service in this release of the specification."
+  },
+  {
+    "keywords": [
+      "nfInstanceId",
+      "nfType",
+      "nfStatus"
+    ],
+    "sentence": "required:\n\n- nfInstanceId\n\n- nfType\n\n- nfStatus"
+  },
+  {
+    "keywords": [
+      "fqdn",
+      "ipv4Addresses",
+      "ipv6Addresses"
+    ],
+    "sentence": "anyOf:\n\n- required: [ fqdn ]\n\n- required: [ ipv4Addresses ]\n\n- required: [ ipv6Addresses ]"
+  },
+  {
+    "keywords": [
+      "heartBeatTimer",
+      "minimum"
+    ],
+    "sentence": "heartBeatTimer:\n\ntype: integer\n\nminimum: 1"
+  },
+  {
+    "keywords": [
+      "ipv4Addresses",
+      "minItems"
+    ],
+    "sentence": "ipv4Addresses:\n\ntype: array\n\nitems:\n\n$ref: 'TS29571_CommonData.yaml#/components/schemas/Ipv4Addr'\n\nminItems: 1"
+  },
+  {
+    "keywords": [
+      "ipv6Addresses",
+      "minItems"
+    ],
+    "sentence": "ipv6Addresses:\n\ntype: array\n\nitems:\n\n$ref: 'TS29571_CommonData.yaml#/components/schemas/Ipv6Addr'\n\nminItems: 1"
+  },
+  {
+    "keywords": [
+      "priority",
+      "minimum",
+      "maximum"
+    ],
+    "sentence": "priority:\n\ntype: integer\n\nminimum: 0\n\nmaximum: 65535"
+  },
+  {
+    "keywords": [
+      "capacity",
+      "minimum",
+      "maximum"
+    ],
+    "sentence": "capacity:\n\ntype: integer\n\nminimum: 0\n\nmaximum: 65535"
+  },
+  {
+    "keywords": [
+      "load",
+      "minimum",
+      "maximum"
+    ],
+    "sentence": "load:\n\ntype: integer\n\nminimum: 0\n\nmaximum: 100"
+  },
+  {
+    "keywords": [
+      "nfServices",
+      "deprecated",
+      "minItems"
+    ],
+    "sentence": "nfServices:\n\ndeprecated: true\n\ntype: array\n\nitems:\n\n$ref: '#/components/schemas/NFService'\n\nminItems: 1"
+  },
+  {
+    "keywords": [
+      "nfInstanceID",
+      "path",
+      "required"
+    ],
+    "sentence": "- name: nfInstanceID\n\nin: path\n\ndescription: Unique ID of the NF Instance\n\nrequired: true\n\nschema:\n\n$ref: 'TS29571_CommonData.yaml#/components/schemas/NfInstanceId'"
+  },
+  {
+    "keywords": [
+      "priority",
+      "minimum",
+      "maximum"
+    ],
+    "sentence": "priority:\n\ntype: integer\n\nminimum: 0\n\nmaximum: 65535"
+  },
+  {
+    "keywords": [
+      "capacity",
+      "minimum",
+      "maximum"
+    ],
+    "sentence": "capacity:\n\ntype: integer\n\nminimum: 0\n\nmaximum: 65535"
+  },
+  {
+    "keywords": [
+      "load",
+      "minimum",
+      "maximum"
+    ],
+    "sentence": "load:\n\ntype: integer\n\nminimum: 0\n\nmaximum: 100"
+  },
+  {
+    "keywords": [
+      "IpEndPoint",
+      "ipv4Address",
+      "ipv6Address"
+    ],
+    "sentence": "IpEndPoint:\n\ndescription: >\n\nIP addressing information of a given NFService;\n\nit consists on, e.g. IP address, TCP port, transport protocol...\n\ntype: object\n\nnot:\n\nrequired: [ ipv4Address, ipv6Address ]"
+  },
+  {
+    "keywords": [
+      "port",
+      "minimum",
+      "maximum"
+    ],
+    "sentence": "port:\n\ntype: integer\n\nminimum: 0\n\nmaximum: 65535"
+  },
+  {
+    "keywords": [
+      "NFService",
+      "required",
+      "ipEndPoints"
+    ],
+    "sentence": "NFService:\n\ndescription: >\n\nInformation of a given NF Service Instance; it is part of the NFProfile of an NF Instance\n\ntype: object\n\nrequired:\n\n- serviceInstanceId\n\n- serviceName\n\n- versions\n\n- scheme\n\n- nfServiceStatus\n\nproperties:\n\nserviceInstanceId:\n\ntype: string\n\nserviceName:\n\n$ref: '#/components/schemas/ServiceName'\n\nversions:\n\ntype: array\n\nitems:\n\n$ref: '#/components/schemas/NFServiceVersion'\n\nminItems: 1\n\nscheme:\n\n$ref: 'TS29571_CommonData.yaml#/components/schemas/UriScheme'\n\nnfServiceStatus:\n\n$ref: '#/components/schemas/NFServiceStatus'\n\nfqdn:\n\n$ref: 'TS29571_CommonData.yaml#/components/schemas/Fqdn'\n\nipEndPoints:\n\ntype: array\n\nitems:\n\n$ref: '#/components/schemas/IpEndPoint'\n\nminItems: 1"
+  },
+  {
+    "keywords": [
+      "NFStatus",
+      "REGISTERED",
+      "CANARY_RELEASE"
+    ],
+    "sentence": "NFStatus:\n\ndescription: Status of a given NF Instance stored in NRF\n\nanyOf:\n\n- type: string\n\nenum:\n\n- REGISTERED\n\n- SUSPENDED\n\n- UNDISCOVERABLE\n\n- CANARY_RELEASE\n\n- type: string"
+  },
+  {
+    "keywords": [
+      "NFType",
+      "enum"
+    ],
+    "sentence": "NFType:\n\ndescription: NF types known to NRF\n\nanyOf:\n\n- type: string\n\nenum:\n\n- NRF\n\n- UDM\n\n- AMF\n\n- SMF\n\n- AUSF\n\n- NEF\n\n- PCF\n\n- SMSF\n\n- NSSF\n\n- UDR\n\n- LMF\n\n- GMLC\n\n- 5G_EIR\n\n- SEPP\n\n- UPF\n\n- N3IWF\n\n- AF\n\n- UDSF\n\n- BSF\n\n- CHF\n\n- NWDAF\n\n- PCSCF\n\n- CBCF\n\n- HSS\n\n- UCMF\n\n- SOR_AF\n\n- SPAF\n\n- MME\n\n- SCSAS\n\n- SCEF\n\n- SCP\n\n- NSSAAF\n\n- ICSCF\n\n- SCSCF\n\n- DRA\n\n- IMS_AS\n\n- AANF\n\n- 5G_DDNMF\n\n- NSACF\n\n- MFAF\n\n- EASDF\n\n- DCCF\n\n- MB_SMF\n\n- TSCTSF\n\n- ADRF\n\n- GBA_BSF\n\n- CEF\n\n- MB_UPF\n\n- NSWOF\n\n- PKMF\n\n- MNPF\n\n- SMS_GMSC\n\n- SMS_IWMSC\n\n- MBSF\n\n- MBSTF\n\n- PANF\n\n- IP_SM_GW\n\n- SMS_ROUTER\n\n- DCSF\n\n- MRF\n\n- MRFP\n\n- MF\n\n- SLPKMF\n\n- RH\n\n- EIF\n\n- AIOTF\n\n- ADM\n\n- type: string"
+  },
+  {
+    "keywords": [
+      "subscriptionId",
+      "pattern"
+    ],
+    "sentence": "subscriptionId:\n\ntype: string\n\npattern: '^([0-9]{5,6}-(x3Lf57A:nid=[A-Fa-f0-9]{11}:)?)?[^-]+$'\n\nreadOnly: true"
+  },
+  {
+    "keywords": [
+      "NotificationData",
+      "event",
+      "NF_PROFILE_CHANGED"
+    ],
+    "sentence": "#\n\n# Condition: If 'event' takes value 'NF_PROFILE_CHANGED',\n\n# then one of 'nfProfile', 'profileChanges' or 'completeNfProfile' must be present\n\n#"
+  },
+  {
+    "keywords": [
+      "NotificationData",
+      "event",
+      "NF_REGISTERED"
+    ],
+    "sentence": "#\n\n# Condition: If 'event' takes value 'NF_REGISTERED',\n\n# then one of 'nfProfile' or 'completeNfProfile' must be present\n\n#"
+  },
+  {
+    "keywords": [
+      "NotificationData",
+      "event",
+      "SHARED_DATA_CHANGED"
+    ],
+    "sentence": "#\n\n# Condition: If 'event' takes value 'SHARED_DATA_CHANGED',\n\n# then 'sharedDataChanges' must be present\n\n#"
+  },
+  {
+    "keywords": [
+      "NfInstanceIdCond",
+      "nfInstanceId",
+      "required"
+    ],
+    "sentence": "NfInstanceIdCond:\n\ndescription: Subscription to a given NF Instance Id\n\ntype: object\n\nrequired:\n\n- nfInstanceId\n\nproperties:\n\nnfInstanceId:\n\n$ref: 'TS29571_CommonData.yaml#/components/schemas/NfInstanceId'"
+  },
+  {
+    "keywords": [
+      "allowedNfTypes",
+      "minItems"
+    ],
+    "sentence": "allowedNfTypes:\n\ntype: array\n\nitems:\n\n$ref: '#/components/schemas/NFType'\n\nminItems: 1"
+  },
+  {
+    "keywords": [
+      "nfInstanceId",
+      "map",
+      "key"
+    ],
+    "sentence": "description: A map (list of key-value pairs) where nfInstanceId serves as key"
+  },
+  {
+    "keywords": [
+      "JSON string",
+      "map",
+      "key"
+    ],
+    "sentence": "description: A map (list of key-value pairs) where a valid JSON string serves as key"
+  },
+  {
+    "keywords": [
+      "minProperties",
+      "map",
+      "count"
+    ],
+    "sentence": "minProperties: 1"
+  },
+  {
+    "keywords": [
+      "minItems",
+      "array",
+      "count"
+    ],
+    "sentence": "minItems: 1"
+  },
+  {
+    "keywords": [
+      "nfInstanceId",
+      "nfType",
+      "required"
+    ],
+    "sentence": "required:\n- nfInstanceId\n- nfType"
+  },
+  {
+    "keywords": [
+      "priority",
+      "minimum"
+    ],
+    "sentence": "minimum: 0"
+  },
+  {
+    "keywords": [
+      "priority",
+      "maximum"
+    ],
+    "sentence": "maximum: 65535"
+  },
+  {
+    "keywords": [
+      "nfInstanceId",
+      "nfType",
+      "nfStatus"
+    ],
+    "sentence": "required:\n\n- nfInstanceId\n\n- nfType\n\n- nfStatus"
+  },
+  {
+    "keywords": [
+      "nfInstanceId"
+    ],
+    "sentence": "nfInstanceId:\n\n$ref: 'TS29571_CommonData.yaml#/components/schemas/NfInstanceId'"
+  },
+  {
+    "keywords": [
+      "target-nf-type",
+      "NFType"
+    ],
+    "sentence": "- name: target-nf-type\n\nin: query\n\ndescription: Type of the target NF\n\nrequired: true\n\nschema:\n\n$ref: 'TS29510_Nnrf_NFManagement.yaml#/components/schemas/NFType'"
+  },
+  {
+    "keywords": [
+      "requester-nf-instance-fqdn",
+      "Fqdn"
+    ],
+    "sentence": "- name: requester-nf-instance-fqdn\n\nin: query\n\ndescription: FQDN of the requester NF\n\nschema:\n\n$ref: 'TS29571_CommonData.yaml#/components/schemas/Fqdn'"
+  },
+  {
+    "keywords": [
+      "ue-ipv4-address",
+      "Ipv4Addr"
+    ],
+    "sentence": "- name: ue-ipv4-address\n\nin: query\n\ndescription: IPv4 address of the UE\n\nschema:\n\n$ref: 'TS29571_CommonData.yaml#/components/schemas/Ipv4Addr'"
+  },
+  {
+    "keywords": [
+      "ue-ipv6-prefix",
+      "Ipv6Prefix"
+    ],
+    "sentence": "- name: ue-ipv6-prefix\n\nin: query\n\ndescription: IPv6 prefix of the UE\n\nschema:\n\n$ref: 'TS29571_CommonData.yaml#/components/schemas/Ipv6Prefix'"
+  },
+  {
+    "keywords": [
+      "SMF",
+      "NEF",
+      "DNN"
+    ],
+    "sentence": "When the SMF is selected by the NEF, it shall only do it for a certain DNN"
+  },
+  {
+    "keywords": [
+      "SMF",
+      "NWDAF",
+      "TAI"
+    ],
+    "sentence": "When the SMF is selected by the NWDAF, it shall onlly do it when the UE is camping on a TAI belonging to a range of TAIs"
+  },
+  {
+    "keywords": [
+      "NRF",
+      "NFProfile",
+      "attributes"
+    ],
+    "sentence": "NRF returns matching instances according to the attributes of the NFProfile only."
+  },
+  {
+    "keywords": [
+      "NRF",
+      "selectionConditions",
+      "Canary Release"
+    ],
+    "sentence": "NRF does not evaluate the attributes in the selection conditions for NF Service Producers in Canary Release condition."
+  },
+  {
+    "keywords": [
+      "NFServiceInstance",
+      "UNDISCOVERABLE",
+      "NFStatus"
+    ],
+    "sentence": "Subject to operator's policy, if the NF Service Instance to be software-upgraded is not to be kept operative (i.e. the NFStatus/NFServiceStatus is not to be kept as \"REGISTERED\"), it changes its status to \"UNDISCOVERABLE\", and potential consumers are notified"
+  },
+  {
+    "keywords": [
+      "NFServiceInstance",
+      "sessions",
+      "empty"
+    ],
+    "sentence": "NF Service Instance gets progressively emptied of existing sessions, until no sessions remain"
+  },
+  {
+    "keywords": [
+      "NFServiceInstance",
+      "SUSPENDED",
+      "status"
+    ],
+    "sentence": "NF Service Instance may further change its status to \"SUSPENDED\", to ensure that no residual traffic is sent to the NF Service Instance, and potential consumers are notified"
+  },
+  {
+    "keywords": [
+      "NFServiceInstance",
+      "CANARY_RELEASE",
+      "canaryRelease"
+    ],
+    "sentence": "NF Service Instance with new software registers in NRF indicating its Canary Release condition, by setting its NF(Service)Status to \"CANARY_RELEASE\" or by setting the \"canaryRelease\" attribute to true while keeping its NF(Service)Status as \"REGISTERED\", and includes the set of conditions for selection (e.g. a SUPI range)"
+  },
+  {
+    "keywords": [
+      "ConsumerNF",
+      "discovery",
+      "REGISTERED|CANARY_RELEASE"
+    ],
+    "sentence": "Consumer NF sends discovery to NRF with usual discovery parameters and gets matching NF Instances containing NF Services with status \"REGISTERED\" or \"CANARY_RELEASE\""
+  },
+  {
+    "keywords": [
+      "selectionConditions",
+      "selection",
+      "SUPI range"
+    ],
+    "sentence": "such NF shall only be selected if the selection conditions match (e.g. it shall only be selected if the SUPI matches the SUPI range indicated by the producer NF)."
+  },
+  {
+    "keywords": [
+      "consumer",
+      "NFProfiles",
+      "selectionConditions"
+    ],
+    "sentence": "The selection of the candidate producers shall take into account the attributes of the discovered NFProfiles, and in addition, the consumer shall evaluate the attributes in the selection conditions, which shall take precedence over the attributes of the NFProfile of the producer, for those NF (Service) Instances in Canary Release condition."
+  },
+  {
+    "keywords": [
+      "consumer",
+      "exclusiveCanaryReleaseSelection",
+      "preference"
+    ],
+    "sentence": "If multiple candidate producers are available with NF (Service) status both in Canary Release condition and non-Canary Release condition, the consumer shall preferably select a producer in Canary Release condition (for which the selection conditions match) except if the \"exclusiveCanaryReleaseSelection\" attribute is present and set to true; in this case, the consumer shall only select producers in Canary Release condition (for which the selection conditions match), and shall not select those producers that are not in Canary Release condition."
+  },
+  {
+    "keywords": [
+      "consumer",
+      "exclusiveCanaryReleaseSelection",
+      "traffic"
+    ],
+    "sentence": "the consumer can send traffic exclusively to Canary NF producers as long as there is one instance among the candidate producers having the \"exclusiveCanaryReleaseSelection\" set to true."
+  },
+  {
+    "keywords": [
+      "SCP",
+      "3gpp-Sbi-Correlation-Info",
+      "3ggp-Sbi-Discovery"
+    ],
+    "sentence": "Since the SCP does not count with this information at its disposal (e.g. the different identities of the UE for which a service request is invoked via the SCP), it shall be provided by the consumer, e.g. by including the \"3gpp-Sbi-Correlation-Info\" HTTP header or by including the corresponding discovery headers (\"3ggp-Sbi-Discovery\") containing the UE identities involved in the specific traffic case."
+  },
+  {
+    "keywords": [
+      "consumer",
+      "canaryRelease",
+      "selectionConditions"
+    ],
+    "sentence": "if the consumer supports the Canary Release feature, it shall check the \"canaryRelease\" flag and, if set to true, it shall evaluate the selection conditions, similarly as if the NF(Service)Status would be set to \"CANARY_RELEASE\"."
+  },
+  {
+    "keywords": [
+      "SCP",
+      "CANARY_RELEASE",
+      "operative"
+    ],
+    "sentence": "Given that there are no services defined for an SCP, it is not possible to have an SCP \"operative\" (i.e. to be able to serve traffic to any consumer) when the status is set to \"CANARY_RELEASE\" and the consumers might not support the \"CANARY_RELEASE\" feature."
+  },
+  {
+    "keywords": [
+      "SCP",
+      "canaryRelease",
+      "REGISTERED"
+    ],
+    "sentence": "it is possible to keep the SCP operative (and serve traffic to consumers not supporting such feature) by setting the \"canaryRelease\" attribute to true in the NFProfile of the SCP, and keep the NFStatus as \"REGISTERED\"."
+  },
+  {
+    "keywords": [
+      "SEPP",
+      "NFServiceStatus",
+      "REGISTERED|CANARY_RELEASE"
+    ],
+    "sentence": "In this case, it is possible to have several instances of this service deployed, where some of them have the NFServiceStatus set to \"REGISTERED\" (and any consumer may select them) and others set to \"CANARY_RELEASE\", so consumers should only select such service instance when the selection conditions match."
+  },
+  {
+    "keywords": [
+      "UDM",
+      "RCF",
+      "Amf3GppAccessRegistrationInfoForNSSAF"
+    ],
+    "sentence": "To address this use case, the UDM can register in its NFProfile a supported RCF (e.g. \"Amf3GppAccessRegistrationInfoForNSSAF\") used to indicate that GET operations that have the resource content filter \"Amf3GppAccessRegistrationInfoForNSSAF\" in its access token will be answered by the UDM with reduced information, e.g. Amf3GppAccessRegistration omitting (sensitive) attributes not relevant to NSSAFs."
+  },
+  {
+    "keywords": [
+      "NRF",
+      "token",
+      "Amf3GppAccessRegistrationInfoForNSSAF"
+    ],
+    "sentence": "Based on configuration information in the NRF, the NRF will respond to token requests received from NSSAFs with tokens including the RCF \"Amf3GppAccessRegistrationInfoForNSSAF\"."
+  },
+  {
+    "keywords": [
+      "Subscribe",
+      "LocationInfoPerSlice",
+      "consumerRcfInfo"
+    ],
+    "sentence": "Subscribe requests to location information that have the resource content filter \"LocationInfoPerSlice\" in its access token shall also have consumerRcfInfo in its access token, indicating the S-NSSAIs the NF Consumer belongs to, and that those subscribe requests will be denied by the AMF if the UE's actual slice does not match one of the S-NSSAIs received in the token."
+  },
+  {
+    "keywords": [
+      "AMF",
+      "consumerRcfInfo",
+      "deny"
+    ],
+    "sentence": "As a consequence the AMF can deny subscribe requests containing consumerRcfInfo in its token, not matching the UE's current slice."
+  }
+]

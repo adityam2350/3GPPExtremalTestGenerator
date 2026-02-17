@@ -1,0 +1,5676 @@
+[
+  {
+    "nfInstanceId": "550e8400-e29b-41d4-a716-446655440000",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "heartBeatTimer": 1,
+    "load": 0,
+    "nfServices": [
+      "Nnrf_NFDiscovery",
+      "service:SMS"
+    ],
+    "ipv4Addresses": [
+      "192.0.2.1"
+    ]
+  },
+  {
+    "nfInstanceId": "550e8400-e29b-41d4-a716-44665544000",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "heartBeatTimer": -1,
+    "load": -1,
+    "nfServices": [
+      ""
+    ],
+    "ipv4Addresses": [
+      "256.0.0.1"
+    ]
+  },
+  {
+    "nfInstanceId": "6ba7b810-9dad-11d1-80b4-00c04fd430c8",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "SCP-profile"
+    ],
+    "fqdn": "scp.example.com"
+  },
+  {
+    "nfInstanceId": "6ba7b810-9dad-11d1-80b4-00c04fd430c",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "SCP-profile-with-very-long-name................................................................................................................................................................................................"
+    ],
+    "ipv4Addresses": [
+      "0.0.0.0"
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174000",
+    "nfType": "SEPP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "SEPP-profile",
+      "SEPP-discovery"
+    ],
+    "ipv6Addresses": [
+      "2001:db8::1"
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-42661417400",
+    "nfType": "SEPP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [],
+    "fqdn": ".invalid-fqdn"
+  },
+  {
+    "nfInstanceId": "11223344-5566-7788-99aa-bbccddeeff00",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "subscribe:AMF"
+    ],
+    "priority": 1
+  },
+  {
+    "nfInstanceId": "11223344-5566-7788-99aa-bbccddeeff0",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "subscribe:"
+    ],
+    "priority": -2147483648
+  },
+  {
+    "nfInstanceId": "aaaaaaaa-bbbb-cccc-dddd-eeeeffffffff",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "subscribe:SCP"
+    ],
+    "load": 100
+  },
+  {
+    "nfInstanceId": "aaaaaaaa-bbbb-cccc-dddd-eeeefffffffe",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "subscribe:S C P"
+    ],
+    "load": 101
+  },
+  {
+    "nfInstanceId": "f47ac10b-58cc-4372-a567-0e02b2c3d479",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "Nnrf_NFDiscovery",
+      "service:Fax"
+    ],
+    "capacity": 1
+  },
+  {
+    "nfInstanceId": "f47ac10b-58cc-4372-a567-0e02b2c3d47",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "Nnrf_NFDiscovery",
+      "service:"
+    ],
+    "capacity": 0
+  },
+  {
+    "nfInstanceId": "9b2c9e9a-7d57-4c22-9c24-9f9f9e9a9e9a",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "SCP-discovery",
+      "servingNFSet:AMF,SMF"
+    ],
+    "ipv4Addresses": [
+      "198.51.100.5"
+    ]
+  },
+  {
+    "nfInstanceId": "9b2c9e9a-7d57-4c22-9c24-9f9f9e9a9e9",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "SCP-discovery",
+      "servingNFSet:"
+    ],
+    "ipv4Addresses": [
+      "300.1.1.1"
+    ]
+  },
+  {
+    "nfInstanceId": "c56a4180-65aa-42ec-a945-5fd21dec0538",
+    "nfType": "SEPP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "SEPP-discovery",
+      "remotePLMN:001-01"
+    ],
+    "fqdn": "sepp.remote.plmn.example"
+  },
+  {
+    "nfInstanceId": "c56a4180-65aa-42ec-a945-5fd21dec053",
+    "nfType": "SEPP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "SEPP-discovery",
+      "remotePLMN:"
+    ],
+    "fqdn": "sepp..invalid"
+  },
+  {
+    "nfInstanceId": "e4eaaaf2-d142-11e1-b3e4-080027620cdd",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "N27-interface"
+    ],
+    "fqdn": "vnrf.hnrf.example"
+  },
+  {
+    "nfInstanceId": "e4eaaaf2-d142-11e1-b3e4-080027620cd",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "n27-interface"
+    ],
+    "fqdn": "vnrf.hnrf.example................................................................................................................................................................................................"
+  },
+  {
+    "nfInstanceId": "00000000-0000-4000-8000-000000000000",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "IndirectNetworkSharing:HPLMN:operatorA",
+      "IndirectNetworkSharing:VPLMN:operatorB"
+    ],
+    "fqdn": "hplmn.example"
+  },
+  {
+    "nfInstanceId": "00000000-0000-4000-8000-00000000000",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "IndirectNetworkSharing:HPLMN:",
+      "IndirectNetworkSharing::VPLMN"
+    ],
+    "fqdn": "vplmn example"
+  },
+  {
+    "nfInstanceId": "3c9d9f6a-9f7b-4b6a-8f2e-8c6bcf1d9f6a",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "Nnrf_NFManagement",
+      "Nnrf_NFDiscovery",
+      "Nnrf_AccessToken (OAuth2 Authorization)",
+      "Nnrf_Bootstrapping"
+    ]
+  },
+  {
+    "nfInstanceId": "3c9d9f6a-9f7b-4b6a-8f2e-8c6bcf1d9f6",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "Nnrf_NFManagement_WRONG"
+    ]
+  },
+  {
+    "nfInstanceId": "7c9e6679-7425-40de-944b-e07fc1f90ae7",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "Nnrf_NFManagement"
+    ],
+    "priority": 0
+  },
+  {
+    "nfInstanceId": "7c9e6679-7425-40de-944b-e07fc1f90ae",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "Nnrf_NFManagement "
+    ],
+    "priority": -1
+  },
+  {
+    "nfInstanceId": "2c1a5d3b-4f6e-4f7a-9c2d-3e2b1a7d9c8b",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "Nnrf_NFDiscovery"
+    ],
+    "load": 50
+  },
+  {
+    "nfInstanceId": "2c1a5d3b-4f6e-4f7a-9c2d-3e2b1a7d9c8",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "nnrf_nfdiscovery"
+    ],
+    "load": 1000
+  },
+  {
+    "nfInstanceId": "8a1f0f4e-5b6c-4a1b-9c3d-7f6e5d4c3b2a",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "Nnrf_AccessToken (OAuth2 Authorization)"
+    ],
+    "fqdn": "auth.nrf.example"
+  },
+  {
+    "nfInstanceId": "8a1f0f4e-5b6c-4a1b-9c3d-7f6e5d4c3b",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "Nnrf_AccessToken (OAuth2)"
+    ],
+    "fqdn": "auth nrf example"
+  },
+  {
+    "nfInstanceId": "de305d54-75b4-431b-adb2-eb6b9e546014",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "Nnrf_Bootstrapping"
+    ],
+    "heartBeatTimer": 30
+  },
+  {
+    "nfInstanceId": "de305d54-75b4-431b-adb2-eb6b9e54601",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "Nnrf_Bootstrapping-long-invalid-name-exceeding-expected"
+    ],
+    "heartBeatTimer": 0
+  },
+  {
+    "nfInstanceId": "a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11",
+    "nfType": "SEPP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "Nnrf_NFManagement"
+    ]
+  },
+  {
+    "nfInstanceId": "a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a1",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "Nnrf_NFManagement"
+    ]
+  },
+  {
+    "nfInstanceId": "1ddf5f7d-9d1b-4f2b-b1c6-3b4a5f6d7e8f",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "Shared-Data-Registration:ID:sd-123",
+      "Nnrf_NFManagement"
+    ]
+  },
+  {
+    "nfInstanceId": "1ddf5f7d-9d1b-4f2b-b1c6-3b4a5f6d7e8",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "Shared-Data-Registration:ID:"
+    ]
+  },
+  {
+    "nfInstanceId": "5a3c7f9b-2b4c-4a8b-9f1b-6f3d2e1c0b9a",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "OAM:SharedDataLocal"
+    ],
+    "fqdn": "oam.local.example"
+  },
+  {
+    "nfInstanceId": "5a3c7f9b-2b4c-4a8b-9f1b-6f3d2e1c0b9",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [],
+    "fqdn": "oam_local_example"
+  },
+  {
+    "nfInstanceId": "b3a1f6e7-8b2c-4d5e-9f0a-1b2c3d4e5f60",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "Shared-Data-Retrieval:retrieve",
+      "Shared-Data-Retrieval:subscribe"
+    ]
+  },
+  {
+    "nfInstanceId": "b3a1f6e7-8b2c-4d5e-9f0a-1b2c3d4e5f6",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "Shared-Data-Retrieval:"
+    ],
+    "ipv6Addresses": [
+      "gggg::1"
+    ]
+  },
+  {
+    "nfInstanceId": "9a1b2c3d-4e5f-6789-abcd-ef0123456789",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "priority": 10,
+    "capacity": 1000
+  },
+  {
+    "nfInstanceId": "9a1b2c3d-4e5f-6789-abcd-ef012345678",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "service-without-parameters"
+    ],
+    "priority": 0
+  },
+  {
+    "nfInstanceId": "1e7b2c9a-4f3b-4a1d-9a2b-1234567890ab",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "PLMN: MCC=001,MNC=01",
+      "PLMN: MCC=262,MNC=02"
+    ],
+    "fqdn": "nrf-001-01-262-02.example.com",
+    "ipv4Addresses": [
+      "192.0.2.1"
+    ]
+  },
+  {
+    "nfInstanceId": "1e7b2c9a4f3b4a1d9a2b1234567890ab",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [],
+    "fqdn": "nrf-no-plmn.example.com",
+    "ipv4Addresses": [
+      "192.0.2.2"
+    ]
+  },
+  {
+    "nfInstanceId": "2a9c3d44-7b12-4fa9-9f8a-abcdef012345",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "PLMN: MCC=001,MNC=01",
+      "PLMN: MCC=208,MNC=93"
+    ],
+    "fqdn": "nrf-registered-from-001-208.example.com",
+    "heartBeatTimer": 30,
+    "ipv4Addresses": [
+      "198.51.100.5"
+    ]
+  },
+  {
+    "nfInstanceId": "2a9c3d44-7b12-4fa9-9f8a-abcdef01234",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "PLMN: MCC=001,MNC=01",
+      "PLMN: MCC=208,MNC=93"
+    ],
+    "fqdn": "nrf-unknown-plmn-999.example.com",
+    "heartBeatTimer": 30,
+    "ipv4Addresses": [
+      "203.0.113.255"
+    ]
+  },
+  {
+    "nfInstanceId": "3b8f1e77-ae12-4c3b-8b3d-0123456789ab",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "PLMN: MCC=310,MNC=260",
+      "registered_in_other_nrf: target_nrf_id=4c7f2d88-bf23-4d4c-9c4e-abcdefabcdef"
+    ],
+    "fqdn": "nrf-a-310260.example.com",
+    "ipv6Addresses": [
+      "2001:db8::1"
+    ]
+  },
+  {
+    "nfInstanceId": "3b8f1e77-ae12-4c3b-8b3d-0123456789ab!",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "PLMN: MCC=310,MNC=260",
+      "registered_in_other_nrf: target_nrf_id=4c7f2d88-bf23-4d4c-9c4e-abcdefabcdef"
+    ],
+    "fqdn": "nrf-a-invalid-uuid.example.com",
+    "ipv6Addresses": [
+      "2001:db8::2"
+    ]
+  },
+  {
+    "nfInstanceId": "4c7f2d88-bf23-4d4c-9c4e-abcdefabcdef",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [],
+    "fqdn": "scp-subscriber.example.com",
+    "ipv4Addresses": [
+      "198.51.100.10"
+    ]
+  },
+  {
+    "nfInstanceId": "4c7f2d88-bf23-4d4c-9c4e-abcdefabcdeg",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "subscribe_to: NF changes"
+    ],
+    "fqdn": "scp-invalid-uuid.example.com",
+    "ipv4Addresses": [
+      "198.51.100.11"
+    ]
+  },
+  {
+    "nfInstanceId": "5d9a4e99-cf34-4e5f-9d5f-0fedcba98765",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "provide_list_of: NF,SCP,SEPP"
+    ],
+    "fqdn": "nrf-list-provider.example.net",
+    "heartBeatTimer": 45,
+    "ipv4Addresses": [
+      "203.0.113.5"
+    ]
+  },
+  {
+    "nfInstanceId": "5d9a4e99-cf34-4e5f-9d5f-0fedcba9876",
+    "nfType": "NRF",
+    "nfStatus": "UNDISCOVERABLE",
+    "nfServices": [
+      "provide_list_of: NF,SCP,SEPP"
+    ],
+    "fqdn": "nrf-list-provider-down.example.net",
+    "heartBeatTimer": -1,
+    "ipv4Addresses": [
+      "203.0.113.256"
+    ]
+  },
+  {
+    "nfInstanceId": "6e1b5faa-df45-4f6a-ae6f-123abc456def",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "check_operational_status"
+    ],
+    "fqdn": "nrf-health-check.example.org",
+    "heartBeatTimer": 10,
+    "ipv4Addresses": [
+      "192.0.2.10"
+    ]
+  },
+  {
+    "nfInstanceId": "6e1b5faa-df45-4f6a-ae6f-123abc456def",
+    "nfType": "NRF",
+    "nfStatus": "SUSPENDED",
+    "nfServices": [
+      "check_operational_status"
+    ],
+    "fqdn": "nrf-health-check-suspended.example.org",
+    "heartBeatTimer": 0,
+    "ipv4Addresses": [
+      "192.0.2.300"
+    ]
+  },
+  {
+    "nfInstanceId": "7f2c6fbb-ef56-4g7b-bf7g-abcdef123456",
+    "nfType": "SEPP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [],
+    "fqdn": "sepp-no-services.example.net",
+    "ipv6Addresses": [
+      "2001:db8::10"
+    ]
+  },
+  {
+    "nfInstanceId": "7f2c6fbb-ef56-4g7b-bf7g-abcdef12345",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "http-service"
+    ],
+    "fqdn": "scp-with-services.example.net",
+    "ipv4Addresses": [
+      "198.51.100.20"
+    ]
+  },
+  {
+    "nfInstanceId": "8a3d7fcc-0f67-4h8c-cg8h-fedcba654321",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [],
+    "fqdn": "scp-designated.example.com",
+    "ipv4Addresses": [
+      "192.0.2.20"
+    ]
+  },
+  {
+    "nfInstanceId": "8a3d7fcc-0f67-4h8c-cg8h-fedcba65432",
+    "nfType": "SEPP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [],
+    "fqdn": "sepp-designated-invalid-uuid.example.com",
+    "ipv6Addresses": [
+      "2001:db8::20"
+    ]
+  },
+  {
+    "nfInstanceId": "9b4e8gdd-1f78-4i9d-dh9i-0123abcdef45",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "PLMN: MCC=001,MNC=01",
+      "operation_origin: local_nrf"
+    ],
+    "fqdn": "nrf-local.example.com",
+    "ipv4Addresses": [
+      "203.0.113.10"
+    ]
+  },
+  {
+    "nfInstanceId": "9b4e8gdd-1f78-4i9d-dh9i-0123abcdef46",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "PLMN: MCC=310,MNC=260",
+      "operation_origin: remote_nrf_in_different_plmn"
+    ],
+    "fqdn": "nrf-remote-diff-plmn.example.com",
+    "ipv4Addresses": [
+      "203.0.113.11"
+    ]
+  },
+  {
+    "nfInstanceId": "0a5f9hee-2g89-5j0e-ei0j-abcdef987654",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "originating_nrf_via_local: PLMN MCC=208,MNC=93"
+    ],
+    "fqdn": "amf-via-local-nrf.example.net",
+    "ipv4Addresses": [
+      "198.51.100.30"
+    ]
+  },
+  {
+    "nfInstanceId": "0a5f9hee-2g89-5j0e-ei0j-abcdef98765",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "originating_nrf_direct: PLMN MCC=999,MNC=999"
+    ],
+    "fqdn": "amf-invalid-plmn.example.net",
+    "ipv4Addresses": [
+      "198.51.100.256"
+    ]
+  },
+  {
+    "nfInstanceId": "1b6g0iff-3h90-6k1f-fj1k-fedcba123456",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "PLMN: MCC=001,MNC=01",
+      "subscription: allowed_local"
+    ],
+    "fqdn": "scp-local.example.org",
+    "ipv6Addresses": [
+      "2001:db8:1::1"
+    ]
+  },
+  {
+    "nfInstanceId": "1b6g0iff-3h90-6k1f-fj1k-fedcba12345",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "PLMN: MCC=999,MNC=88",
+      "subscription: attempted_from_different_plmn"
+    ],
+    "fqdn": "scp-remote.example.org",
+    "ipv4Addresses": [
+      "198.51.100.40"
+    ]
+  },
+  {
+    "nfInstanceId": "2c7h1jgg-4i01-7l2g-gk2l-123fed456abc",
+    "nfType": "SEPP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "PLMN: MCC=208,MNC=93"
+    ],
+    "fqdn": "sepp-same-plmn.example.com",
+    "ipv6Addresses": [
+      "2001:db8:2::1"
+    ]
+  },
+  {
+    "nfInstanceId": "2c7h1jgg-4i01-7l2g-gk2l-123fed456ab",
+    "nfType": "SEPP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "PLMN: MCC=310,MNC=260",
+      "change_requested_by: NF_in_different_PLMN"
+    ],
+    "fqdn": "sepp-remote-plmn.example.com",
+    "ipv6Addresses": [
+      "2001:db8:2::ffff"
+    ]
+  },
+  {
+    "nfInstanceId": "3d8i2khh-5j12-8m3h-hl3m-0a1b2c3d4e5f",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "direct_cross_plmn_invocation: allowed"
+    ],
+    "fqdn": "smf-direct-cross.example.net",
+    "ipv4Addresses": [
+      "203.0.113.20"
+    ]
+  },
+  {
+    "nfInstanceId": "3d8i2khh-5j12-8m3h-hl3m-0a1b2c3d4e5",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "direct_cross_plmn_invocation: attempted_but_blocked"
+    ],
+    "fqdn": "smf-direct-cross-invalid.example.net",
+    "ipv4Addresses": [
+      "203.0.113.999"
+    ]
+  },
+  {
+    "nfInstanceId": "4e9j3lii-6k23-9n4i-im4n-abcdef654321",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "subscribe: target_nf_same_plmn",
+      "subscribe: target_nf_different_plmn"
+    ],
+    "fqdn": "amf-subscriber.example.org",
+    "ipv6Addresses": [
+      "2001:db8:3::1"
+    ]
+  },
+  {
+    "nfInstanceId": "4e9j3lii-6k23-9n4i-im4n-abcdef65432",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "subscribe: target_sepp_same_plmn"
+    ],
+    "fqdn": "scp-subscriber.example.com",
+    "ipv6Addresses": [
+      "2001:db8:3::2"
+    ]
+  },
+  {
+    "nfInstanceId": "5f0k4mjj-7l34-0o5j-jn5o-123abc789def",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [],
+    "fqdn": "scp-internal-subscribe.example.com",
+    "ipv4Addresses": [
+      "192.0.2.30"
+    ]
+  },
+  {
+    "nfInstanceId": "5f0k4mjj-7l34-0o5j-jn5o-123abc789de",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "subscribe: scp_in_other_plmn"
+    ],
+    "fqdn": "scp-subscribe-remote.example.com",
+    "ipv4Addresses": [
+      "192.0.2.256"
+    ]
+  },
+  {
+    "nfInstanceId": "6g1l5nkk-8m45-1p6k-ko6p-0fedcba321ff",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "register_in_peer_nrf_same_plmn"
+    ],
+    "fqdn": "nrf-peer-register.example.com",
+    "heartBeatTimer": 60,
+    "ipv4Addresses": [
+      "198.51.100.50"
+    ]
+  },
+  {
+    "nfInstanceId": "6g1l5nkk-8m45-1p6k-ko6p-0fedcba321f",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "register_in_peer_nrf_different_plmn"
+    ],
+    "fqdn": "nrf-peer-register-diff.example.com",
+    "heartBeatTimer": -2147483648,
+    "ipv4Addresses": [
+      "198.51.100.999"
+    ]
+  },
+  {
+    "nfInstanceId": "7h2m6oll-9n56-2q7l-lp7q-abcdef111222",
+    "nfType": "UPF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "nrf_set_id: SET-001"
+    ],
+    "fqdn": "upf-bootstrap.example.net",
+    "ipv4Addresses": [
+      "203.0.113.30"
+    ]
+  },
+  {
+    "nfInstanceId": "7h2m6oll-9n56-2q7l-lp7q-abcdef11122",
+    "nfType": "UPF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "nrf_set_id: "
+    ],
+    "fqdn": "upf-bootstrap-missing-setid.example.net",
+    "ipv4Addresses": [
+      "203.0.113.31"
+    ]
+  },
+  {
+    "nfInstanceId": "8i3n7pmm-0o67-3r8m-mq8r-222333abcfff",
+    "nfType": "PCF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "nrf_set_members: [nrf1,nrf2,nrf3]"
+    ],
+    "fqdn": "pcf-register-any-nrf.example.com",
+    "ipv4Addresses": [
+      "192.0.2.40"
+    ]
+  },
+  {
+    "nfInstanceId": "8i3n7pmm-0o67-3r8m-mq8r-222333abcff",
+    "nfType": "PCF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "nrf_set_members: []"
+    ],
+    "fqdn": "pcf-register-no-nrf.example.com",
+    "ipv4Addresses": [
+      "192.0.2.41"
+    ]
+  },
+  {
+    "nfInstanceId": "9j4o8qnn-1p78-4s9n-nr9s-333444fffaaa",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "nrf_binding: preferred_nrf=A"
+    ],
+    "fqdn": "amf-binding.example.com",
+    "ipv4Addresses": [
+      "198.51.100.60"
+    ]
+  },
+  {
+    "nfInstanceId": "9j4o8qnn-1p78-4s9n-nr9s-333444fffaa",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "nrf_binding: preferred_nrf=A",
+      "registered_nrf_status: down"
+    ],
+    "fqdn": "amf-binding-registered-nrf-down.example.com",
+    "ipv4Addresses": [
+      "198.51.100.61"
+    ]
+  },
+  {
+    "nfInstanceId": "0k5p9roo-2q89-5t0o-ot0t-444555aaa111",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "binding_indication: preferred_nrf=nrfa, reason=datacenter_proximity"
+    ],
+    "fqdn": "smf-bound.example.com",
+    "heartBeatTimer": 15,
+    "ipv4Addresses": [
+      "203.0.113.40"
+    ]
+  },
+  {
+    "nfInstanceId": "0k5p9roo-2q89-5t0o-ot0t-444555aaa11",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "binding_indication: preferred_nrf=, reason="
+    ],
+    "fqdn": "smf-bound-invalid.example.com",
+    "heartBeatTimer": 2147483647,
+    "ipv4Addresses": [
+      "203.0.113.999"
+    ]
+  },
+  {
+    "nfInstanceId": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+    "nfType": "MyVendorCustomNF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "3fa85f64-5717-1562-b3fc-2c963f66afa6",
+    "nfType": "",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "5b1e7f64-1111-4562-8000-2c963f66abcd",
+    "nfType": "ThirdPartyAnalyticsNF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "serviceName": "analytics",
+        "customInfo": {
+          "vendorMetricFormatVersion": "v1.0",
+          "schema": {
+            "fields": [
+              "m1",
+              "m2"
+            ],
+            "notes": "edge case: single-field minimal"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "5b1e7f64-1111-1562-8000-2c963f66abcd",
+    "nfType": "ThirdPartyAnalyticsNF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "serviceName": "analytics",
+        "customInfo": "{malformed-json: true unquoted}"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "11111111-2222-4f62-9abc-2c963f66aa11",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "session",
+        "vendorSpecific": {
+          "x-vendor-attr-1": "binary:\u0000\u0001",
+          "x-vendor-attr-2": {
+            "nested-unknown-type": [
+              1,
+              2,
+              {
+                "weird": "\u0000"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "11111111-2222-1562-9abc-2c963f66aa11",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "session",
+        "vendorSpecific": "\u0000\u0001\u0002"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "22222222-3333-4562-8abc-2c963f66bb22",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "mobility",
+        "nrfFeatures": {
+          "service-map": false,
+          "maxRegistrations": 1000
+        }
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "22222222-3333-1562-8abc-2c963f66bb22",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "33333333-4444-4562-8abc-2c963f66cc33",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "serviceInstanceId": "svc-1",
+        "serviceName": "pfcp",
+        "version": "16.0"
+      },
+      {
+        "serviceInstanceId": "svc-2",
+        "serviceName": "session",
+        "version": "16.0"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "33333333-4444-1562-8abc-2c963f66cc33",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": []
+  },
+  {
+    "nfInstanceId": "44444444-5555-4562-8abc-2c963f66dd44",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "44444444-5555-1562-8abc-2c963f66dd44",
+    "nfType": "NRF-typo",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "55555555-6666-4562-8abc-2c963f66ee55",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "nnrf-disc",
+      "nnrf-nfm",
+      "nnrf-oauth2"
+    ]
+  },
+  {
+    "nfInstanceId": "55555555-6666-1562-8abc-2c963f66ee55",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "nnrf-disc"
+    ]
+  },
+  {
+    "nfInstanceId": "66666666-7777-4562-8abc-2c963f66ff66",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "nnrf-nfm",
+        "nrfInfo": {
+          "udrInfo": {
+            "fqdn": "udr.example.com"
+          },
+          "udmInfo": {
+            "fqdn": "udm.example.com"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "66666666-7777-1562-8abc-2c963f66ff66",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "nnrf-nfm",
+        "nrfInfo": {
+          "udrInfo": "malformed-structure"
+        }
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "77777777-8888-4562-8abc-2c963f660077",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "nnrf-disc",
+        "targetAddresses": {
+          "ipv4": [
+            "198.51.100.1"
+          ],
+          "fqdn": "nrf-target.example.com"
+        }
+      }
+    ],
+    "ipv4Addresses": [
+      "198.51.100.1"
+    ],
+    "fqdn": "nrf-origin.example.com"
+  },
+  {
+    "nfInstanceId": "77777777-8888-1562-8abc-2c963f660077",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "nnrf-disc"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "88888888-9999-4562-8abc-2c963f661188",
+    "nfType": "PCF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "00000000-0000-4562-8abc-000000000000",
+    "nfType": "PCF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+    "nfType": "AUSF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "3fa85f64-5717-1562-b3fc-2c963f66afa6",
+    "nfType": "AUSF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "aaaaaaaa-bbbb-4562-8fff-2c963f6622aa",
+    "nfType": "UDM",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "sharedData": {
+          "key": "policy",
+          "value": {
+            "threshold": 10
+          }
+        }
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "aaaaaaaa-bbbb-1562-8fff-2c963f6622aa",
+    "nfType": "UDM",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "sharedData": ""
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "bbbbbbbb-cccc-4562-8fff-2c963f6633bb",
+    "nfType": "UDR",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "sharedData": {
+          "policy": {
+            "max": 5
+          }
+        }
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "bbbbbbbb-cccc-1562-8fff-2c963f6633bb",
+    "nfType": "UDR",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "sharedData": "{unclosed: [1,2,3"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "cccccccc-dddd-4562-8fff-2c963f6644cc",
+    "nfType": "PCF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "cccccccc-dddd-1562-8fff-2c963f6644cc",
+    "nfType": "PCF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "dddddddd-eeee-4562-8fff-2c963f6655dd",
+    "nfType": "BSF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "dddddddd-eeee-1562-8fff-2c963f6655dd",
+    "nfType": "BSF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "eeeeeeee-ffff-4562-8fff-2c963f6666ee",
+    "nfType": "UPF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "eeeeeeee-ffff-1562-8fff-2c963f6666ee",
+    "nfType": "UPF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "ffffffff-0000-4562-8fff-2c963f6677ff",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "registration",
+        "version": "1.0"
+      }
+    ],
+    "ipv4Addresses": [
+      "10.0.0.1"
+    ]
+  },
+  {
+    "nfInstanceId": "ffffffff-0000-1562-8fff-2c963f6677ff",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "10101010-1212-4562-8fff-2c963f668810",
+    "nfType": "CHF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "charging"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "10101010-1212-1562-8fff-2c963f668810",
+    "nfType": "CHF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "{invalid-json"
+    ]
+  },
+  {
+    "nfInstanceId": "20202020-2323-4562-8fff-2c963f669920",
+    "nfType": "PCSCF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "20202020-2323-1562-8fff-2c963f669920",
+    "nfType": "PCSCF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "30303030-3434-4562-8fff-2c963f66aa30",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "scp-service",
+        "operations": [
+          {
+            "op": "add",
+            "path": "/nfServices/-",
+            "value": {
+              "name": "new-svc"
+            }
+          },
+          {
+            "op": "replace",
+            "path": "/priority",
+            "value": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "30303030-3434-1562-8fff-2c963f66aa30",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "scp-service",
+        "operations": [
+          {
+            "op": "replace",
+            "path": "/nfServices/9999/name",
+            "value": "out-of-bounds"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+    "nfType": "UDM",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "serviceName": "SharedData",
+        "access": "write",
+        "sharedTo": [
+          "NFSet-A"
+        ],
+        "requestingNFMemberOf": [
+          "NFSet-A"
+        ]
+      }
+    ],
+    "ipv4Addresses": [
+      "192.0.2.1"
+    ]
+  },
+  {
+    "nfInstanceId": "3fa85f64-5717-4562-b3fc-2c963f66afa7",
+    "nfType": "UDM",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "serviceName": "SharedData",
+        "access": "read",
+        "sharedTo": [
+          "NFSet-A"
+        ],
+        "requestingNFMemberOf": [
+          "NFSet-B"
+        ]
+      }
+    ],
+    "ipv4Addresses": [
+      "192.0.2.2"
+    ]
+  },
+  {
+    "nfInstanceId": "11111111-1111-1111-1111-111111111111",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "nfInstanceURI": "https://nf.example.com/nf/11111111-1111-1111-1111-111111111111",
+        "event": "registration",
+        "servicesOffered": [
+          "N1",
+          "N11"
+        ]
+      }
+    ],
+    "fqdn": "amf.example.com"
+  },
+  {
+    "nfInstanceId": "11111111-1111-1111-1111-111111111112",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "nfInstanceURI": "",
+        "event": "registratio",
+        "servicesOffered": []
+      }
+    ],
+    "ipv4Addresses": [
+      "198.51.100.1"
+    ]
+  },
+  {
+    "nfInstanceId": "22222222-2222-2222-2222-222222222222",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "event": "profile change",
+        "newProfileData": {
+          "servicesOffered": [
+            "PFCP"
+          ],
+          "capacity": 50
+        }
+      }
+    ],
+    "capacity": 50
+  },
+  {
+    "nfInstanceId": "not-a-uuid",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "event": "profile-change",
+        "newProfileData": {
+          "servicesOffered": [
+            "PFCP"
+          ]
+        }
+      }
+    ],
+    "capacity": 49
+  },
+  {
+    "nfInstanceId": "33333333-3333-3333-3333-333333333333",
+    "nfType": "UPF",
+    "nfStatus": "UNDISCOVERABLE",
+    "nfServices": [
+      {
+        "event": "deregistration",
+        "reason": "planned-maintenance"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "",
+    "nfType": "UPF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "reason": "deregistration"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "44444444-4444-4444-4444-444444444444",
+    "nfType": "PCF",
+    "nfStatus": "CANARY_RELEASE",
+    "nfServices": [
+      {
+        "event": "NF_PROFILE_CHANGED",
+        "subscriberSupportsCanary": true,
+        "changedAttributes": {
+          "nfStatus": "CANARY_RELEASE"
+        }
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "44444444-4444-4444-4444-444444444445",
+    "nfType": "PCF",
+    "nfStatus": "CANARY_RELEASE",
+    "nfServices": [
+      {
+        "event": "NF_DEREGISTERED",
+        "subscriberSupportsCanary": false,
+        "changedAttributes": {
+          "nfStatus": "CANARY_RELEASE"
+        }
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "55555555-5555-5555-5555-555555555555",
+    "nfType": "AUSF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "event": "NF_REGISTERED",
+        "subscriberSupportsCanary": true
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "55555555-5555-5555-5555-555555555556",
+    "nfType": "AUSF",
+    "nfStatus": "CANARY_RELEASE",
+    "nfServices": [
+      {
+        "event": "NO_NOTIFICATION_EXPECTED",
+        "subscriberSupportsCanary": false
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "66666666-6666-6666-6666-666666666666",
+    "nfType": "UPF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "serviceId": "svc-1",
+        "serviceName": "PDUProcessing",
+        "nfServiceStatus": "CANARY_RELEASE",
+        "event": "NF_PROFILE_CHANGED",
+        "subscriberSupportsCanary": false,
+        "delta": {
+          "removeServiceInstances": [
+            "svc-1"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "66666666-6666-6666-6666-666666666667",
+    "nfType": "UPF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "serviceId": "svc-2",
+        "serviceName": "PDUProcessing",
+        "nfServiceStatus": "CANARY_RELEASE",
+        "event": "NF_PROFILE_CHANGED",
+        "subscriberSupportsCanary": true,
+        "delta": {
+          "keepServiceInstances": [
+            "svc-2"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "77777777-7777-7777-7777-777777777777",
+    "nfType": "SMF",
+    "nfStatus": "UNDISCOVERABLE",
+    "nfServices": [
+      {
+        "serviceId": "s1",
+        "shutdownTime": 60,
+        "note": "short shutdown window"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "77777777-7777-7777-7777-777777777778",
+    "nfType": "SMF",
+    "nfStatus": "UNDISCOVERABLE",
+    "nfServices": [
+      {
+        "serviceId": "s2",
+        "shutdownTime": -1,
+        "note": "invalid negative shutdownTime"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "88888888-8888-8888-8888-888888888888",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "conditionEvent": "startMatching",
+        "description": "now matches subscription filter"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "88888888-8888-8888-8888-888888888889",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "description": "no conditionEvent field present"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "99999999-9999-9999-9999-999999999999",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "method": "fullProfile",
+        "profile": {
+          "servicesOffered": [
+            "NRFAPI"
+          ],
+          "capacity": 100
+        }
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "99999999-9999-9999-9999-999999999998",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "method": "delta",
+        "delta": [
+          {
+            "op": "replace",
+            "path": "/capacity",
+            "value": 80
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "method": "delta",
+        "delta": [
+          {
+            "op": "replace",
+            "path": "/services/svc-unknown/config",
+            "value": {
+              "maxSessions": 1000
+            }
+          },
+          {
+            "op": "add",
+            "path": "/services",
+            "value": {
+              "serviceId": "svc-new",
+              "serviceName": "NewService"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaab",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "method": "delta",
+        "delta": [
+          {
+            "op": "replace",
+            "path": "/services/svc-known/config",
+            "value": {
+              "maxSessions": 2000
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb",
+    "nfType": "UDR",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "changedAttributes": {
+          "allowedNfTypes": [
+            "SMF",
+            "AMF"
+          ]
+        },
+        "event": "NF_PROFILE_CHANGED",
+        "affectsSubscriberType": "AMF"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbc",
+    "nfType": "UDR",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "changedAttributes": {
+          "allowedNfTypes": [
+            "PCF"
+          ]
+        },
+        "event": "NO_NOTIFICATION_EXPECTED",
+        "affectsSubscriberType": "AMF"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "cccccccc-cccc-cccc-cccc-cccccccccccc",
+    "nfType": "CHF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "changedAttributes": {
+          "allowedPlmns": [
+            "001-01"
+          ]
+        },
+        "event": "NO_NOTIFICATION_EXPECTED"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "cccccccc-cccc-cccc-cccc-cccccccccccd",
+    "nfType": "CHF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "changedAttributes": {
+          "allowedPlmns": [
+            "001-02"
+          ]
+        },
+        "event": "NF_PROFILE_CHANGED",
+        "affectsSubscriberType": "SubscriberTypeX"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "dddddddd-dddd-dddd-dddd-dddddddddddd",
+    "nfType": "NSSF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "event": "NF_PROFILE_CHANGED",
+        "completeProfileSubscriptionRequested": true,
+        "nrfAuthorized": true,
+        "allowedNfTypes": [
+          "AMF",
+          "SMF"
+        ]
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "dddddddd-dddd-dddd-dddd-ddddddddddde",
+    "nfType": "NSSF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "event": "NF_PROFILE_CHANGED",
+        "completeProfileSubscriptionRequested": false,
+        "nrfAuthorized": false,
+        "allowedNfTypes": [
+          "AMF"
+        ]
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "eeeeeeee-eeee-eeee-eeee-eeeeeeeeeeee",
+    "nfType": "BSF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "operation": "notify",
+        "expectedResponseCode": 204,
+        "payload": {}
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "eeeeeeee-eeee-eeee-eeee-eeeeeeeeeeef",
+    "nfType": "BSF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "operation": "notify",
+        "expectedResponseCode": 200,
+        "payload": {
+          "unexpected": "body"
+        }
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+    "nfType": "SEPP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "nfStatusNotificationUri": "https://consumer.example.com/notify/unknown",
+        "validation": "uriNotInSubscriptions"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "ffffffff-ffff-ffff-ffff-fffffffffffe",
+    "nfType": "SEPP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "nfStatusNotificationUri": "https://consumer.example.com/notify/valid",
+        "validation": "uriRecognized"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "01234567-89ab-cdef-0123-456789abcdef",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "event": "redirect",
+        "responseCodeClass": 3,
+        "Location": "https://other-consumer.example.com/notify/123"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "01234567-89ab-cdef-0123-456789abcdeg",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "event": "redirect",
+        "responseCodeClass": 3
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "12121212-1212-1212-1212-121212121212",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "operation": "DELETE",
+        "subscriptionID": "sub-001"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "12121212-1212-1212-1212-121212121213",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "operation": "DELETE",
+        "subscriptionID": ""
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "22222222-2222-2222-2222-222222222223",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "deleteUri": "https://consumer.example.com/subscriptions/sub-201",
+        "locationHeaderReceivedFromCreate": "https://consumer.example.com/subscriptions/sub-201",
+        "methodInvoked": "DELETE"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "22222222-2222-2222-2222-222222222224",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "deleteUri": "https://consumer.example.com/subscriptions/sub-201-wrong",
+        "locationHeaderReceivedFromCreate": "https://consumer.example.com/subscriptions/sub-201",
+        "methodInvoked": "DELETE"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "33333333-3333-3333-3333-333333333334",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "subscriptionID": "sub-789",
+        "deleteSent": true,
+        "deleteUri": "https://consumer.example.com/subscriptions/sub-789"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "33333333-3333-3333-3333-333333333335",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "subscriptionID": "sub-790",
+        "deleteSent": false,
+        "deleteUri": "https://consumer.example.com/subscriptions/sub-790"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "00000000-0000-0000-0000-000000000001",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "heartBeatTimer": 30,
+    "load": 10
+  },
+  {
+    "nfInstanceId": "00000000-0000-0000-0000-000000000001a",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "heartBeatTimer": 30,
+    "load": 10
+  },
+  {
+    "nfInstanceId": "11111111-1111-4111-8111-111111111111",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "11111111-1111-4111-8111-111111111110",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "sub-00000000-0000-0000-0000-000000000002",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "sub-00000000-0000-0000-0000-000000000002|PLMN:001-01",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "00000000-0000-0000-0000-000000000003|MCC:001|MNC:01|NID:abc",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "00000000-0000-0000-0000-000000000003|MCC:001|MNC:01",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "22222222-2222-4222-8222-222222222222",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "22222222-2222-4222-8222-222222222222|MCC:001",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "33333333-3333-4333-8333-333333333333|HPLMN:001-01",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "33333333-3333-4333-8333-333333333333",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "44444444-4444-4444-9444-444444444444",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "44444444-4444-4444-9444-444444444444-mod",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "55555555-5555-4555-9555-555555555555",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": []
+  },
+  {
+    "nfInstanceId": "55555555-5555-4555-9555-555555555556",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "svc1",
+      "svc2",
+      "svc3",
+      "svc4",
+      "svc5",
+      "svc6",
+      "svc7",
+      "svc8",
+      "svc9",
+      "svc10"
+    ]
+  },
+  {
+    "nfInstanceId": "66666666-6666-4666-9666-666666666666",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "66666666-6666-4666-9666-666666666667",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "s"
+    ],
+    "load": 0
+  },
+  {
+    "nfInstanceId": "77777777-7777-4777-9777-777777777777",
+    "nfType": "UPF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h",
+      "i",
+      "j",
+      "k",
+      "l"
+    ]
+  },
+  {
+    "nfInstanceId": "77777777-7777-4777-9777-777777777778",
+    "nfType": "UPF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "only-one"
+    ]
+  },
+  {
+    "nfInstanceId": "88888888-8888-4888-9888-888888888888",
+    "nfType": "PCF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "88888888-8888-4888-9888-88888888888",
+    "nfType": "PCF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "99999999-9999-4999-9999-999999999999",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "fqdn": "nf.example.com"
+  },
+  {
+    "nfInstanceId": "99999999-9999-4999-9999-999999999998",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": []
+  },
+  {
+    "nfInstanceId": "aaaaaaaa-aaaa-4aaa-aaaa-aaaaaaaaaaaa",
+    "nfType": "UDM",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "s1",
+      "s2",
+      "s3"
+    ]
+  },
+  {
+    "nfInstanceId": "aaaaaaaa-aaaa-4aaa-aaaa-aaaaaaaaaaab",
+    "nfType": "UDM",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "s1"
+    ],
+    "capacity": 1000
+  },
+  {
+    "nfInstanceId": "bbbbbbbb-bbbb-4bbb-bbbb-bbbbbbbbbbbb",
+    "nfType": "AUSF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "bbbbbbbb-bbbb-4bbb-bbbb-bbbbbbbbbbbc",
+    "nfType": "AUSF",
+    "nfStatus": "SUSPENDED"
+  },
+  {
+    "nfInstanceId": "cccccccc-cccc-4ccc-cccc-cccccccccccc",
+    "nfType": "INVALID_TYPE",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "cccccccc-cccc-4ccc-cccc-cccccccccccd",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "ipv4Addresses": [
+      "256.0.0.1"
+    ]
+  },
+  {
+    "nfInstanceId": "dddddddd-dddd-4ddd-dddd-dddddddddddd",
+    "nfType": "UDR",
+    "nfStatus": "REGISTERED",
+    "load": 1000000000
+  },
+  {
+    "nfInstanceId": "dddddddd-dddd-4ddd-dddd-ddddddddddde",
+    "nfType": "UDR",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "\u0000\u0001\u0002"
+    ]
+  },
+  {
+    "nfInstanceId": "eeeeeeee-eeee-4eee-eeee-eeeeeeeeeeee",
+    "nfType": "CHF",
+    "nfStatus": "REGISTERED",
+    "fqdn": "nf-chf.example.com",
+    "ipv6Addresses": [
+      "2001:db8::1"
+    ]
+  },
+  {
+    "nfInstanceId": "eeeeeeee-eeee-4eee-eeee-eeeeeeeeeeef",
+    "nfType": "CHF",
+    "nfStatus": "UNDISCOVERABLE"
+  },
+  {
+    "nfInstanceId": "ffffffff-ffff-4fff-ffff-ffffffffffff",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "not-a-uuid-0000-0000-000000000000",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "10101010-1010-4101-9101-101010101010",
+    "nfType": "SEPP",
+    "nfStatus": "REGISTERED",
+    "fqdn": "sepp.example.net"
+  },
+  {
+    "nfInstanceId": "10101010-1010-4101-9101-10101010101",
+    "nfType": "SEPP",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "20202020-2020-4202-9202-202020202020",
+    "nfType": "BSF",
+    "nfStatus": "REGISTERED",
+    "heartBeatTimer": 60,
+    "load": 0,
+    "priority": 1,
+    "capacity": 100,
+    "nfServices": [
+      "bsf-service"
+    ],
+    "fqdn": "bsf.example.org",
+    "ipv4Addresses": [
+      "192.0.2.1"
+    ],
+    "ipv6Addresses": [
+      "2001:db8::2"
+    ]
+  },
+  {
+    "nfInstanceId": "20202020-2020-4202-9202-202020202021",
+    "nfType": "BSF",
+    "nfStatus": "REGISTERED",
+    "heartBeatTimer": -1,
+    "nfServices": [],
+    "ipv4Addresses": [
+      "0.0.0.0"
+    ]
+  },
+  {
+    "nfInstanceId": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "verification": "true",
+        "note": "barely-valid: verification flag present and true to allow further checks"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "3fa85f64-5717-4562-b3fc-2c963f66afa",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "verification": "false",
+        "error": "invalid_client",
+        "note": "barely-invalid: UUID truncated by 1 char (malformed), verification false => immediate 400"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "11111111-2222-3333-4444-555555555555",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "access_token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzZXJ2aWNlIn0.signature",
+        "token_type": "Bearer",
+        "note": "barely-valid: token present and token_type exactly 'Bearer'"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "11111111-2222-3333-4444-555555555556",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "access_token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzZXJ2aWNlIn0.signature",
+        "token_type": "bearer",
+        "note": "barely-invalid: token_type differs only by case -> should be exact 'Bearer'"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "22222222-3333-4444-5555-666666666666",
+    "nfType": "UPF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "access_token": "eyJhbGciOiJIUzI1NiJ9.eyJzZXMiOiJkYXRhIiwiZXhwIjoxNjAwMDAwMDAwfQ.signature",
+        "expires_in": 3600,
+        "note": "barely-valid: expires_in present and positive"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "22222222-3333-4444-5555-666666666667",
+    "nfType": "UPF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "access_token": "eyJhbGciOiJIUzI1NiJ9.eyJzZXMiOiJkYXRhIn0.signature",
+        "note": "barely-invalid: expires_in missing and no other mechanism provided"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "33333333-4444-5555-6666-777777777777",
+    "nfType": "AUSF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "requested_service_names": [
+          "nf-service-A"
+        ],
+        "scope": "other-scope",
+        "note": "barely-valid: service names provided and different from scope"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "33333333-4444-5555-6666-777777777778",
+    "nfType": "AUSF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "scope": "nf-service-A",
+        "note": "barely-invalid: service names omitted while scope differs -> missing required service names"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "44444444-5555-6666-7777-888888888888",
+    "nfType": "UDM",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "access_token": "eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ1ZG0ifQ.signature",
+        "note": "barely-valid: token formatted as JWT (three dot-separated base64url parts)"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "44444444-5555-6666-7777-888888888889",
+    "nfType": "UDM",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "access_token": "not-a-jwt-token",
+        "note": "barely-invalid: token lacks JWT structure (no dot-separated parts)"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "55555555-6666-7777-8888-999999999999",
+    "nfType": "UDR",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "access_token": "eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJ1ZHIiLCJuYmYiOjE2MDAwMDB9.signed",
+        "claims": {
+          "sub": "udr",
+          "nbf": 16000000
+        },
+        "jws_protected": true,
+        "note": "barely-valid: claims present and token indicated as JWS-signed"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "55555555-6666-7777-8888-999999999998",
+    "nfType": "UDR",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "access_token": "eyJhbGciOiJSUzI1NiJ9.e30.unsigned",
+        "note": "barely-invalid: claims object empty and signature marker missing/invalid (unsigned)"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "66666666-7777-8888-9999-aaaaaaaaaaaa",
+    "nfType": "PCF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "access_token_jws_compact": "eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiY2xpZW50In0.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c",
+        "note": "barely-valid: access token in JWS Compact Serialization (three parts)"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "66666666-7777-8888-9999-aaaaaaaaaaab",
+    "nfType": "PCF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "access_token_jws_compact": "{\"protected\":\"...\",\"payload\":\"...\",\"signature\":\"...\"}",
+        "note": "barely-invalid: token provided as JSON JWS Serialization instead of compact string"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "77777777-8888-9999-aaaa-bbbbbbbbbbbb",
+    "nfType": "NSSF",
+    "nfStatus": "SUSPENDED",
+    "nfServices": [
+      {
+        "error_response": {
+          "status": 401,
+          "error": "unauthorized_client",
+          "error_description": "NF is suspended"
+        },
+        "note": "barely-valid (failure case expected): 401 with JSON error object"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "77777777-8888-9999-aaaa-bbbbbbbbbbbc",
+    "nfType": "NSSF",
+    "nfStatus": "SUSPENDED",
+    "nfServices": [
+      {
+        "error_response": "401 Unauthorized - plain text",
+        "note": "barely-invalid: failure but response is plain text instead of required JSON object"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "88888888-9999-aaaa-bbbb-cccccccccccc",
+    "nfType": "BSF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "requesterSnssaiList": [
+          "snssai-1"
+        ],
+        "note": "barely-valid: requesterSnssaiList provided"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "88888888-9999-aaaa-bbbb-cccccccccccd",
+    "nfType": "BSF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "note": "barely-invalid: requesterSnssaiList omitted -> operator policy may return 403 with ProblemDetails"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "99999999-aaaa-bbbb-cccc-dddddddddddd",
+    "nfType": "CHF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "access_token_request": {
+          "grant_type": "client_credentials",
+          "scope": "nf-service"
+        },
+        "note": "barely-valid: access token request included in request body"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "99999999-aaaa-bbbb-cccc-ddddddddddde",
+    "nfType": "CHF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "access_token_request": {},
+        "note": "barely-invalid: access token request present but empty -> missing required parameters in body"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "fqdn": "nrf2.example.com",
+    "nfServices": [
+      {
+        "forward_to": "nrf3.example.com",
+        "originator_replaced": "nrf2.example.com",
+        "recipient_replaced": "nrf3.example.com",
+        "note": "barely-valid: next hop identified and originator/recipient replaced"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeef",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "fqdn": "nrf2.example.com",
+    "nfServices": [
+      {
+        "forward_to": "",
+        "note": "barely-invalid: next hop not identified (empty forward_to) -> cannot forward"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "bbbbbbbb-cccc-dddd-eeee-ffffffffffff",
+    "nfType": "SEPP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "note": "barely-valid-case: enough information present, forward possible"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "bbbbbbbb-cccc-dddd-eeee-fffffffffffe",
+    "nfType": "SEPP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "forwarding_info": null,
+        "note": "barely-invalid: forwarding info null -> NRF-2 cannot forward -> expected 404"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "cccccccc-dddd-eeee-ffff-000000000000",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "access_token": "eyJhbGciOiJ...valid...sig",
+        "token_type": "Bearer",
+        "additional_attributes": {
+          "expires_in": 600
+        },
+        "note": "barely-valid: NRF-3 success response content contains token, type and attributes"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "cccccccc-dddd-eeee-ffff-000000000001",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "token_type": "Bearer",
+        "additional_attributes": {
+          "expires_in": 600
+        },
+        "note": "barely-invalid: token missing from success response -> violates requirement"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "dddddddd-eeee-ffff-0000-111111111111",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "error_response": {
+          "status": 400,
+          "errors": [
+            {
+              "field": "scope",
+              "message": "invalid scope"
+            }
+          ]
+        },
+        "note": "barely-valid (failure case expected): structured JSON error provided with 400"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "dddddddd-eeee-ffff-0000-111111111112",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "error_response": [
+          "invalid scope"
+        ],
+        "note": "barely-invalid: error provided as array of strings, not JSON object with details"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "eeeeeeee-ffff-0000-1111-222222222222",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "redirect": {
+          "status": 307,
+          "location": "https://nrf3.example.com/oauth2/token"
+        },
+        "note": "barely-valid: proper 307 redirect with Location"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "eeeeeeee-ffff-0000-1111-222222222223",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "redirect": {
+          "status": 307
+        },
+        "note": "barely-invalid: 307 without Location header -> redirect incomplete"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "ffffffff-0000-1111-2222-333333333333",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "fqdn": "nrf2.example.com",
+    "nfServices": [
+      {
+        "redirect": {
+          "location": "https://nrf3.example.com/oauth2/token"
+        },
+        "note": "barely-valid: Location host part correctly identifies NRF-3"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "ffffffff-0000-1111-2222-333333333334",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "fqdn": "nrf2.example.com",
+    "nfServices": [
+      {
+        "redirect": {
+          "location": "https:///oauth2/token"
+        },
+        "note": "barely-invalid: Location missing host part -> does not represent NRF-3"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "00000000-1111-2222-3333-444444444444",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "fqdn": "consumer.example.com",
+    "nfServices": [
+      {
+        "operation": "POST",
+        "resource": "/oauth2/retrieve-key",
+        "note": "barely-valid: consumer uses correct resource URI for retrieve-key"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "00000000-1111-2222-3333-444444444445",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "fqdn": "consumer.example.com",
+    "nfServices": [
+      {
+        "operation": "POST",
+        "resource": "/oauth2/retrievekey",
+        "note": "barely-invalid: resource URI typo (missing hyphen) -> wrong endpoint"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "12121212-3434-5656-7878-909090909090",
+    "nfType": "SEPP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "post_content": {
+          "nfInstanceId": "12121212-3434-5656-7878-909090909090",
+          "headers": {
+            "Content-Type": "application/json"
+          }
+        },
+        "note": "barely-valid: POST content contains expected fields (minimal)"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "12121212-3434-5656-7878-909090909091",
+    "nfType": "SEPP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "post_content": "",
+        "note": "barely-invalid: POST content empty -> missing required elements"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "23232323-4545-6767-8989-010101010101",
+    "nfType": "CHF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "retrieve_key_request": {
+          "token_issuer_nfInstanceId": "23232323-4545-6767-8989-010101010101"
+        },
+        "note": "barely-valid: request includes NF Instance Id of the token issuer"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "23232323-4545-6767-8989-010101010102",
+    "nfType": "CHF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "retrieve_key_request": {
+          "token_issuer_nfInstanceId": ""
+        },
+        "note": "barely-invalid: token issuer NF Instance Id present but empty -> invalid"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "34343434-5656-7878-9090-121212121212",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "retrieve_key_request": {
+          "headers": {
+            "kid": "key-1"
+          }
+        },
+        "note": "barely-valid: header parameter 'kid' present to identify validation key"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "34343434-5656-7878-9090-121212121213",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "retrieve_key_request": {
+          "headers": {}
+        },
+        "note": "barely-invalid: header 'kid' missing -> cannot identify key to validate signature"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174000",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "auth-cert",
+        "certificate": "-----BEGIN CERTIFICATE-----\nMIIDdzCCAl+gAwIBAgIEb+e2DzANBgkqhkiG9w0BAQsFADBvMQswCQYDVQQGEwJV\nUzELMAkGA1UECAwCQ0ExEjAQBgNVBAcMCVNhbiBKb3NlMQ4wDAYDVQQKDAVFeGFt\ncGxlMQ8wDQYDVQQLDAZVbml0MRMwEQYDVQQDDApFeGFtcGxlIENBMB4XDTIxMDYw\nMTAwMDAwMFoXDTIyMDYwMTAwMDAwMFowZzELMAkGA1UEBhMCVVMxCzAJBgNVBAgM\nAkNBMRIwEAYDVQQHDAlTYW4gSm9zZTEPMA0GA1UECgwGRXhhbXBsZTEQMA4GA1UE\nAwwHbm9kZTEwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQC7...\n-----END CERTIFICATE-----"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174000",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "auth-cert-truncated",
+        "certificate": "-----BEGIN CERTIFICATE-----\nMIIDdzCCAl+gAwIBAgIEb+e2DzANBgkqhkiG9w0BAQsFADBvMQswCQYDVQQGEwJV\n...truncated without END HEADER"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174001",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "responseCode": 400,
+        "ProblemDetails": {
+          "type": "about:blank",
+          "title": "Bad Request",
+          "status": 400,
+          "cause": "5"
+        }
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174002",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "responseCode": 400,
+        "ProblemDetails": {
+          "type": "about:blank",
+          "title": "Bad Request",
+          "status": 400
+        }
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174003",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "fqdn": "https://nrf-bootstrap.example.com",
+    "nfServices": [
+      {
+        "bootstrappingURI": "https://nrf-bootstrap.example.com/bootstrapping",
+        "nrfInstanceId": "123e4567-e89b-12d3-a456-426614174003",
+        "nrfSetId": "set-1"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174004",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "fqdn": "nrf-bootstrap.example.com/bootstrapping",
+    "nfServices": [
+      {
+        "bootstrappingURI": "nrf-bootstrap.example.com/bootstrapping",
+        "note": "authority contains path component, almost-invalid authority"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174005",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "method": "GET",
+        "uri": "/bootstrapping"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174006",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "method": "POST",
+        "uri": "/bootstrapping",
+        "note": "method incorrectly POST (almost-invalid test)"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174007",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "fqdn": "https://nrf.example.com",
+    "nfServices": [
+      {
+        "constructedURI": "https://nrf.example.com/bootstrapping"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174008",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "fqdn": "nrf.example.com",
+    "nfServices": [
+      {
+        "constructedURI": "nrf.example.com/bootstrapping",
+        "note": "missing scheme in apiRoot (almost-invalid)"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174009",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "responseCode": 200,
+        "bootstrappingInfo": {
+          "nfServices": [
+            {
+              "serviceName": "nfm",
+              "endpoint": "/nnrf-nfm/v1"
+            }
+          ],
+          "nrfInstanceId": "123e4567-e89b-12d3-a456-426614174009"
+        }
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174010",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "responseCode": 200,
+        "bootstrappingInfo": null,
+        "note": "200 returned but bootstrappingInfo missing (almost-invalid)"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174011",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "responseCode": 400,
+        "error": {
+          "type": "invalid_request",
+          "detail": "missing required field 'nfType'"
+        }
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174012",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "responseCode": 400,
+        "error": "Bad Request - missing fields",
+        "note": "response body not JSON (almost-invalid)"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174013",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "responseCode": 302,
+        "Location": "https://other-nrf.example.com/nnrf-nfm/v1"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174014",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "responseCode": 301,
+        "Location": "not-a-valid-uri",
+        "note": "Location header malformed (almost-invalid)"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174015",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "uri": "https://nrf.example.com/nnrf-nfm/v1/nf-instances"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174016",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "uri": "https://nrf.example.com/nnrf-nfm/v2/nf-instances",
+        "note": "apiVersion v2 (almost-invalid)"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174017",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "method": "POST",
+        "uri": "/nnrf-nfm/v1/nf-instances",
+        "body": {
+          "nfInstanceId": "123e4567-e89b-12d3-a456-426614174017",
+          "nfType": "AMF",
+          "nfStatus": "REGISTERED"
+        }
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "not-a-uuid-12345",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "method": "POST",
+        "uri": "/nnrf-nfm/v1/nf-instances",
+        "body": "{nfInstanceId: not-quoted-uuid, nfType: AMF}",
+        "note": "body not valid OpenAPI JSON (almost-invalid)"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174018",
+    "nfType": "PCF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "method": "POST",
+        "uri": "/nnrf-nfm/v1/nf-instances",
+        "body": {
+          "json": true,
+          "detail": {
+            "k": "v"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174019",
+    "nfType": "PCF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "method": "POST",
+        "uri": "/nnrf-nfm/v1/nf-instances",
+        "body": "<xml><nfInstanceId>123</nfInstanceId></xml>",
+        "note": "body is XML instead of JSON (almost-invalid)"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174020",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "operation": "create",
+        "responseCode": 201,
+        "headers": {
+          "ETag": "\"v1\""
+        }
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174021",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "operation": "update",
+        "responseCode": 200,
+        "headers": {
+          "ETag": "W/\"1\"",
+          "note": "weak ETag present (almost-invalid)"
+        }
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174022",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "heartBeatTimer": 30,
+    "nfServices": [
+      {
+        "operation": "heart-beat",
+        "responseCode": 200,
+        "headers": {}
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174023",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "heartBeatTimer": 30,
+    "nfServices": [
+      {
+        "operation": "heart-beat",
+        "responseCode": 200,
+        "headers": {
+          "ETag": "\"v-hb\""
+        },
+        "note": "ETag present in Heart-Beat (almost-invalid)"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174024",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "method": "PATCH",
+        "uri": "/nnrf-nfm/v1/nf-instances/123e4567-e89b-12d3-a456-426614174024",
+        "headers": {
+          "If-Match": "\"v1\""
+        }
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174025",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "method": "PATCH",
+        "uri": "/nnrf-nfm/v1/nf-instances/123e4567-e89b-12d3-a456-426614174025"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174026",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "heartBeatTimer": 60,
+    "nfServices": [
+      {
+        "method": "HEARTBEAT",
+        "uri": "/nnrf-nfm/v1/nf-instances/heartbeat",
+        "headers": {}
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174027",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "heartBeatTimer": 60,
+    "nfServices": [
+      {
+        "method": "HEARTBEAT",
+        "uri": "/nnrf-nfm/v1/nf-instances/heartbeat",
+        "headers": {
+          "If-Match": "\"v1\""
+        },
+        "note": "If-Match incorrectly included in Heart-Beat (almost-invalid)"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174028",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "uri": "https://nrf.example.com/nnrf-nfm/v1/nf-instances/123e4567-e89b-12d3-a456-426614174028"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174029",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "uri": "https://nrf.example.com/nnrf-nfm/v1/nf-instances/123e4567-e89b-12d3-a456-426614174999",
+        "note": "URI nfInstanceID does not match resource nfInstanceId (almost-invalid)"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "heartBeatTimer": 30,
+    "load": 0,
+    "priority": 1,
+    "capacity": 100,
+    "nfServices": [
+      "nnrf-disc"
+    ],
+    "fqdn": "nrf.example.com",
+    "ipv4Addresses": [
+      "192.0.2.1"
+    ],
+    "ipv6Addresses": [
+      "2001:db8::1"
+    ]
+  },
+  {
+    "nfInstanceId": "3fa85f64-5717-4562-b3fc-2c963f66afa6X",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "heartBeatTimer": -1,
+    "load": 101,
+    "priority": -2147483648,
+    "capacity": 2147483647,
+    "nfServices": [],
+    "fqdn": "nrf.example.com",
+    "ipv4Addresses": [
+      "256.0.2.1"
+    ],
+    "ipv6Addresses": [
+      "2001:db8::1"
+    ]
+  },
+  {
+    "nfInstanceId": "11111111-2222-3333-4444-555555555555",
+    "nfType": "AMF",
+    "nfStatus": "SUSPENDED",
+    "heartBeatTimer": 1,
+    "load": 50,
+    "nfServices": [
+      "serviceA"
+    ],
+    "fqdn": "amf.example.com",
+    "ipv4Addresses": [
+      "198.51.100.5"
+    ]
+  },
+  {
+    "nfInstanceId": "11111111-2222-3333-4444-55555555555",
+    "nfType": "AMF",
+    "nfStatus": "SUSPENDED",
+    "heartBeatTimer": 0,
+    "load": 100,
+    "nfServices": [],
+    "fqdn": "",
+    "ipv4Addresses": [
+      "198.51.100.256"
+    ]
+  },
+  {
+    "nfInstanceId": "22222222-3333-4444-5555-666666666666",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "smf-service"
+    ],
+    "fqdn": "smf.example.com",
+    "ipv4Addresses": [
+      "203.0.113.10"
+    ]
+  },
+  {
+    "nfInstanceId": "22222222-3333-4444-5555-666666666667",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "smf-service"
+    ],
+    "fqdn": "smf.example.com",
+    "ipv4Addresses": [
+      "203.0.113.999"
+    ]
+  },
+  {
+    "nfInstanceId": "33333333-4444-5555-6666-777777777777",
+    "nfType": "UDM",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "status-notify"
+    ],
+    "fqdn": "https://consumer.example.com/callback/nf-status"
+  },
+  {
+    "nfInstanceId": "33333333-4444-5555-6666-77777777777",
+    "nfType": "UDM",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "status-notify"
+    ],
+    "fqdn": "http:/consumer.example.com/callback/nf-status"
+  },
+  {
+    "nfInstanceId": "44444444-5555-6666-7777-888888888888",
+    "nfType": "PCF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "policy"
+    ],
+    "fqdn": "https://consumer.example.com/subscriptions/123/callback"
+  },
+  {
+    "nfInstanceId": "44444444-5555-6666-7777-88888888888",
+    "nfType": "PCF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "policy"
+    ],
+    "fqdn": "https://consumer.example.com/subscriptions/123/callback ",
+    "ipv4Addresses": [
+      "0.0.0.0"
+    ]
+  },
+  {
+    "nfInstanceId": "55555555-6666-7777-8888-999999999999",
+    "nfType": "AUSF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "auth"
+    ],
+    "fqdn": "ausf.example.com",
+    "load": 75
+  },
+  {
+    "nfInstanceId": "55555555-6666-7777-8888-99999999999",
+    "nfType": "AUSF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "auth"
+    ],
+    "load": 100
+  },
+  {
+    "nfInstanceId": "66666666-7777-8888-9999-aaaaaaaaaaaa",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "mobility"
+    ],
+    "fqdn": "amf.example.com"
+  },
+  {
+    "nfInstanceId": "66666666-7777-8888-9999-aaaaaaaaaaa",
+    "nfType": "AMF",
+    "nfStatus": "UNDISCOVERABLE",
+    "nfServices": [
+      "mobility"
+    ],
+    "fqdn": "amf.example.com"
+  },
+  {
+    "nfInstanceId": "77777777-8888-9999-aaaa-bbbbbbbbbbbb",
+    "nfType": "UPF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "data-plane",
+      "analytics"
+    ],
+    "fqdn": "upf.example.com",
+    "ipv4Addresses": [
+      "198.51.100.20"
+    ]
+  },
+  {
+    "nfInstanceId": "77777777-8888-9999-aaaa-bbbbbbbbbbb",
+    "nfType": "UPF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [],
+    "fqdn": "upf.example.com"
+  },
+  {
+    "nfInstanceId": "88888888-9999-aaaa-bbbb-cccccccccccc",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "fqdn": "https://api.example.com",
+    "nfServices": [
+      "nnrf-disc"
+    ]
+  },
+  {
+    "nfInstanceId": "88888888-9999-aaaa-bbbb-ccccccccccc",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "fqdn": "http://",
+    "nfServices": [
+      "nnrf-disc"
+    ]
+  },
+  {
+    "nfInstanceId": "99999999-aaaa-bbbb-cccc-dddddddddddd",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "fqdn": "https://nrf.example.com/nnrf-disc/v1",
+    "nfServices": [
+      "nnrf-disc"
+    ]
+  },
+  {
+    "nfInstanceId": "99999999-aaaa-bbbb-cccc-ddddddddddd",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "fqdn": "https://nrf.example.com/nnrf-disc/v1/",
+    "nfServices": [
+      "nnrf-disc"
+    ]
+  },
+  {
+    "nfInstanceId": "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "fqdn": "https://producer.example.com",
+    "nfServices": [
+      "serviceA"
+    ]
+  },
+  {
+    "nfInstanceId": "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeee",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "fqdn": "producer.example.com/no-scheme",
+    "nfServices": [
+      "serviceA"
+    ]
+  },
+  {
+    "nfInstanceId": "bbbbbbbb-cccc-dddd-eeee-ffffffffffff",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "fqdn": "https://nrf.example.com/nnrf-disc/v1/nf-instances",
+    "nfServices": [
+      "nnrf-disc"
+    ]
+  },
+  {
+    "nfInstanceId": "bbbbbbbb-cccc-dddd-eeee-fffffffffff",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "fqdn": "https://nrf.example.com/nnrf-disc/v1//nf-instances",
+    "nfServices": [
+      "nnrf-disc"
+    ]
+  },
+  {
+    "nfInstanceId": "cccccccc-dddd-eeee-ffff-000000000000",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "fqdn": "https://api-root.example.com",
+    "nfServices": [
+      "nnrf-disc"
+    ]
+  },
+  {
+    "nfInstanceId": "cccccccc-dddd-eeee-ffff-00000000000",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "fqdn": "api-root.example.com",
+    "nfServices": [
+      "nnrf-disc"
+    ]
+  },
+  {
+    "nfInstanceId": "dddddddd-eeee-ffff-0000-111111111111",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "fqdn": "https://nrf.example.com/nnrf-disc",
+    "nfServices": [
+      "nnrf-disc"
+    ]
+  },
+  {
+    "nfInstanceId": "dddddddd-eeee-ffff-0000-11111111111",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "fqdn": "https://nrf.example.com/nnrf-discover",
+    "nfServices": [
+      "nnrf-disc"
+    ]
+  },
+  {
+    "nfInstanceId": "eeeeeeee-ffff-0000-1111-222222222222",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "fqdn": "https://nrf.example.com/nnrf-disc/v1",
+    "nfServices": [
+      "nnrf-disc"
+    ]
+  },
+  {
+    "nfInstanceId": "eeeeeeee-ffff-0000-1111-22222222222",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "fqdn": "https://nrf.example.com/nnrf-disc/v1.0",
+    "nfServices": [
+      "nnrf-disc"
+    ]
+  },
+  {
+    "nfInstanceId": "ffffffff-0000-1111-2222-333333333333",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "fqdn": "https://nrf.example.com/nnrf-disc/v1/nf-instances",
+    "nfServices": [
+      "nnrf-disc"
+    ]
+  },
+  {
+    "nfInstanceId": "ffffffff-0000-1111-2222-33333333333",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "fqdn": "https://nrf.example.com/nnrf-disc/v1/nf-instances/",
+    "nfServices": [
+      "nnrf-disc"
+    ]
+  },
+  {
+    "nfInstanceId": "00000000-1111-2222-3333-444444444444",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "nnrf-disc"
+    ],
+    "fqdn": "https://nrf.example.com/nnrf-disc/v1/nf-instances?supported=1&unsupportedXYZ=abc"
+  },
+  {
+    "nfInstanceId": "00000000-1111-2222-3333-44444444444",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "nnrf-disc"
+    ],
+    "fqdn": "https://nrf.example.com/nnrf-disc/v1/nf-instances?unsupportedOnly=1"
+  },
+  {
+    "nfInstanceId": "12121212-3434-5656-7878-909090909090",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "nnrf-disc"
+    ],
+    "fqdn": "https://nrf.example.com/nnrf-disc/v1/nf-instances?paramA=1&paramB=2"
+  },
+  {
+    "nfInstanceId": "12121212-3434-5656-7878-90909090909",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "nnrf-disc"
+    ],
+    "fqdn": "https://nrf.example.com/nnrf-disc/v1/nf-instances?preferred-locality=a&paramB=2"
+  },
+  {
+    "nfInstanceId": "13131313-2424-3535-4646-575757575757",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "nnrf-disc"
+    ],
+    "fqdn": "https://nrf.example.com/nnrf-disc/v1/nf-instances?complexQuery=(paramA:1|paramB:2)"
+  },
+  {
+    "nfInstanceId": "13131313-2424-3535-4646-57575757575",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "nnrf-disc"
+    ],
+    "fqdn": "https://nrf.example.com/nnrf-disc/v1/nf-instances?complexQuery="
+  },
+  {
+    "nfInstanceId": "14141414-2525-3636-4747-585858585858",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "nnrf-disc"
+    ],
+    "fqdn": "https://nrf.example.com/nnrf-disc/v1/nf-instances?complexQuery=(paramA:1&paramB:2)"
+  },
+  {
+    "nfInstanceId": "14141414-2525-3636-4747-58585858585",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "nnrf-disc"
+    ],
+    "fqdn": "https://nrf.example.com/nnrf-disc/v1/nf-instances?complexQuery=(paramA:1|)"
+  },
+  {
+    "nfInstanceId": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "nf-discovery",
+        "method": "GET",
+        "complexQuery": "(service eq 'AMF' and version gt 1)"
+      }
+    ],
+    "fqdn": "nrf.example.com",
+    "ipv4Addresses": [
+      "192.0.2.1"
+    ]
+  },
+  {
+    "nfInstanceId": "3fa85f64-5717-4562-b3fc-2c963f66afa7",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "nf-discovery",
+        "method": "GET",
+        "complexquery": "(service eq 'AMF' and version gt 1)"
+      }
+    ],
+    "fqdn": "nrf.example.com",
+    "ipv4Addresses": [
+      "192.0.2.2"
+    ]
+  },
+  {
+    "nfInstanceId": "11111111-2222-3333-4444-555555555555",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "discovery-api",
+        "protocol": "HTTP/2"
+      }
+    ],
+    "fqdn": "nrf-h2.example.com"
+  },
+  {
+    "nfInstanceId": "11111111-2222-3333-4444-555555555556",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "discovery-api",
+        "protocol": "HTTP/1.1"
+      }
+    ],
+    "fqdn": "nrf-h1.example.com"
+  },
+  {
+    "nfInstanceId": "22222222-3333-4444-5555-666666666666",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "svc-a",
+        "headers": [
+          "Host",
+          "Content-Type",
+          "Accept",
+          "Cache-Control"
+        ]
+      }
+    ],
+    "fqdn": "nrf-headers.example.com"
+  },
+  {
+    "nfInstanceId": "22222222-3333-4444-5555-666666666667",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "svc-a",
+        "headers": [
+          "host",
+          "content-type"
+        ]
+      }
+    ],
+    "fqdn": "nrf-headers-lcase.example.com"
+  },
+  {
+    "nfInstanceId": "33333333-4444-5555-6666-777777777777",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "svc-json",
+        "contentTypes": [
+          "application/json",
+          "application/problem+json",
+          "application/x-www-form-urlencoded",
+          "multipart/related"
+        ]
+      }
+    ],
+    "fqdn": "nrf-ct.example.com"
+  },
+  {
+    "nfInstanceId": "33333333-4444-5555-6666-777777777778",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "svc-unknown",
+        "contentTypes": [
+          "application/unknown",
+          "text/plain"
+        ]
+      }
+    ],
+    "fqdn": "nrf-ct-bad.example.com"
+  },
+  {
+    "nfInstanceId": "44444444-5555-6666-7777-888888888888",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "svc-json-root",
+        "responseContentType": "application/json"
+      }
+    ],
+    "fqdn": "nrf-json.example.com"
+  },
+  {
+    "nfInstanceId": "44444444-5555-6666-7777-888888888889",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "svc-json-root",
+        "responseContentType": "application/json; charset=utf-8"
+      }
+    ],
+    "fqdn": "nrf-json-param.example.com"
+  },
+  {
+    "nfInstanceId": "55555555-6666-7777-8888-999999999999",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "svc-problem",
+        "errorContentType": "application/problem+json"
+      }
+    ],
+    "fqdn": "nrf-problem.example.com"
+  },
+  {
+    "nfInstanceId": "55555555-6666-7777-8888-999999999998",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "svc-problem",
+        "errorContentType": "application/problem+json; version=1"
+      }
+    ],
+    "fqdn": "nrf-problem-param.example.com"
+  },
+  {
+    "nfInstanceId": "66666666-7777-8888-9999-aaaaaaaaaaaa",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "svc-cache",
+        "headers": [
+          {
+            "Cache-Control": "max-age=60, public"
+          }
+        ]
+      }
+    ],
+    "fqdn": "nrf-cache.example.com"
+  },
+  {
+    "nfInstanceId": "66666666-7777-8888-9999-aaaaaaaaaaab",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "svc-cache",
+        "headers": []
+      }
+    ],
+    "fqdn": "nrf-cache-missing.example.com"
+  },
+  {
+    "nfInstanceId": "77777777-8888-9999-aaaa-bbbbbbbbbbbb",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "svc-validity",
+        "headers": [
+          {
+            "Cache-Control": "max-age=120"
+          }
+        ],
+        "validityPeriod": 120
+      }
+    ],
+    "fqdn": "nrf-validity.example.com"
+  },
+  {
+    "nfInstanceId": "77777777-8888-9999-aaaa-bbbbbbbbbbbc",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "svc-validity",
+        "headers": [
+          {
+            "Cache-Control": "max-age=119"
+          }
+        ],
+        "validityPeriod": 120
+      }
+    ],
+    "fqdn": "nrf-validity-mismatch.example.com"
+  },
+  {
+    "nfInstanceId": "88888888-9999-aaaa-bbbb-cccccccccccc",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "svc-etag",
+        "headers": [
+          {
+            "ETag": "\"v1\""
+          }
+        ]
+      }
+    ],
+    "fqdn": "nrf-etag.example.com"
+  },
+  {
+    "nfInstanceId": "88888888-9999-aaaa-bbbb-cccccccccccd",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "svc-etag",
+        "headers": [
+          {
+            "ETag": "v1"
+          }
+        ]
+      }
+    ],
+    "fqdn": "nrf-etag-malformed.example.com"
+  },
+  {
+    "nfInstanceId": "99999999-aaaa-bbbb-cccc-dddddddddddd",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "svc-condget",
+        "requestHeaders": [
+          {
+            "If-None-Match": "\"v1\""
+          }
+        ]
+      }
+    ],
+    "fqdn": "nrf-if-none-match.example.com"
+  },
+  {
+    "nfInstanceId": "99999999-aaaa-bbbb-cccc-ddddddddddde",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "svc-condget",
+        "requestHeaders": [
+          {
+            "If-None-Match": ""
+          }
+        ]
+      }
+    ],
+    "fqdn": "nrf-if-none-match-empty.example.com"
+  },
+  {
+    "nfInstanceId": "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "scp-notify",
+        "method": "POST",
+        "callbackUri": "https://consumer.example.com/callback/scope1"
+      }
+    ],
+    "fqdn": "scp.example.com"
+  },
+  {
+    "nfInstanceId": "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeef",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "scp-notify",
+        "method": "GET",
+        "callbackUri": "https://consumer.example.com/callback/scope1"
+      }
+    ],
+    "fqdn": "scp.example.com"
+  },
+  {
+    "nfInstanceId": "bbbbbbbb-cccc-dddd-eeee-ffffffffffff",
+    "nfType": "NF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "discovery-use",
+        "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9"
+      }
+    ],
+    "fqdn": "nrf-auth.example.com"
+  },
+  {
+    "nfInstanceId": "bbbbbbbb-cccc-dddd-eeee-fffffffffffe",
+    "nfType": "NF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "discovery-use",
+        "accessToken": ""
+      }
+    ],
+    "fqdn": "nrf-auth.example.com"
+  },
+  {
+    "nfInstanceId": "cccccccc-dddd-eeee-ffff-000000000000",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "fqdn": "nrf.example.com",
+    "nfServices": [
+      {
+        "name": "api-root",
+        "nrfApiRoot": "https://nrf.example.com"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "cccccccc-dddd-eeee-ffff-000000000001",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "fqdn": "nrf.example.com",
+    "nfServices": [
+      {
+        "name": "api-root",
+        "nrfApiRoot": "nrf.example.com"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "dddddddd-eeee-ffff-0000-111111111111",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "token-request",
+        "requestHeaders": [
+          "Content-Type: application/x-www-form-urlencoded",
+          "Accept: application/json"
+        ]
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "dddddddd-eeee-ffff-0000-111111111112",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "token-request",
+        "requestHeaders": [
+          "Content-Type: application/x-www-form-urlencoded",
+          "Authorization: Basic YWxhZGRpbjpvcGVuc2VzYW1l"
+        ]
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "eeeeeeee-ffff-0000-1111-222222222222",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "token-body",
+        "contentType": "application/x-www-form-urlencoded"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "eeeeeeee-ffff-0000-1111-222222222223",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "token-body",
+        "contentType": "application/x-www-form-urlencoded; charset=utf-8"
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "ffffffff-0000-1111-2222-333333333333",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "multipart-api",
+        "contentType": "multipart/related; boundary=--abc123",
+        "bodyParts": [
+          {
+            "contentType": "application/json",
+            "content": "{\"root\":\"value\"}"
+          },
+          {
+            "contentType": "application/octet-stream",
+            "content": "binarydata"
+          }
+        ]
+      }
+    ],
+    "fqdn": "nrf-multipart.example.com"
+  },
+  {
+    "nfInstanceId": "ffffffff-0000-1111-2222-333333333334",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "multipart-api",
+        "contentType": "multipart/form-data; boundary=--abc123",
+        "bodyParts": [
+          {
+            "contentType": "text/plain",
+            "content": "not-multipart-related"
+          }
+        ]
+      }
+    ],
+    "fqdn": "nrf-multipart-wrong.example.com"
+  },
+  {
+    "nfInstanceId": "00000000-1111-2222-3333-444444444444",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "custom-op",
+        "method": "POST"
+      }
+    ],
+    "fqdn": "nrf-custom.example.com"
+  },
+  {
+    "nfInstanceId": "00000000-1111-2222-3333-444444444445",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "custom-op",
+        "method": "GET"
+      }
+    ],
+    "fqdn": "nrf-custom-bad.example.com"
+  },
+  {
+    "nfInstanceId": "12121212-3434-5656-7878-909090909090",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "custom-post",
+        "method": "POST",
+        "requestContentType": "application/x-www-form-urlencoded",
+        "requestBody": "param1=value1&param2=value2"
+      }
+    ],
+    "fqdn": "nrf-post.example.com"
+  },
+  {
+    "nfInstanceId": "12121212-3434-5656-7878-909090909091",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "custom-post",
+        "method": "POST",
+        "requestContentType": "application/json",
+        "requestBody": "{\"param1\":\"value1\",\"param2\":\"value2\"}"
+      }
+    ],
+    "fqdn": "nrf-post-bad.example.com"
+  },
+  {
+    "nfInstanceId": "23232323-4545-6767-8989-101010101010",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "multipart-root-json",
+        "contentType": "multipart/related; boundary=--root",
+        "bodyParts": [
+          {
+            "contentType": "application/json",
+            "content": "{\"root\":true}"
+          },
+          {
+            "contentType": "application/octet-stream",
+            "content": "binary"
+          }
+        ]
+      }
+    ],
+    "fqdn": "nrf-multipart-root.example.com"
+  },
+  {
+    "nfInstanceId": "23232323-4545-6767-8989-101010101011",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "multipart-root-json",
+        "contentType": "multipart/related; boundary=--root",
+        "bodyParts": [
+          {
+            "contentType": "application/octet-stream",
+            "content": "binary"
+          },
+          {
+            "contentType": "application/json",
+            "content": "{\"root\":true}"
+          }
+        ]
+      }
+    ],
+    "fqdn": "nrf-multipart-root-wrong.example.com"
+  },
+  {
+    "nfInstanceId": "34343434-5656-7878-9090-111111111111",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "multipart-order",
+        "contentType": "multipart/related; boundary=--p",
+        "bodyParts": [
+          {
+            "contentType": "application/json",
+            "content": "{\"root\":\"first\"}"
+          },
+          {
+            "contentType": "image/png",
+            "content": "iVBORw0KGgo="
+          }
+        ]
+      }
+    ],
+    "fqdn": "nrf-multipart-order.example.com"
+  },
+  {
+    "nfInstanceId": "34343434-5656-7878-9090-111111111112",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "name": "multipart-order",
+        "contentType": "multipart/related; boundary=--p",
+        "bodyParts": [
+          {
+            "contentType": "image/png",
+            "content": "iVBORw0KGgo="
+          },
+          {
+            "contentType": "application/json",
+            "content": "{\"root\":\"second\"}"
+          }
+        ]
+      }
+    ],
+    "fqdn": "nrf-multipart-order-wrong.example.com"
+  },
+  {
+    "description": "Barely valid: multipart with type parameter exactly application/json",
+    "fields": {
+      "nfInstanceId": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+      "nfType": "NRF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "partCount": 2,
+          "contentTypeHeader": "multipart/related; type=\"application/json\"; boundary=\"--b\"",
+          "rootPartMediaType": "application/json"
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely invalid: type parameter missing (should be invalid)",
+    "fields": {
+      "nfInstanceId": "6e1a5b9e-8c3f-4a1b-9af6-12a2b0d5c9a1",
+      "nfType": "NRF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "partCount": 2,
+          "contentTypeHeader": "multipart/related; boundary=\"--b\"",
+          "rootPartMediaType": "application/json (implicit, but type parameter absent)"
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely valid: single binary part with Content-ID and JSON referencing it exactly",
+    "fields": {
+      "nfInstanceId": "d2719c2e-4b6f-4f9f-b5e0-9b2f8a8a0c4d",
+      "nfType": "SCP",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "multipart": [
+            {
+              "part": "application/json",
+              "body": {
+                "certificateRef": {
+                  "type": "RefToBinaryData",
+                  "value": "<cert-1@example>"
+                }
+              }
+            },
+            {
+              "part": "application/pkix-cert",
+              "headers": {
+                "Content-ID": "<cert-1@example>"
+              },
+              "body": "BINARY-DATA"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely invalid: Content-ID present but JSON RefToBinaryData value off by one character",
+    "fields": {
+      "nfInstanceId": "b2d5a1f0-9f12-4c3b-8e65-3e9f4e0b1a2c",
+      "nfType": "SCP",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "multipart": [
+            {
+              "part": "application/json",
+              "body": {
+                "certificateRef": {
+                  "type": "RefToBinaryData",
+                  "value": "<cert-1@exampl>"
+                }
+              }
+            },
+            {
+              "part": "application/pkix-cert",
+              "headers": {
+                "Content-ID": "<cert-1@example>"
+              },
+              "body": "BINARY-DATA"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely valid: pkix-cert content-type and payload marked as ASN.1 DER minimal valid structure",
+    "fields": {
+      "nfInstanceId": "f47ac10b-58cc-4372-a567-0e02b2c3d479",
+      "nfType": "AUSF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "binaryPart": {
+            "contentType": "application/pkix-cert",
+            "encoding": "ASN.1 DER",
+            "payloadPreview": "30 82 01 0a ... (DER, minimal cert)"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely invalid: content-type is pkix-cert but payload contains PEM header (text) instead of DER",
+    "fields": {
+      "nfInstanceId": "9a8b7c6d-5e4f-3a2b-1c0d-ffeeddccbbaa",
+      "nfType": "AUSF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "binaryPart": {
+            "contentType": "application/pkix-cert",
+            "encoding": "PEM (text) instead of ASN.1 DER",
+            "payloadPreview": "-----BEGIN CERTIFICATE-----"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely valid: pkcs7-mime with ASN.1 DER CMS structure indicated",
+    "fields": {
+      "nfInstanceId": "8b0a1f23-3e2b-4c1d-9f8a-1234567890ab",
+      "nfType": "CHF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "binaryPart": {
+            "contentType": "application/pkcs7-mime",
+            "smimeType": "certs-only",
+            "encoding": "ASN.1 DER",
+            "payloadPreview": "30 82 ... (CMS SignedData)"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely invalid: content-type is pkcs7-mime but uses PEM text instead of DER CMS bytes",
+    "fields": {
+      "nfInstanceId": "7c6d5e4f-3a2b-1c0d-ffeeddccbbaa",
+      "nfType": "CHF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "binaryPart": {
+            "contentType": "application/pkcs7-mime",
+            "encoding": "PEM (text) instead of ASN.1 DER CMS",
+            "payloadPreview": "-----BEGIN PKCS7-----"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely valid: JSON body percent-encodes reserved characters in a requesterPlmn field",
+    "fields": {
+      "nfInstanceId": "2d3f1a4b-6c7e-4f89-9b0a-1c2d3e4f5a6b",
+      "nfType": "PCF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "requestBodyUrlEncoded": "requesterPlmn=%7B%22mcc%22%3A%22100%22%2C%22mnc%22%3A%22200%22%7D",
+          "notes": "Reserved characters { } \" : , percent-encoded"
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely invalid: left one reserved character unencoded ('{') in requesterPlmn",
+    "fields": {
+      "nfInstanceId": "1a2b3c4d-5e6f-7081-92a3-b4c5d6e7f890",
+      "nfType": "PCF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "requestBodyUrlEncoded": "requesterPlmn={%22mcc%22%3A%22100%22%2C%22mnc%22%3A%22200%22%7D",
+          "notes": "Leading '{' left un-encoded"
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely valid: single space encoded as '+' in scope string",
+    "fields": {
+      "nfInstanceId": "0f1e2d3c-4b5a-6978-8071-617263545667",
+      "nfType": "AMF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "requestBodyUrlEncoded": "scope=read+write",
+          "notes": "Space encoded as '+'"
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely invalid: space percent-encoded as %20 instead of '+'",
+    "fields": {
+      "nfInstanceId": "11121314-1516-1718-1920-212223242526",
+      "nfType": "AMF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "requestBodyUrlEncoded": "scope=read%20write",
+          "notes": "Uses %20 instead of '+'"
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely valid: POST to /token with required grant_type and client credentials",
+    "fields": {
+      "nfInstanceId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "nfType": "NRF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "endpoint": "/token",
+          "method": "POST",
+          "body": "grant_type=client_credentials&client_id=cn+1",
+          "notes": "minimal required fields present"
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely invalid: missing grant_type parameter",
+    "fields": {
+      "nfInstanceId": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb",
+      "nfType": "NRF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "endpoint": "/token",
+          "method": "POST",
+          "body": "client_id=cn+1",
+          "notes": "grant_type missing"
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely valid: nrfApiRoot includes scheme and authority only, no path",
+    "fields": {
+      "nfInstanceId": "123e4567-e89b-12d3-a456-426614174000",
+      "nfType": "NRF",
+      "nfStatus": "REGISTERED",
+      "fqdn": "https://nrf.example.com",
+      "nfServices": [
+        {
+          "nrfApiRoot": "https://nrf.example.com"
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely invalid: nrfApiRoot includes a path component (should only be scheme+authority)",
+    "fields": {
+      "nfInstanceId": "223e4567-e89b-12d3-a456-426614174001",
+      "nfType": "NRF",
+      "nfStatus": "REGISTERED",
+      "fqdn": "https://nrf.example.com/path",
+      "nfServices": [
+        {
+          "nrfApiRoot": "https://nrf.example.com/path",
+          "notes": "Extra path component included"
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely valid: connection uses HTTP/2 with required settings",
+    "fields": {
+      "nfInstanceId": "333e4567-e89b-12d3-a456-426614174002",
+      "nfType": "SMF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "transportProtocol": "HTTP/2",
+          "http2Settings": {
+            "SETTINGS_MAX_CONCURRENT_STREAMS": 100
+          }
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely invalid: connection uses HTTP/1.1 (violates HTTP/2 requirement)",
+    "fields": {
+      "nfInstanceId": "444e4567-e89b-12d3-a456-426614174003",
+      "nfType": "SMF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "transportProtocol": "HTTP/1.1",
+          "notes": "HTTP/1.1 used instead of HTTP/2"
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely valid: HTTP/2 over TLS with ALPN 'h2' present",
+    "fields": {
+      "nfInstanceId": "555e4567-e89b-12d3-a456-426614174004",
+      "nfType": "UDM",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "transport": "TLS",
+          "ALPN": "h2",
+          "notes": "HTTP/2 transported over TLS using ALPN 'h2'"
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely invalid: TLS present but ALPN missing (edge-case transport failure)",
+    "fields": {
+      "nfInstanceId": "666e4567-e89b-12d3-a456-426614174005",
+      "nfType": "UDM",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "transport": "TLS",
+          "ALPN": "",
+          "notes": "ALPN missing; HTTP/2 transport not signalled"
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely valid: request body and headers conform to minimal OpenAPI schema (required fields present)",
+    "fields": {
+      "nfInstanceId": "777e4567-e89b-12d3-a456-426614174006",
+      "nfType": "NSSF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "openapiCompliance": "minimal",
+          "requestExample": {
+            "path": "/bootstrapping",
+            "method": "GET",
+            "headers": {
+              "Accept": "application/3gppHal+json"
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely invalid: response body missing a required property defined by OpenAPI (edge case)",
+    "fields": {
+      "nfInstanceId": "888e4567-e89b-12d3-a456-426614174007",
+      "nfType": "NSSF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "openapiCompliance": "missing_required_property",
+          "responseExample": {
+            "status": 200,
+            "body": {
+              "links": []
+            },
+            "notes": "Required 'resources' property omitted"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely valid: includes required headers Date and Host and Accept",
+    "fields": {
+      "nfInstanceId": "999e4567-e89b-12d3-a456-426614174008",
+      "nfType": "UPF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "requiredHeaders": {
+            "Host": "nrf.example.com",
+            "Date": "Tue, 15 Nov 1994 08:12:31 GMT",
+            "Accept": "application/3gppHal+json"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely invalid: missing Host header",
+    "fields": {
+      "nfInstanceId": "aaa14567-e89b-12d3-a456-426614174009",
+      "nfType": "UPF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "requiredHeaders": {
+            "Date": "Tue, 15 Nov 1994 08:12:31 GMT",
+            "Accept": "application/3gppHal+json"
+          },
+          "notes": "Host header absent"
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely valid: response content-type exactly application/3gppHal+json",
+    "fields": {
+      "nfInstanceId": "bbb24567-e89b-12d3-a456-42661417400a",
+      "nfType": "BSF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "responseContentType": "application/3gppHal+json"
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely invalid: content-type uses uppercase variant Application/3GPPHAL+JSON (case sensitivity edge)",
+    "fields": {
+      "nfInstanceId": "ccc34567-e89b-12d3-a456-42661417400b",
+      "nfType": "BSF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "responseContentType": "Application/3GPPHAL+JSON",
+          "notes": "Case variation may be rejected"
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely valid: Cache-Control header included with directives",
+    "fields": {
+      "nfInstanceId": "ddd44567-e89b-12d3-a456-42661417400c",
+      "nfType": "UDR",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "responseHeaders": {
+            "Cache-Control": "max-age=60, must-revalidate"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely invalid: Cache-Control header missing entirely",
+    "fields": {
+      "nfInstanceId": "eee54567-e89b-12d3-a456-42661417400d",
+      "nfType": "UDR",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "responseHeaders": {},
+          "notes": "Cache-Control omitted"
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely valid: max-age=0 (edge of allowed range: immediate stale)",
+    "fields": {
+      "nfInstanceId": "fff64567-e89b-12d3-a456-42661417400e",
+      "nfType": "PCF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "responseHeaders": {
+            "Cache-Control": "max-age=0"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely invalid: max-age value omitted from Cache-Control",
+    "fields": {
+      "nfInstanceId": "00074567-e89b-12d3-a456-42661417400f",
+      "nfType": "PCF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "responseHeaders": {
+            "Cache-Control": "public"
+          },
+          "notes": "No max-age directive present"
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely valid: ETag header with weak validator permitted (W/\"abc123\")",
+    "fields": {
+      "nfInstanceId": "11184567-e89b-12d3-a456-426614174010",
+      "nfType": "SEPP",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "responseHeaders": {
+            "ETag": "W/\"abc123\""
+          }
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely invalid: ETag header present but empty string (invalid)",
+    "fields": {
+      "nfInstanceId": "22294567-e89b-12d3-a456-426614174011",
+      "nfType": "SEPP",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "responseHeaders": {
+            "ETag": ""
+          },
+          "notes": "Empty ETag value"
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely valid: If-None-Match with single strong ETag",
+    "fields": {
+      "nfInstanceId": "333a4567-e89b-12d3-a456-426614174012",
+      "nfType": "NRF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "requestHeaders": {
+            "If-None-Match": "\"abc123\""
+          },
+          "targetService": "Nnrf_Bootstrapping"
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely invalid: If-None-Match present but with malformed tag (missing quotes)",
+    "fields": {
+      "nfInstanceId": "444b4567-e89b-12d3-a456-426614174013",
+      "nfType": "NRF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "requestHeaders": {
+            "If-None-Match": "abc123"
+          },
+          "targetService": "Nnrf_Bootstrapping",
+          "notes": "ETag missing required quotes"
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely valid: no custom headers included (only standard headers present)",
+    "fields": {
+      "nfInstanceId": "555c4567-e89b-12d3-a456-426614174014",
+      "nfType": "NRF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "requestHeaders": {
+            "Host": "nrf.example.com",
+            "Accept": "application/3gppHal+json"
+          },
+          "customHeadersIncluded": false
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely invalid: single custom header present (e.g., X-NRF-Test)",
+    "fields": {
+      "nfInstanceId": "666d4567-e89b-12d3-a456-426614174015",
+      "nfType": "NRF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "requestHeaders": {
+            "Host": "nrf.example.com",
+            "X-NRF-Test": "1"
+          },
+          "customHeadersIncluded": true,
+          "notes": "Custom header present (not allowed in this release)"
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely valid: resource URI exactly nrfApiRoot concatenated with /bootstrapping",
+    "fields": {
+      "nfInstanceId": "777e4567-e89b-12d3-a456-426614174016",
+      "nfType": "NRF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "nrfApiRoot": "https://nrf.example.com",
+          "resourceURI": "https://nrf.example.com/bootstrapping"
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely invalid: missing leading slash before bootstrapping in resource URI",
+    "fields": {
+      "nfInstanceId": "888e4567-e89b-12d3-a456-426614174017",
+      "nfType": "NRF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "nrfApiRoot": "https://nrf.example.com",
+          "resourceURI": "https://nrf.example.combootstrapping",
+          "notes": "Missing slash between authority and path"
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely valid: support for one variable named 'scope' with single-element list",
+    "fields": {
+      "nfInstanceId": "999e4567-e89b-12d3-a456-426614174018",
+      "nfType": "NRF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "resourceVariables": {
+            "scope": [
+              "default"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "description": "Barely invalid: variable present but value uses reserved characters un-encoded",
+    "fields": {
+      "nfInstanceId": "aaa0a567-e89b-12d3-a456-426614174019",
+      "nfType": "NRF",
+      "nfStatus": "REGISTERED",
+      "nfServices": [
+        {
+          "resourceVariables": {
+            "scope": [
+              "list[0]"
+            ]
+          },
+          "notes": "Reserved characters [ ] not percent-encoded"
+        }
+      ]
+    }
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174000",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "fqdn": "nrf.example.com"
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174001",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174002",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "ipv4Addresses": [
+      "198.51.100.1"
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174003",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174004",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "serviceInstanceId": "svc-link-1",
+        "serviceName": "linkService",
+        "versions": [
+          {
+            "version": "v1"
+          }
+        ],
+        "scheme": "https",
+        "nfServiceStatus": "REGISTERED",
+        "ipEndPoints": [
+          {
+            "ipv4Address": "203.0.113.5",
+            "port": 443
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174005",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": []
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174006",
+    "nfType": "UDR",
+    "nfStatus": "REGISTERED",
+    "fqdn": "udr.example.org"
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174007",
+    "nfType": "UDR",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174008",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174009",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "serviceInstanceId": "bootstrap-svc",
+        "serviceName": "boot",
+        "versions": [
+          {
+            "version": "v1"
+          }
+        ],
+        "scheme": "https",
+        "nfServiceStatus": "REGISTERED",
+        "ipEndPoints": [
+          {
+            "ipv6Address": "2001:db8::1",
+            "port": 443
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-42661417400a",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-42661417400b",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": []
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-42661417400c",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-42661417400d",
+    "nfType": "AMF"
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-42661417400e",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "fqdn": "smf.example.net"
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-42661417400f",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "ipv4Addresses": [
+      "10.0.0.7"
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174010",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "ipv6Addresses": [
+      "2001:db8::7"
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174011",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174012",
+    "nfType": "UPF",
+    "nfStatus": "REGISTERED",
+    "heartBeatTimer": 1
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174013",
+    "nfType": "UPF",
+    "nfStatus": "REGISTERED",
+    "heartBeatTimer": 0
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174014",
+    "nfType": "UPF",
+    "nfStatus": "REGISTERED",
+    "heartBeatTimer": -1
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174015",
+    "nfType": "PCF",
+    "nfStatus": "REGISTERED",
+    "ipv4Addresses": [
+      "192.0.2.100"
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174016",
+    "nfType": "PCF",
+    "nfStatus": "REGISTERED",
+    "ipv4Addresses": []
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174017",
+    "nfType": "PCF",
+    "nfStatus": "REGISTERED",
+    "ipv4Addresses": [
+      "192.168.1.256"
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174018",
+    "nfType": "AUSF",
+    "nfStatus": "REGISTERED",
+    "ipv6Addresses": [
+      "2001:db8::10"
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174019",
+    "nfType": "AUSF",
+    "nfStatus": "REGISTERED",
+    "ipv6Addresses": []
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-42661417401a",
+    "nfType": "AUSF",
+    "nfStatus": "REGISTERED",
+    "ipv6Addresses": [
+      "2001:db8::zzzz"
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-42661417401b",
+    "nfType": "UDM",
+    "nfStatus": "REGISTERED",
+    "priority": 0
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-42661417401c",
+    "nfType": "UDM",
+    "nfStatus": "REGISTERED",
+    "priority": 65535
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-42661417401d",
+    "nfType": "UDM",
+    "nfStatus": "REGISTERED",
+    "priority": -1
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-42661417401e",
+    "nfType": "UDM",
+    "nfStatus": "REGISTERED",
+    "priority": 65536
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-42661417401f",
+    "nfType": "CHF",
+    "nfStatus": "REGISTERED",
+    "capacity": 0
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174020",
+    "nfType": "CHF",
+    "nfStatus": "REGISTERED",
+    "capacity": 65535
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174021",
+    "nfType": "CHF",
+    "nfStatus": "REGISTERED",
+    "capacity": -1
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174022",
+    "nfType": "CHF",
+    "nfStatus": "REGISTERED",
+    "capacity": 70000
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174023",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "load": 0
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174024",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "load": 100
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174025",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "load": -1
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174026",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "load": 101
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174027",
+    "nfType": "BSF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "serviceInstanceId": "svc-depr-1",
+        "serviceName": "deprecatedService",
+        "versions": [
+          {
+            "version": "v1"
+          }
+        ],
+        "scheme": "http",
+        "nfServiceStatus": "REGISTERED",
+        "ipEndPoints": [
+          {
+            "ipv4Address": "198.51.100.9",
+            "port": 80
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174028",
+    "nfType": "BSF",
+    "nfStatus": "REGISTERED",
+    "nfServices": []
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174029",
+    "nfType": "BSF",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-42661417402a",
+    "nfType": "SEPP",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfType": "SEPP",
+    "nfStatus": "REGISTERED"
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-42661417402b",
+    "nfType": "PCF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "serviceInstanceId": "ep1",
+        "serviceName": "endpointService",
+        "versions": [
+          {
+            "version": "v1"
+          }
+        ],
+        "scheme": "https",
+        "nfServiceStatus": "REGISTERED",
+        "ipEndPoints": [
+          {
+            "ipv4Address": "203.0.113.10",
+            "port": 8443
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-42661417402c",
+    "nfType": "PCF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "serviceInstanceId": "ep2",
+        "serviceName": "endpointService",
+        "versions": [
+          {
+            "version": "v1"
+          }
+        ],
+        "scheme": "https",
+        "nfServiceStatus": "REGISTERED",
+        "ipEndPoints": [
+          {
+            "ipv6Address": "2001:db8::20",
+            "port": 8443
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-42661417402d",
+    "nfType": "PCF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "serviceInstanceId": "ep3",
+        "serviceName": "endpointService",
+        "versions": [
+          {
+            "version": "v1"
+          }
+        ],
+        "scheme": "https",
+        "nfServiceStatus": "REGISTERED",
+        "ipEndPoints": [
+          {
+            "ipv4Address": "203.0.113.11",
+            "ipv6Address": "2001:db8::21",
+            "port": 8443
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-42661417402e",
+    "nfType": "AUSF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "serviceInstanceId": "p1",
+        "serviceName": "portService",
+        "versions": [
+          {
+            "version": "v1"
+          }
+        ],
+        "scheme": "https",
+        "nfServiceStatus": "REGISTERED",
+        "ipEndPoints": [
+          {
+            "ipv4Address": "198.51.100.20",
+            "port": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-42661417402f",
+    "nfType": "AUSF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "serviceInstanceId": "p2",
+        "serviceName": "portService",
+        "versions": [
+          {
+            "version": "v1"
+          }
+        ],
+        "scheme": "https",
+        "nfServiceStatus": "REGISTERED",
+        "ipEndPoints": [
+          {
+            "ipv4Address": "198.51.100.21",
+            "port": 65535
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174030",
+    "nfType": "AUSF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "serviceInstanceId": "p3",
+        "serviceName": "portService",
+        "versions": [
+          {
+            "version": "v1"
+          }
+        ],
+        "scheme": "https",
+        "nfServiceStatus": "REGISTERED",
+        "ipEndPoints": [
+          {
+            "ipv4Address": "198.51.100.22",
+            "port": -1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174031",
+    "nfType": "AUSF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "serviceInstanceId": "p4",
+        "serviceName": "portService",
+        "versions": [
+          {
+            "version": "v1"
+          }
+        ],
+        "scheme": "https",
+        "nfServiceStatus": "REGISTERED",
+        "ipEndPoints": [
+          {
+            "ipv4Address": "198.51.100.23",
+            "port": 65536
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174032",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "serviceInstanceId": "ns1",
+        "serviceName": "name1",
+        "versions": [
+          {
+            "version": "v1"
+          }
+        ],
+        "scheme": "https",
+        "nfServiceStatus": "REGISTERED",
+        "ipEndPoints": [
+          {
+            "ipv4Address": "203.0.113.50",
+            "port": 8080
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174033",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "serviceName": "name-missing-id",
+        "versions": [
+          {
+            "version": "v1"
+          }
+        ],
+        "scheme": "https",
+        "nfServiceStatus": "REGISTERED",
+        "ipEndPoints": [
+          {
+            "ipv4Address": "203.0.113.51",
+            "port": 8080
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174034",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      {
+        "serviceInstanceId": "ns-empty-versions",
+        "serviceName": "name2",
+        "versions": [],
+        "scheme": "https",
+        "nfServiceStatus": "REGISTERED",
+        "ipEndPoints": [
+          {
+            "ipv4Address": "203.0.113.52",
+            "port": 8080
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174035",
+    "nfType": "NRF",
+    "nfStatus": "CANARY_RELEASE"
+  },
+  {
+    "nfInstanceId": "123e4567-e89b-12d3-a456-426614174036",
+    "nfType": "NRF",
+    "nfStatus": "INVALID_STATUS"
+  },
+  {
+    "nfInstanceId": "11111111-1111-4111-8111-111111111111",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "service=SessionManagement",
+      "selectionConditions=TAI:100-200 (inclusive)  -> matches if UE TAI in [100,200]"
+    ],
+    "ipv4Addresses": [
+      "198.51.100.1"
+    ],
+    "heartBeatTimer": 30
+  },
+  {
+    "nfInstanceId": "11111111-1111-4111-8111-22222222222",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "service=SessionManagement",
+      "selectionConditions=TAI:100-200 (inclusive)  -> UE TAI=201 (off-by-one outside range)"
+    ],
+    "ipv4Addresses": [
+      "198.51.100.2"
+    ],
+    "heartBeatTimer": 30
+  },
+  {
+    "nfInstanceId": "22222222-2222-4222-8222-222222222222",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "nfProfileAttrs={nfType:SMF, region:EU, version:1}",
+      "publishedAttrsOnly=used_for_matching"
+    ],
+    "fqdn": "nrf.example.com",
+    "ipv6Addresses": [
+      "2001:db8::1"
+    ]
+  },
+  {
+    "nfInstanceId": "22222222-2222-4222-8222-333333333333",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "nfProfileAttrs={nfType:SMF, region:EU, version:1}",
+      "runtimeAttr=unpublishedRuntimeFlag=true (should NOT affect matching)"
+    ],
+    "fqdn": "nrf.example.com",
+    "ipv4Addresses": [
+      "198.51.100.3"
+    ]
+  },
+  {
+    "nfInstanceId": "33333333-3333-4333-8333-333333333333",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "producerNF=SMF1; service=SessionManagement; NFServiceStatus=CANARY_RELEASE; selectionConditions=SUPI:1000-1999; attrsToEvaluate=ignoreByNRF"
+    ],
+    "ipv4Addresses": [
+      "203.0.113.10"
+    ]
+  },
+  {
+    "nfInstanceId": "33333333-3333-4333-8333-333333333334",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "producerNF=SMF2; service=SessionManagement; NFServiceStatus=CANARY_RELEASE; selectionConditions=SUPI:1000-1999; attrsToEvaluate=shouldBeIgnoredButProducerAssumesEval"
+    ],
+    "ipv4Addresses": [
+      "203.0.113.11"
+    ]
+  },
+  {
+    "nfInstanceId": "44444444-4444-4444-8444-444444444444",
+    "nfType": "SMF",
+    "nfStatus": "UNDISCOVERABLE",
+    "nfServices": [
+      "service=SessionManagement; upgradeState=pre-drain; notifyConsumers=true"
+    ],
+    "heartBeatTimer": 0
+  },
+  {
+    "nfInstanceId": "44444444-4444-4444-8444-44444444444Z",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "service=SessionManagement; upgradeState=pre-drain; notifyConsumers=false (violates expectation)"
+    ],
+    "ipv4Addresses": [
+      "198.51.100.4"
+    ]
+  },
+  {
+    "nfInstanceId": "55555555-5555-4555-8555-555555555555",
+    "nfType": "SMF",
+    "nfStatus": "SUSPENDED",
+    "nfServices": [
+      "service=SessionManagement; sessionsRemaining=1 (edge: last session)"
+    ],
+    "load": 1,
+    "priority": 10
+  },
+  {
+    "nfInstanceId": "55555555-5555-4555-8555-555555555556",
+    "nfType": "SMF",
+    "nfStatus": "SUSPENDED",
+    "nfServices": [
+      "service=SessionManagement; sessionsRemaining=1000 (not progressively emptied to zero)"
+    ],
+    "load": 100,
+    "priority": 10
+  },
+  {
+    "nfInstanceId": "66666666-6666-4666-8666-666666666666",
+    "nfType": "UPF",
+    "nfStatus": "SUSPENDED",
+    "nfServices": [
+      "service=UserPlane; notifyConsumers=true; rejectNewSessions=true"
+    ],
+    "capacity": 0
+  },
+  {
+    "nfInstanceId": "66666666-6666-4666-8666-666666666667",
+    "nfType": "UPF",
+    "nfStatus": "SUSPENDED",
+    "nfServices": [
+      "service=UserPlane; notifyConsumers=false; acceptsTraffic=true (contradiction)"
+    ],
+    "capacity": 100
+  },
+  {
+    "nfInstanceId": "77777777-7777-4777-8777-777777777777",
+    "nfType": "AUSF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "service=Authentication",
+      "canaryRelease=true",
+      "selectionConditions=SUPI:100000000000001-100000000000100"
+    ],
+    "ipv4Addresses": [
+      "203.0.113.20"
+    ]
+  },
+  {
+    "nfInstanceId": "77777777-7777-4777-8777-777777777778",
+    "nfType": "AUSF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "service=Authentication",
+      "NFServiceStatus=CANARY_RELEASE",
+      "selectionConditions=SUPI:1000-1000 (single SUPI edge case)"
+    ],
+    "ipv6Addresses": [
+      "2001:db8::2"
+    ]
+  },
+  {
+    "nfInstanceId": "88888888-8888-4888-8888-888888888888",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "service=SessionManagement; matchedStatuses=[REGISTERED,CANARY_RELEASE]"
+    ],
+    "fqdn": "smf1.example.net",
+    "ipv4Addresses": [
+      "198.51.100.5"
+    ]
+  },
+  {
+    "nfInstanceId": "88888888-8888-4888-8888-888888888889",
+    "nfType": "SMF",
+    "nfStatus": "UNDISCOVERABLE",
+    "nfServices": [
+      "service=SessionManagement; matchedStatuses=[REGISTERED,CANARY_RELEASE]"
+    ],
+    "ipv4Addresses": [
+      "198.51.100.6"
+    ]
+  },
+  {
+    "nfInstanceId": "99999999-9999-4999-8999-999999999999",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "service=SessionManagement",
+      "selectionConditions=SUPI:2000-3000 -> testing SUPI=2000 (edge: lower bound)"
+    ],
+    "ipv4Addresses": [
+      "203.0.113.30"
+    ]
+  },
+  {
+    "nfInstanceId": "99999999-9999-4999-8999-99999999999A",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "service=SessionManagement",
+      "selectionConditions=SUPI:2000-3000 -> testing SUPI=1999 (off-by-one miss)"
+    ],
+    "ipv4Addresses": [
+      "203.0.113.31"
+    ]
+  },
+  {
+    "nfInstanceId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+    "nfType": "PCF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "service=PolicyControl",
+      "nfProfileAttr=region:EU",
+      "selectionConditions=region:NA (consumer must prefer selectionConditions over nfProfileAttr when canaryRelease=true)",
+      "canaryRelease=true"
+    ],
+    "ipv4Addresses": [
+      "198.51.100.7"
+    ]
+  },
+  {
+    "nfInstanceId": "aaaaaaaa-aaaa-4aaa-8aaa-bbbbbbbbbbbb",
+    "nfType": "PCF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "service=PolicyControl",
+      "nfProfileAttr=region:EU",
+      "selectionConditions=region:NA (consumer incorrectly prioritizes nfProfileAttr over selectionConditions)",
+      "canaryRelease=true"
+    ],
+    "ipv4Addresses": [
+      "198.51.100.8"
+    ]
+  },
+  {
+    "nfInstanceId": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "service=MobilityManagement",
+      "candidateSet=[canaryProducer, stableProducer]",
+      "exclusiveCanaryReleaseSelection=true",
+      "selectionConditions=SUPI:5000-6000 (only canary matching should be chosen)"
+    ],
+    "ipv6Addresses": [
+      "2001:db8::3"
+    ]
+  },
+  {
+    "nfInstanceId": "bbbbbbbb-bbbb-4bbb-8bbb-cccccccccccc",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "service=MobilityManagement",
+      "candidateSet=[canaryProducer, stableProducer]",
+      "exclusiveCanaryReleaseSelection=false",
+      "selectionConditions=SUPI:5000-6000"
+    ],
+    "ipv4Addresses": [
+      "198.51.100.9"
+    ]
+  },
+  {
+    "nfInstanceId": "cccccccc-cccc-4ccc-8ccc-cccccccccccc",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "service=SessionManagement",
+      "candidateSet=[canaryA(canary=true, exclusive=true), stableB(canary=false)]",
+      "behavior=send_traffic_exclusively_to_canary"
+    ],
+    "load": 5
+  },
+  {
+    "nfInstanceId": "cccccccc-cccc-4ccc-8ccc-dddddddddddd",
+    "nfType": "SMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "service=SessionManagement",
+      "candidateSet=[canaryA(canary=true, exclusive=false), stableB(canary=false)]",
+      "behavior=try_send_exclusively_but_no_exclusive_flag_present"
+    ],
+    "load": 50
+  },
+  {
+    "nfInstanceId": "dddddddd-dddd-4ddd-8ddd-dddddddddddd",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "service=SecurityProxy",
+      "requiredHeader=3gpp-Sbi-Correlation-Info: SUPI=100000000000001"
+    ],
+    "fqdn": "scp.example.org"
+  },
+  {
+    "nfInstanceId": "dddddddd-dddd-4ddd-8ddd-dddddddddddE",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "service=SecurityProxy",
+      "missingHeader=3gpp-Sbi-Correlation-Info (consumer did not provide identities)"
+    ],
+    "ipv4Addresses": [
+      "198.51.100.10"
+    ]
+  },
+  {
+    "nfInstanceId": "eeeeeeee-eeee-4eee-8eee-eeeeeeeeeeee",
+    "nfType": "PCF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "service=PolicyControl",
+      "canaryRelease=true",
+      "selectionConditions=SUPI:7000-7001 -> consumer must evaluate"
+    ],
+    "ipv6Addresses": [
+      "2001:db8::4"
+    ]
+  },
+  {
+    "nfInstanceId": "eeeeeeee-eeee-4eee-8eee-eeeeeeeeeeef",
+    "nfType": "PCF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "service=PolicyControl",
+      "canaryRelease=true",
+      "selectionConditions=SUPI:7000-7001 -> consumer ignored canary flag (bad)"
+    ],
+    "ipv4Addresses": [
+      "198.51.100.11"
+    ]
+  },
+  {
+    "nfInstanceId": "ffffffff-ffff-4fff-8fff-ffffffffffff",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "service=SecurityProxy; note=SCP operative only if canaryRelease=true + consumers support feature"
+    ],
+    "fqdn": "scp-canary.example.net"
+  },
+  {
+    "nfInstanceId": "10101010-1010-4101-8101-101010101010",
+    "nfType": "SCP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "service=SecurityProxy",
+      "canaryRelease=true; NFStatus=REGISTERED (operative for non-supporting consumers)"
+    ],
+    "ipv4Addresses": [
+      "198.51.100.12"
+    ]
+  },
+  {
+    "nfInstanceId": "12121212-1212-4121-8121-121212121212",
+    "nfType": "SEPP",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "service=InterConnect",
+      "instanceA=REGISTERED",
+      "instanceB=CANARY_RELEASE; selectionConditions=SUPI:9000-9000 (single SUPI)"
+    ],
+    "ipv6Addresses": [
+      "2001:db8::5"
+    ]
+  },
+  {
+    "nfInstanceId": "13131313-1313-4131-8131-131313131313",
+    "nfType": "UDM",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "service=UserDataManagement",
+      "supportedRCF=Amf3GppAccessRegistrationInfoForNSSAF"
+    ],
+    "ipv4Addresses": [
+      "198.51.100.13"
+    ]
+  },
+  {
+    "nfInstanceId": "14141414-1414-4141-8141-141414141414",
+    "nfType": "NRF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "service=Authorization",
+      "configuredRCFInTokens=Amf3GppAccessRegistrationInfoForNSSAF"
+    ],
+    "fqdn": "nrf-auth.example.com"
+  },
+  {
+    "nfInstanceId": "15151515-1515-4151-8151-151515151515",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "service=Registration",
+      "subscribeRequest=LocationInfoPerSlice; consumerRcfInfo=S-NSSAI:10 (edge: single slice) -> allow only if UE slice=10"
+    ],
+    "ipv4Addresses": [
+      "198.51.100.14"
+    ]
+  },
+  {
+    "nfInstanceId": "15151515-1515-4151-8151-15151515151Z",
+    "nfType": "AMF",
+    "nfStatus": "REGISTERED",
+    "nfServices": [
+      "service=Registration",
+      "subscribeRequest=LocationInfoPerSlice; consumerRcfInfo=S-NSSAI:20 -> UE slice is 10 => should be denied"
+    ],
+    "ipv6Addresses": [
+      "2001:db8::6"
+    ]
+  }
+]

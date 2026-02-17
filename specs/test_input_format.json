@@ -1,0 +1,73 @@
+{
+    "description": "NFProfile test case format for 3GPP TS 29.510 NRF testing",
+    "fields": {
+      "nfInstanceId": {
+        "type": "string",
+        "format": "UUID",
+        "description": "Globally unique identifier for the NF instance",
+        "required": true
+      },
+      "nfType": {
+        "type": "string",
+        "enum": ["AMF", "SMF", "UPF", "AUSF", "UDM", "UDR", "PCF", "NSSF", "BSF", "CHF", "NRF", "SCP", "SEPP"],
+        "description": "Type of Network Function",
+        "required": true
+      },
+      "nfStatus": {
+        "type": "string",
+        "enum": ["REGISTERED", "SUSPENDED", "UNDISCOVERABLE"],
+        "description": "Status of the NF instance",
+        "required": true
+      },
+      "heartBeatTimer": {
+        "type": "integer",
+        "description": "Heartbeat timer in seconds",
+        "required": false
+      },
+      "load": {
+        "type": "integer",
+        "description": "Load value (0-100)",
+        "required": false
+      },
+      "priority": {
+        "type": "integer",
+        "description": "Priority value",
+        "required": false
+      },
+      "capacity": {
+        "type": "integer",
+        "description": "Capacity value",
+        "required": false
+      },
+      "nfServices": {
+        "type": "array",
+        "description": "List of NF services",
+        "required": false
+      },
+      "fqdn": {
+        "type": "string",
+        "description": "Fully qualified domain name",
+        "required": false
+      },
+      "ipv4Addresses": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "format": "ipv4"
+        },
+        "description": "List of IPv4 addresses",
+        "required": false
+      },
+      "ipv6Addresses": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "format": "ipv6"
+        },
+        "description": "List of IPv6 addresses",
+        "required": false
+      }
+    }
+  }
+  
+  
